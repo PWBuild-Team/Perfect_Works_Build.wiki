@@ -1,16 +1,17 @@
 Everyone will be improved however possible, although the large roster makes balancing the entire minigame unfeasible. That being said, the heroes' Gears do have some bias, especially Fei's and Rico's, for the main story. The goal is to balance the mechanics more than the roster to stop exploits only certain characters can abuse, while keeping their strength otherwise intact. Damage was redistributed for most Gears to help make strings consistent without sacrificing damage, and have enders do full damage. Some attacks were adjusted based on their speed so that one move wouldn't outright be better than the other. It may not be well-balanced, but it's more than how it originally was.
 
-## Gameplay Changes
+# Gameplay Changes
 - The half-second cooldown after completing a String has been removed; tapping L1 or Circle still lets you buffer an attack immediately afterward.
 - The combo counter now only applies for projectiles with the limit remaining 4 hits.
 - Accumulated stun cap raised from 38 to 96, stun from melee damage raised from 120% to 220%, and projectile stun raised from 60% to 100%. Drain remains one point every tick to effectively halve the rate of decay. Hitstun is unchanged.
 - Projectiles hitting from behind do 150% damage from 200%, and Guarding will now halve that.
 - The Heat drain for desert-immune Gears has been halved to give it the normal moving penalty while over sand rather than none at all.
+
 Planned Changes (Not yet implemented)
 - Making popup attacks cause knockdown if they surpass the stun limit
 - Halving damage taken while downed, and preventing double damage from back hits while downed.
 
-## Gear Changes
+# Gear Changes
 
  Terminology
 - d: Damage
