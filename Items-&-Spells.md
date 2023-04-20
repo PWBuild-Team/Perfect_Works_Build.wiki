@@ -1,6 +1,6 @@
-#### Field equipment changes:
+# Field equipment changes:
 
-Elly:
+## Elly:
 - Magical Rod: +4 to +5.
 - Arcane Rod: +6 to +7.
 - Hot Rod: +8 to +9.
@@ -17,7 +17,7 @@ Elly:
 - Psycho Rod: +28 to +36.
 - Skull Rod: +38 to +40.
 
-Bart:
+## Bart:
 - WhippaSnappa: +6 to +8.
 - CobraCracka: +5 to +9.
 - Serpent Sting: +7 to +10, add 'Inflict Confusion on hit'
@@ -32,17 +32,19 @@ Bart:
 
 Barts whips having status effects are a really underused part of his kit. His whips in general were unimpressive. They don’t have the power of Billy’s guns or Citan’s swords, but unlike Elly he didn’t have as many unique utility weapons to compensate. They really just kept his attack comparable to Fei’s. Whips have been reworked with utility first in mind, with the idea of switching between them to be helpful for the situation at hand.
 
+## Citan:
 - Yamato Sword: Has an instant death effect.
 
 The Yamoto Sword is the entire reason and main reward for going to the Duneman Isles. However, the blade the dragons drop here literally does more damage. This is hyper demotivating. So the instant death effect was given to make players not only feel more satisfied for getting this, it also gives you a more fun tool to play with. 
 
+## Armour and accessories:
 - Elly Jr Doll: +35 Ether rather than randomly inc/dec Ether power.
 - Emeralda Jr Doll: Now has the same effect as Economether.
 - Mermaid Ring: Provides Economether effect.
 - Ether Doubler: Can be purchased at Shevat and Yggdrasil III (Disc 2)
 - Slayer Robe: Can be purchased at Yggdrasil III (Disc 2)
 
-#### Gear equipment changes:
+# Gear equipment changes:
 
 - Serpent GWhip: Add 'Def Down' 
 - BSnake GWhip: Add 'Power loss'
@@ -51,7 +53,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Magnetic Coat: Can be purchased at Shevat and Yggdrasil III (Disc 2)
 - Power Magic: Ether Amp +10 to +7. Can be purchased at the Anima Dungeons and Merkabah (first trip).
 
-#### New items:
+# New items:
 
 - Cross: Fei exclusive. +1 Ether/Ether Def. Same effect as Holy Pendant. Initial equip on Fei.
 - NisanCross: Fei exclusive. +10 Ether/Ether Def. Same effect as Holy Pendant. Dropped by Ophiomorphous
@@ -62,7 +64,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Maria Jr Doll: Increases EtherDef by 40. Available to buy in the Yggdrasil III in Disc 2 for 60000.
 - Margie Jr Doll: LifeStone and +5 to Eth/Edef. Available to buy in the Yggdrasil III in Disc 2 for 60000.
 
-#### Item changes:
+# Item changes:
 
 - Eyeballs, Fangs, Scales and Ivory have had their sale prices doubled. With encounters dropping, this change is done as a way to keep their value. This is particularly useful for Anima Dungeon 2 as if you’re revisiting the dungeon you’re certainly here because you need money for Big Joe's shop. 
 - Speed Star now costs 2500.
@@ -75,15 +77,15 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - V15-2000 is now V15-3000.
 - All of Elly's elemental rods cost 2600.
 
-#### Monster drops:
+# Monster drops:
 
 - The Executioner drops the ExecutionerGown.
 - Alpha Weltall at Raziel now drops a Power Crisis. The Alpha Weltall fight is great. Its rewards, not so much. You need the Trader's Card just to get it, and it’s generic armor. Not even the best for pure defense. So at base for beating the boss you’ll receive a Power Crisis. This will make the few sections left on foot at least a little more enjoyable if you miss the first one or want more. 
 - Ophiomorphous drops the NisanCross.
 
-#### Spell changes:
+# Spell changes:
 
-Fei:
+## Fei:
 - Guided Shot: 20 to 40
 - Radiance: 60 to 80
 - Big Bang: 80 to 120
@@ -97,32 +99,32 @@ Fei’s generally pretty great when balanced against the cast. But against himse
 This will let Fei choose to be a magic focused or physical character to make using him more interesting instead of the binary choice of buffing his attack. 
 
 
-Weltall/Weltall-2/Xenogears:
+## Weltall/Weltall-2/Xenogears:
 - Yang Power: Ether Up 
 - Yin Power: Attack Up 
 
 Defense buffs simply don’t work in gears. So their effects have been altered to function better. 
 
 
-Vierge:
+## Vierge:
 - AERODS: Power: 50 to 40. Fuel cost: 400 to 800
 
 Elly is a peculiar character. She herself is fine, and her gear isn’t too impressive. But AERODs throws all that out the window, allowing her to one shot several of the game's bosses. While bosses are getting a buff, she hits 9999 way too early and easily because of Ether Doublers and Power Magics. So along with Power Magics in general being nerfed simply for being too beneficial for how easy they are to get; AERODs are also losing some points from its power output so that, while the classic boss slayer build will still be a thing, you must now commit more to it to get results. This should give bosses more of a presence in the first disc as Elly soundly obliterates the mid-game, and let other options shine for gears because AERODs becomes a crutch for many players. And given its... limited availability, this isn’t exactly healthy to goad players to dump all investment into Vierge only to lose it in disc 2.
 
 
-Citan:
+## Citan:
 - Koga: Ether Defense Up
 - Yamgia: Attack Up
 
 Changed the properties of Citan's buffs to differentiate him from Fei more.
 
 
-Heimdall/Fenrir:
+## Heimdall/Fenrir:
 - Koga: Ether Defense Up
 - Yamiga: Attack Up
 
 
-Bart:
+## Bart:
 - ~~White Cologne~~ Divvy Up: Next Ether affects all
 
 Allows Bart to have useful part wide buffs in exchange for no healing. 
@@ -134,27 +136,27 @@ Allows Bart to have useful part wide buffs in exchange for no healing.
 - Wind/Earth/Fire/Water Mode: Level 56 to 45.
 
 
-Billy:
+## Billy:
 - Goddess Eyes: Ether Up
 
 Goddess Eyes now raises Ether as part of the theme of reworking defensive buffs. Billy was the basis for most balance changes, as he’s arguably the most well-rounded character. Outside of low survivability, Billy makes a case for being the best gear pilot and fighter on foot. But it’s not really for anything overtuned. His gear damage is just the best in the game with nothing else going for it, and his on foot builds are very flexible at the cost of sacrificing other strengths. Raising his DPS with the doubler but lowering his support use, making all of his Ether options phenomenal but crippling his defense, pure support love for weaker offense and defense etc. Outside of quality of life changes that needed to be done simply because they weren’t working, we didn’t want to touch Billy. He’s good as is. 
 
 
-Rico:
+## Rico:
 - ~~Steel Body~~ Steel Focus: Accuracy Up
 - ~~Steel Spirit~~ Steel Tempo: Haste, self-only
 
 Rico’s spirit moves have been changed to help him out more; Steel Spirit was effectively useless due to Rico’s garbage Ether Defense, and Steel Body was literally useless because it just... didn’t work. Steel Focus and Steel Tempo are there to offset his defining weaknesses of speed and accuracy without breaking him as a character. 
 
 
-Chu-Chu:
+## Chu-Chu:
 - Forest Dance (foot): Heals all allies
 - Forest Dance (giant): Power: 50 to 70
 
 Chu-Chu’s healing is the selling point of the character outside abusing Drives, but in reality its output is pitiful. Especially considering how you don’t want to drag out gear fights, and you’re sacrificing damage for survivability. Healing is now adjusted to better support your attackers and make her a real viable pick.
 
 
-Maria:
+## Maria:
 - Graviton Gun: 30 EP to 15 EP
 
 On foot; Maria is actually pretty good and fairly underrated, as novice players are often turned off by her low speed and no deathblows. Due to her insanely high damaging spells that run off Seibzhen’s Ether stats including Power Magics, Maria can be a fairly strong on foot character with a good understanding of the game's mechanics. 
