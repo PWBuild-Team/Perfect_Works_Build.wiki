@@ -1,4 +1,4 @@
-#### Monster stats:
+# Monster stats:
 
 Unless stated otherwise, the stat changed is HP.
 
@@ -40,12 +40,12 @@ Unless stated otherwise, the stat changed is HP.
 - Neo Gimmick: 7 to 14 
 - Bloody Bros: HP 8888 Atk 75 to 100 
 
-#### Monster weaknesses:
+# Monster weaknesses:
 
 - Abandon is now weak to Poison 
 - Wels are now weak to Confuse 
 
-#### Boss stats:
+# Boss stats:
 
 - Swordknight: Atk 90 to 100. Def 40 to 30 
 - Aegisknight: Atk 80 to 90. Def 60 to 50 
