@@ -1,6 +1,7 @@
-
+# Introduction:
 Xenogears is frankly; terribly balanced. Not exactly its fault in particular, Squaresoft games were all infamous for this, even their well-balanced games like Chrono Trigger had hiccups. Most of the cast has been rebalanced primarily around Billy and Emeralda as they’re frankly the most balanced party members in the game across gears and on-foot. Buffs are the priority! There are some necessary nerfs we begrudgingly made, but we really wanted to focus on buffing the roster. The issue with the roster's balance, primarily a bunch of not useful options and characters, was where the focus was. Characters and gears will be discussed in the same sections. 
 
+# Characters:
 Elly:
 - Hit 7 to 10
 - Ether 15 to 20
@@ -40,6 +41,8 @@ Margie:
 - Healing now has a base 30 power rather than 20.
 - Meteorstrike and Rat fever do 250 damage rather than 1.
 
+# Gears:
+
 Weltall/Weltall-2/Xenogears:
 - Ether amp 10 to 15
 
@@ -67,5 +70,6 @@ El-Stier:
 Yggdrasil IV:
 - Agility 8 to 10
 
+# Deathblow learning rates:
 
 All deathblow learning rates (sans Emeralda) have been doubled to minimize grinding and in case the encounters patch has been applied. Elly's has been changed to 8 from 3 so that players have more time to get her deathblows for plot related reasons.
