@@ -1,4 +1,4 @@
-# Game Script Style Guide
+### Introduction
 For anyone implementing changes to the game's script, to keep things consistent please follow these conventions. 
 
 ### General
