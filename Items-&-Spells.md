@@ -63,7 +63,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Rico Jr Doll: Increases attack by 32. Available to buy in the Yggdrasil III in Disc 2 for 60000.
 - Maria Jr Doll: Increases EtherDef by 40. Available to buy in the Yggdrasil III in Disc 2 for 60000.
 - Margie Jr Doll: LifeStone and +5 to Eth/Edef. Available to buy in the Yggdrasil III in Disc 2 for 60000.
-
+***
 # Item changes:
 
 - Eyeballs, Fangs, Scales and Ivory have had their sale prices doubled. With encounters dropping, this change is done as a way to keep their value. This is particularly useful for Anima Dungeon 2 as if you’re revisiting the dungeon you’re certainly here because you need money for Big Joe's shop. 
@@ -76,13 +76,13 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - V18-2000 is now V18-2500.
 - V15-2000 is now V15-3000.
 - All of Elly's elemental rods cost 2600.
-
+***
 # Monster drops:
 
 - The Executioner drops the ExecutionerGown.
 - Alpha Weltall at Raziel now drops a Power Crisis. The Alpha Weltall fight is great. Its rewards, not so much. You need the Trader's Card just to get it, and it’s generic armor. Not even the best for pure defense. So at base for beating the boss you’ll receive a Power Crisis. This will make the few sections left on foot at least a little more enjoyable if you miss the first one or want more. 
 - Ophiomorphous drops the NisanCross.
-
+***
 # Spell changes:
 
 ## Fei:
