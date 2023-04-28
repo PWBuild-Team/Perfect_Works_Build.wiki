@@ -1,7 +1,7 @@
 # Introduction
 I have been fond of competitive games since infancy, but would dare not call myself a pro at such. My expertise lies in being able to break games down as an analyst to help others learn and improve. I have been rebalancing niche fighters for the past decade, finding uncharted territory fun to explore. If I knew about Xenogears back then, I would have been in heaven with this minigame despite being a kusoge.
 
-With Xenogears being an RPG, the plan is to keep the minigame simple. I'd like fighting game players to have fun with this, but not at the expense of the larger, casual audience. Instead of trying to forcefully remove the skill gap, most adjustments are made in mind with benefitting players of all skill levels. It is worth noting that infinites were removed from adjusting the mechanics and redistributing damage. The latter helps strings work without sacrificing damage, and have enders always do the most damage possible. Some attacks were adjusted based on their speed so that oen attack wouldn't outright be better than the other.
+With Xenogears being an RPG, the plan is to keep the minigame simple. I'd like fighting game players to have fun with this, but not at the expense of the larger, casual audience. Instead of trying to forcefully remove the skill gap, most adjustments are made in mind with benefitting players of all skill levels. It is worth noting that infinites were removed from adjusting the mechanics and redistributing damage. The latter helps strings work without sacrificing damage, and have enders always do the most damage possible. Some attacks were adjusted based on their speed so that one attack wouldn't outright be better than the other.
 
 Improving every Gear will certainly shake the game up, but there is no aim for complete balance. 49 is too massive and diverse for everyone to have similar power levels, although some of the lesser Gears will be fleshed out more. At the very least, the unviable Gears become a bit harder when fought in Special Mode 2. Care has been put in to make all major Gears solid as to not alienate any fans.
 
@@ -9,9 +9,9 @@ Improving every Gear will certainly shake the game up, but there is no aim for c
 ***
 # Gameplay Changes
 - The half-second cooldown after completing a String has been removed; tapping L1 or Circle mid-attack still lets you buffer a new string.
+- Accumulated stun cap raised from 38 to 96, accumulated stun from melee hits raised from 120% damage to 220%, and projectiles raised from 60% to 100%. Drain remains one point every tick to effectively halve the rate of decay and remove infinites. Actual hitstun is unchanged.
 - The combo counter now only applies for projectiles with the limit remaining 4 hits.
-- Accumulated stun cap raised from 38 to 96, accumulated stun from melee hits raised from 120% damage to 220%, and projectiles raised from 60% to 100%. Drain remains one point every tick to effectively halve the rate of decay. Hitstun is unchanged.
-- Projectiles hitting from behind now do 150% damage rather than 200%, and Guarding will halve that.
+- Projectiles hitting from behind now do 150% damage rather than 200%, and Guarding will properly halve that.
 - The Heat drain for desert-immune Gears lowered from 8 to 4, giving the normal penalty on sand rather than none at all.
 
 Future Planned Changes
