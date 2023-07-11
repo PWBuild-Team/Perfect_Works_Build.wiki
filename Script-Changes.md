@@ -1,8 +1,12 @@
 # Introduction:
 
-Xenogears was translated from Japanese to English by one man in only 8 months. An incredibly respectable feat that kind of shows. Many words are mistranslated, spelling errors do appear, and a couple of rather infamously campy lines were put in like the iconic “My father? You mean my dad?” Line. The idea was to make the dialogue more faithful to Perfect Works and make the writing more refined to fit the story. Getting rid of a lot of dumb sounding lines is obviously something we were going to do to keep the tone as much as necessary, but an important thing is that we’re aware that Xenogears is still a video game. People are always going to find ways to laugh at things that weren’t intended to be funny. After all, you can name Chu-Chu and gears anything you want in the vanilla game. People will always find a way to take something less seriously. Even games known for being very dark stories such as Mother 3, Max Payne, and Fallout 1 all have moments that are unintentionally funny and fans of those games enjoy that aspect. 
+While not a complete retranslation, the aim of the script patch is a story that's as faithful as possible to the Japanese version of the game, and to raise the dialogue's presentation to a more modern standard of consistency by sticking to a [[style guide|Game-Script-Style-Guide]].
 
-So the plan is to keep some of the camp wherever it’s reasonable because the game is as memorable for funny moments as it is for dark moments. And those moments are important to fans. Not every comedic line is going to stay. The infamous father example being the most notable. But efforts were made to keep what ever ones didn’t take away from a scene. The game has a lot of iconic lines, like Id’s dropping a warship is cheating line that fans would be turned away if they changed. So please don’t be too worried or concerned about localization changes. Fans were taken into consideration. 
+It uses the original English localisation by Richard Honeywood as its basis, and so the overall tone and classic scenes will remain familiar to long-time players, but many names, key terms, mistranslations, and countless instances of incorrect grammar and punctuation have been corrected. Most importantly, we have attempted to restore the various philsophical, mythological, and religious references that were originally intended by the creators.
+
+Some official details from Perfect Works have been added to deepen the in-game lore. Where the original game script (even in Japanese) is contradicted by information in Perfect Works, dialogue has been changed to reflect Perfect Works.
+
+There were also a handful of bugs where characters' lines were missing or cut short due to quirks in the code - these have also been fixed.
 ***
 # Screenshots:
 
@@ -97,6 +101,11 @@ So the plan is to keep some of the camp wherever it’s reasonable because the g
 - Gate 1 Margie > Gate 1 Nisan
 - Krelian's Lab > Karellen's Lab
 - Merkava Calls > Merkabah Calls
+***
+# Other
+
+- English-dubbed FMV sequences are replaced with English-subtitled Japanese versions.
+- The various jukeboxes in the game now show the official English track titles when playing.
 ***
 # Music changes:
 
