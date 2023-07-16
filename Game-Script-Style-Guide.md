@@ -17,7 +17,7 @@ For all spelling, the target is US English.
 - Military manoeuvres/stages: always numerals (BattConn level 1, mark 3, pattern 10)
 - Component/room/vehicle ID: always numerals (eg. torpedo tube 6, turret 2, bridge 3)
 
-### Punctuation
+### Punctuation and emphasis
 - "Double quotes around complete dialogue where the speaker is named". No quotes around dialogue where the speaker is not named.
 - Single quotes for 'quoted' or 'emphasised' terms in the dialogue of ANY character.
 - Single quotes for direct reference to selecting a UI element (eg. select 'Arcane' to open a spells list).
@@ -32,6 +32,7 @@ For all spelling, the target is US English.
 - \- Dashes with spaces around headings for some computer readouts etc -
 - Acronyms never have full stops, so DNA not D.N.A.
 - Always okay, never OK or O.K.
+- Since we cannot use italics, use all caps for words that HAVE to be emphasised. Try to use sparingly.
 
 ### Titles
 Use title case for the speakers of dialogue boxes, location names, items, in-game books etc:
