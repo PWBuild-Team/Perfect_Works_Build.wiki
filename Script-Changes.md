@@ -83,12 +83,14 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Krelian = Karellen
 - Stratski = Strachey
 - Reapers = Wels
+- Arbot = Araboth
 ***
 # Story changes:
 
 - Liquid Sky is referred to by Jessie and Sigurd in the gunroom and by Maison after Shakhan.
 - The names of the Gazel Ministry are referenced by Karellen in their final scene.
 - All references to Chu-Chu are now pointers, which means that anything in the script with the name "Chu-Chu" will now load the nickname the player gave her.
+- The deaths of Bart's parents and Margie's parents has been changed from execution to suicide akin to Perfect Works.
 ***
 # Chapter names:
 
@@ -106,16 +108,11 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 
 - English-dubbed FMV sequences are replaced with English-subtitled Japanese versions.
 - The various jukeboxes in the game now show the official English track titles when playing.
+- All characters with portraits are named except the Gazel.
+- E prefix has been added to the names of the Omnigears.
+- Accept/Cancel has been changed to Enter/Delete.
+- DeathBlow has been changed to Deathblow.
 ***
 # Music changes:
 
-- Where Dreams Hatch is used when Elly and Citan talk in Blackmoon Forest over Earthly Tears, Mortal Thoughts.
-- Premonition is no longer used when the group leave Nisan.
-- In a Dark Slumber is no longer used when the Yggdrasil retreats in the desert.
-- The Battle Arena now plays Infiltration over Deadly Dance.
-- Blue Traveller continues playing against Giant Wels.
-- Fuse plays when Chu-Chu transforms over Soaring.
-- Blue Traveller plays when Ft Jasper emerges over Soaring.
-- Fuse now plays when the Elements merge over Soaring.
-- Earthly Tears, Mortal Thoughts plays during Dan's disc 2 scene over October Mermaid.
-- Blue Traveller plays in Big Joe's shop over Soaring.
+Music changes are on hold until the game's room files can be decompressed.
