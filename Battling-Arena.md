@@ -19,6 +19,19 @@ Improving every Gear will certainly shake the game up. That said, 49 is too mass
 - Projectiles hitting from behind does 150% damage rather than 200%, and Guarding properly halves that.
 - The Heat drain for desert-immune Gears lowered from 8 to 4, giving the normal penalty on sand rather than none at all.
 - Popup attacks cause a vertical knockdown if they surpass the stun limit, preventing another form of infinites.
+- The game remembers the position of Bonus Battling after each battle for faster rematches.
+- The AI "rests" for 1.3 seconds rather than 3.
+- It is now possible to jump or attack while guarding, but not in blockstun.
+- Most attacks end sooner to help reduce clunkiness and make strings flow faster. Blockstun cap reduced from 20 to 15 to compensate.
+- Each Gear gets their own "combo stun" cap to force knockdowns on all strings. All but the secret Gear were given the most leeway possible, while ranged Gears have low limits.
+- Popup attacks cause a vertical knockdown if they surpass said cap.
+- "Combo stun" drain doubled when not in stun to restore the original's pacing.
+- Damage while downed altered: melee 80%, range 75%.
+- While downed, projectiles do not add to hit counter and ignore the back-check for extra damage.
+- Blocked projectiles from behind do 50% base damage rather than halve the boosted damage.
+- Heat cooldown while running buffed, with Dash cost increased to offset.
+- Terrain modifies cooldown by 1 in all instances rather than 2 only while running.
+
 
 #### Future Planned Changes
 - Tone down downed hits: Halve damage taken, prevent double damage from back hits, and stop any stun accumulation.
