@@ -78,7 +78,7 @@ Unless stated otherwise, the stat changed is HP.
 - Grahf (Solaris): Atk 180 to 200 Eth 60 to 150
 - Vendetta: HP 12000 to 22000 EthDef 50 to 200 Hit 50 to 60
 - Ft Hurricane HP 13000 to 40000 Agility 14 to 7
-- Sufal Mass: HP 4800 to 20000 Ether 45 to 90 EDef 50 to 80
+- Sufal Mass: HP 4800 to 12000 Ether 45 to 90 EDef 50 to 80. Attack modifier 50 to 75.
 - Sufal: Agility 7 to 10 Eth 20 to 50 
 - Dominia: 4000 to 20000
 - Cherubina: 2500 to 15000
