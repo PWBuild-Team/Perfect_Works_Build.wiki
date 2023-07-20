@@ -21,6 +21,7 @@ Scenes with which had the potential to crash the game with FFMaster's version of
 - Elly crash landing in Lahan.
 - Ramsus' introduction.
 - Shakhan's speech before the tournament.
+- Vanderkaum scenes in the desert.
 - The UFO story in the Orphanage.
 - The Ethos data banks.
 - Revelation about Bishop Stone.
