@@ -85,6 +85,17 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 ***
 # Spell changes:
 
+## All characters:
+
+Deathblow AP has been lowered in areas to increase the viability of Combo:
+
+- TX: 4 AP > 2 AP
+- TTX: 5 AP > 2 AP
+- SX: 5 AP > 3 AP
+- TTTX: 6 AP > 3 AP
+- TSX: 6 AP > 4 AP
+- STX: 6 AP > 5 AP
+
 ## Fei:
 - Guided Shot: 20 to 40
 - Radiance: 60 to 80
