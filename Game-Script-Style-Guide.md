@@ -32,6 +32,7 @@ For all spelling, the target is US English.
 - \- Dashes with spaces around headings for some computer readouts etc -
 - Acronyms never have full stops, so DNA not D.N.A.
 - Always okay, never OK or O.K.
+- Alright rather than all right.
 - Since we cannot use italics, use all caps for words that HAVE to be emphasised. Try to use sparingly.
 
 ### Titles
