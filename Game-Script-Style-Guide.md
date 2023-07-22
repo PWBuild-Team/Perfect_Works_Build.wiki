@@ -75,6 +75,9 @@ In terms of casing, follow the PlayStation TRC wherever possible:
 
 (See section 7.0 in https://psx.arthus.net/sdk/Psy-Q/DOCS/TECHNOTE/mtrc13.pdf)
 
+### Handling furigana
+In the Japanese game script, furigana is indicated by angled brackets, so you frequently see key terms in the form concept＜reading＞ (for example, 死霊＜ウェルス＞). Handle these by working both the concept and the name (reading) into the dialogue _once_, either when something is first introduced or when there is some exposition of it, and from then on using the name only.
+
 ### Notes
 When inserting em dashes into the script txt files, they must be typed as a double dash inside angled brackets like so <-->
 This is so that Xenolater will map them correctly to the font file.
