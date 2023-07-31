@@ -66,7 +66,7 @@ Unless stated otherwise, the stat changed is HP.
 - Id: 3000 to 6666
 - Alkanshel: Hit 10 to 90
 - Wyvern: HP 5000 to 15000 Atk 330 to 400 EthDef 120 to 150 Agility 5 to 9 Hit 40 to 60
-- Seibzehn: HP 5500 to 18000 Atk 380 to 500 Def 300 to 250 EDef 40 to 150 Hit 30 to 70
+- Siebzehn: HP 5500 to 18000 Atk 380 to 500 Def 300 to 250 EDef 40 to 150 Hit 30 to 70
 - White Knights: HP 290 to 600 
 - Achtzehn: HP 12000 to 19000 Atk 600 to 800 Def 300 to 400 Ether 20 to 35 EDef 0 to 200 
 - Shakhan: HP 18000 to 28000 Ether 120 to 200 EthDef 100 to 200
