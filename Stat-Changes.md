@@ -51,10 +51,10 @@ Stier:
 - Attack modifier: 12 to 14
 - Agility 7 to 8
 
-Stier was given a point of agility to help differentiate it from Seibzehn. They have very similar builds, which led to Stier being outclassed by Seibzehn once Power Magics came into play. This gives distinctions to similar characters. 
+Stier was given a point of agility to help differentiate it from Siebzehn. They have very similar builds, which led to Stier being outclassed by Siebzehn once Power Magics came into play. This gives distinctions to similar characters. 
 
 
-Seibzehn:
+Siebzehn:
 - Agility 8 to 6
 
 
