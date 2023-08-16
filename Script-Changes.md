@@ -84,6 +84,7 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Stratski = Strachey
 - Reapers = Wels
 - Arbot = Araboth
+- Miang's Gear = Type-1 Vierge
 ***
 # Story changes:
 
