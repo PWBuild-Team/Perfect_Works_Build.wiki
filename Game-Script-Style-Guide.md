@@ -19,6 +19,8 @@ For all spelling, the target is US English.
 
 ### Punctuation and emphasis
 - "Double quotes around complete dialogue where the speaker is named". No quotes around dialogue where the speaker is not named.
+- No quotes around signage text (eg. Laughing Fox & Piglet Tavern, No Entry)
+- Single quotes for text read from a diary, graffiti etc (eg. 'Stop the njections yew quack.')
 - Single quotes for 'quoted' or 'emphasised' terms in the dialogue of ANY character.
 - Single quotes for direct reference to selecting a UI element (eg. select 'Arcane' to open a spells list).
 - Key terms may be put in 'single quotes' when first introduced or explained. Once will usually be enough.
