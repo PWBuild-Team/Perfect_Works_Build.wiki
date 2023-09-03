@@ -324,7 +324,7 @@ As a semi-hidden Gear, some serious oversights held her back from what she shoul
 - AAB: d 25 > 31, h 19-23 > 19-24, e 39 > 35
 - ABA: d 20 > 18, e 47 > 44, no Advance
 - ABB: d 28 > 32, h 13-18 > 16-20, e 32 > 29, no Advance
-- BAA: d 25 > 28, pops up, h 8-13 > 9-13, e 38 > 33 
+- BAA: d 25 > 28, pops up, h 8-13 > 9-13, e 38 > 33
 - BAB: d 18 > 11, each hit has longer duration, e 35 > 33
 - BBA: e 27 > 25
 - BBB: d 25 > 20, h 2-8 > 2-6, e 20 > 18
@@ -543,7 +543,7 @@ This creepy monster is based on the Germanic dragons who resemble worms. It can 
 - ABA: (New) Flail, d 20
 - ABB: d 25 > 22, e 38 > 36
 - BBA: (New) Stomp, d 22
-- BBB: d 25 > 18,  e 34 > 32
+- BBB: d 25 > 18, e 34 > 32
 - Ether: Unchanged
 
 Despite being intentionally weak, all the possible improvement made it become around mid-tier. It should remain easy in the story with the buffs Weltall has. The high combo limit does not actually help it do longer strings since its enders are double-hits. As such, this Gear treads the line of being a handicap.
@@ -695,7 +695,7 @@ The best non-Hero Gear, used for speedruns. This gremlin can easily spam spins a
 #### Trooper
 > `Armor- 325`<br>`Ether- N/A`<br>`Combo- 166`<br>`Speed- 20`<br>`Accel- 8f`<br>`Decel- 6f`
 - A: e 41 > 31
-- B:  e 46 > 40
+- B: e 46 > 40
 - AA: e 28 > 22
 - AB: d 10 > 12, e 46 > 40
 - BA: d 20 > 25, e 41 > 35
@@ -754,7 +754,7 @@ One of the late bosses who is rather limited. He gets a few tweaks to be better,
 #### EG-Gunner
 > `Armor- 305`<br>`Ether- 142`<br>`Combo- 64`<br>`Speed- 23`<br>`Accel- 8f`<br>`Decel- 6f`
 - A: d 30 > 35, h 14-18 > 13-18, e 31 > 28
-- B: e 31 > 27 
+- B: e 31 > 27
 - AA: Removed
 - AB: Removed
 - BA: Removed
@@ -844,10 +844,10 @@ I didn't realize this Gear had two forms between dagger and sword, but they're m
 #### Argento
 > `Armor- 270`<br>`Ether- 146`<br>`Combo- 90`<br>`Speed- 18`<br>`Accel- 8f`<br>`Decel- 6f`
 - A: d 18 > 22
-- B: d 18 > 22, e 16 > 15 
+- B: d 18 > 22, e 16 > 15
 - AA: Now the same punch as BA
 - #A: d 26 > 22, e 18 > 17
-- AB: d 26 > 22, e 16 > 15 
+- AB: d 26 > 22, e 16 > 15
 - BB: d 26 > 22
 - AAA: d 28 > 27, e 17 > 16
 - AAB: d 28 > 26
