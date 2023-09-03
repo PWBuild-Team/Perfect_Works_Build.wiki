@@ -126,7 +126,7 @@ The boss version was used here. Half of her enders were popups and made those st
 - BBB: d 25 > 17, h 7-12 > 6-12, e 24 > 21
 - Ether: d 20 > 18
 
-This Gear was proof that speed dominated the original meta, with only slow Ether bullets stopping him from being objectively superior to Weltall. He was also one of the few instances where lowering the damage was enough to balance him, and remains the only fighter who has access to more intricate combos despite the low limit.
+This Gear was proof that speed dominated the original meta, with only slow Ether bullets stopping him from being objectively superior to Weltall. He was also one of the few instances where lowering the damage was enough to balance him, and remains the one of the few Gears with access to more intricate combos despite the low limit.
 
 
 #### Brigandier
@@ -310,7 +310,7 @@ Unlike Weltall 2, Xenogears is a completely different beast and generally seen a
 - BBB: d 25 > 24. e 30 > 25
 - Ether: d 20 > 24
 
-As a semi-hidden Gear, some serious oversights held her back from what she should have been. The frame of animation where A swings in front of her gets skipped, her multi-thrust skips possible hits, and some strings are too slow to combo. BAB was the only thing I couldn't fix. Her damage was slightly lowered to help level out her speed.
+As a semi-hidden Gear, some serious oversights held her back from what she should have been. The frame of animation where A swings in front of her gets skipped, her multi-thrust dropped possible hits, and some strings were too slow to combo. BAB was the only thing I couldn't fix. Her damage was slightly lowered to help level out her speed, giving her access to longer combos as well.
 
 #### El-Fenrir
 > `Armor- 290`<br>`Ether- 144`<br>`Combo- 90`<br>`Speed- 25`<br>`Accel- 8f`<br>`Decel- 6f`
@@ -330,7 +330,7 @@ As a semi-hidden Gear, some serious oversights held her back from what she shoul
 - BBB: d 25 > 20, h 2-8 > 2-6, e 20 > 18
 - Ether: d 20 > 18
 
-This Gear retains some aspects of Heimdall, but lacks the same finesse. He hits harder when using his blade in exchange. His thin weapon causes problems with elevation that are hard to address, though it seems like a fair weakness for how strong he is.
+This Gear retains some aspects of Heimdall, but lacks the same finesse. He hits harder when using his katana in exchange. His thin weapon causes some problems with elevation that are hard to address, though it seems like a fair weakness for how strong he is.
 
 #### El-Andvari
 > `Armor- 300`<br>`Ether- 144`<br>`Combo- 90`<br>`Speed- 21`<br>`Accel- 8f`<br>`Decel- 6f`
@@ -418,7 +418,7 @@ My favorite Gear. With fast Ether shots, what held him back was a lack of damage
 - ABB: now Side Swing, d 25 > 31
 - Ether: d 20 > 25, e 51 > 46
 
-This Gear had several kinks, but as an early fight, I can see why he was weak. He becomes far less of a pushover with working combos and good damage, yet still cannot do Ether in the air without the dash-slope exploit..
+This Gear had several kinks, but as an early fight, I can see why he was made weak. He becomes far less of a pushover with working combos and good damage, yet still cannot do Ether in the air without the dash-slope exploit. In return, the cost is lowered more than usual since he has to commit to two.
 
 #### Wind Shaver (WShaver)
 > `Armor- 300`<br>`Ether- 140`<br>`Combo- 68`<br>`Speed- 18`<br>`Accel- 6f`<br>`Decel- 5f`
@@ -427,7 +427,7 @@ This Gear had several kinks, but as an early fight, I can see why he was weak. H
 - B/BA/AAB/BAA/BBB: d 25, e 31 > 27
 - Ether: d 20 > 22, h 16 > 12, e 17 > 13
 
-As a Gear with arbitrary strings and few attacks, there was little effort to make him competitive. I think he's worse than Tin Robo. At the very least, his attacks are improved and do consistent damage regardless of their position in the string.
+As a Gear few attacks, there was little effort to make him competitive since it had a full set of strings, albeit arbitrary. I think he's worse than Tin Robo. At the very least, his attacks are improved and do consistent damage regardless of their position in the string.
 
 #### Firewheel
 > `Armor- 320`<br>`Ether- 146`<br>`Combo- 92`<br>`Speed- 30`<br>`Accel- 12f`<br>`Decel- 10f`
@@ -447,7 +447,7 @@ As a Gear with arbitrary strings and few attacks, there was little effort to mak
 - BBB: d 25 > 20
 - Ether: Unchanged
 
-This Gear has a rather neat design, but does have a few things holding him back. Being perceived as easy despite being so far in the tourney (and an endgame enemy according to the code) prompted some buffs to put him closer to the same level as Hatamoto. Since he rolls around, I thought it might be interesting to make his mobility rather polarized.
+This Gear has a rather neat design, but does have a few things holding him back. Being perceived as easy despite being so far in the tourney (and an endgame enemy in the main file's strings) prompted some buffs to put him closer to the same level as Hatamoto. Since he rolls around, I thought it might be interesting to make his mobility rather polarized.
 
 #### SilverStar
 > `Armor- 290`<br>`Ether- 144`<br>`Combo- 80`<br>`Speed- 26`<br>`Accel- 8f`<br>`Decel- 6f`
@@ -638,7 +638,7 @@ With only three unique attacks spread throughout four linear strings, this Gear 
 - AAB: (New) Fire, d 15
 - Ether: d 20 > 12
 
-This mediocre Gear would have been alright if the second hit of both A attacks worked properly. A little creative compromise was needed to fix that, but it makes A far less of a commital now. Combine that with fast ethers and strong bullets, and you have the ability to poke, harass, and confirm however you wish.
+This mediocre Gear would have been alright if the second hit of both A attacks worked properly. A little creative compromise was needed to fix that, but it makes A far less of a commital now. Combine that with fast ethers and strong projectiles, and you have the ability to poke, harass, and confirm however you wish.
 
 #### Dozer
 > `Armor- 300`<br>`Ether- N/A`<br>`Combo- 96`<br>`Speed- 20`<br>`Accel- 8f`<br>`Decel- 6f`
@@ -725,7 +725,7 @@ What this Gear has is neat, but it feels like he could have had one or two more 
 - AAB: d 30 > 25, e 24 > 22
 <br>(Desert+)
 
-Probably my favorite low-tier Gear with strings that work, now better. AAB was nerfed rather than buffing AAA in case it's too good. With his range, I decided to try low recovery instead of homing on his projectile to set him apart.
+Probably my favorite low-tier Gear with strings that work, now better. AAB was nerfed rather than buffing AAA in case it's too good. With his range, I decided to try low recovery instead of homing on his projectile to set him apart from the others.
 
 #### Sand Tripper (S-Tripper)
 > `Armor- 290`<br>`Ether- 144`<br>`Combo- 64`<br>`Speed- 24`<br>`Accel- 8f`<br>`Decel- 6f`
@@ -738,7 +738,6 @@ Probably my favorite low-tier Gear with strings that work, now better. AAB was n
 <br>(Desert+)
 
 This Gear needed was a few tweaks to be passable. He now has a projectile on-command like other "zoning" Gears. It needed to be toned down a bit with how easy it was to spam, but the melee that worked stayed intact.
-
 
 #### Sphar (Sufal)
 > `Armor- 315`<br>`Ether- 144`<br>`Combo- 64`<br>`Speed- 22`<br>`Accel- 5f`<br>`Decel- 4f`
@@ -781,7 +780,7 @@ This Gear had an awkward moveset and high damage. It's now simplified and made f
 - BBB: d 25 > 14, no Advance
 - Ether: Unchanged
 
-This one having a full set of attacks is a shock when the two other were so limited. Even more is how fast it attacks. With iffy strings, I made new ones that fit its arsenal better.
+Having a full set of attacks is a big surprise when the two other were so limited. Even more so is how fast it strikes and how slow it shoots. With iffy melee strings, I made new ones that flow better.
 
 #### Pedestal
 > `Armor- 320`<br>`Ether- 144`<br>`Combo- 92`<br>`Speed- 20`<br>`Accel- 9f`<br>`Decel- 7f`
@@ -859,4 +858,4 @@ I didn't realize this Gear had two forms between dagger and sword, but they're m
 - BBB: d 28 > 27
 - Ether: Unchanged
 
-As the secret Gear, his fast attacks and high damage were likely meant to make him unfair. The mechanics worked against him as all but BB# knocked down prematurely. His melee prowess was among the best in the game, but his attacks are uniquely slower than everyone else by being animated 25% slower. I chose to lean into his "boss" status by making him volatile and inflexible.
+As the secret Gear, his fast attacks and high damage were likely meant to make him unfair. The mechanics worked against him as all but BB# knocked down prematurely. His melee prowess was among the best in the game, but his attacks are uniquely animated 25% slower than everyone else. I chose to lean into his "boss" status by making him volatile and inflexible.
