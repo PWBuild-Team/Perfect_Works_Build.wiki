@@ -1,544 +1,862 @@
 # Introduction
-I have been fond of competitive games since infancy, but would dare not call myself a pro at such. My expertise lies in being able to break games down as an analyst to help others learn and improve. I have been rebalancing niche fighters for the past decade, finding uncharted territory fun to explore. If I knew about Xenogears back then, I would have been in heaven with this minigame despite being a kusoge.
+Competitive games have been a part of my life since infancy, but I'd dare not call myself a pro at such. My skills lie in breaking games down as an analyst to help others learn and improve. I have rebalanced niche fighters for the past decade, finding uncharted territory fun to explore. If I knew about Xenogears back then, I would've been in love with the Battling Arena even though it's a kusoge.
 
-With Xenogears being an RPG, the plan is to keep the minigame simple. Several measures were taken in order to "balance" gameplay, but most hurt rather than helped. Those who like competitive games should be able to enjoy it without complicating things for the larger, casual audience. Most adjustments here are made with players of all skill levels in mind and remove exploits only certain characters could abuse.
+The game was balanced a little too "fundamentally" by giving everyone the same general attributes. This made attack speed the main "property" in determining who's good as a result. There is a LOT to improve, but the plan isn't to be competitive nor 100% accurate to the RPG. This update is meant to be more fun for all players while keeping a decent balance in all modes of play.
 
-Improving every Gear will certainly shake the game up. That said, 49 is too massive and diverse for everyone to be similar in power, although some of the lesser Gears will be fleshed out more. At the very least, the Gears who remain unviable become a bit harder when fought in Special Mode 2. Care has been put in to make all major Gears solid as to not alienate any fans.
+The mechanics were tightened to fix most issues, while the roster stays a little loose with the idea that it's a game made back in the 90s. 49 Gears is too many to properly balance, but I'm trying to make all major Gears solid and the lesser Gears more fleshed-out and coherent. Most adjustments are made with all skill levels in mind. Those who like competitive games should be able to enjoy it without compromising the larger, casual audience. As such, while the skill ceiling is a bit higher, the skill floor is made more accessible.
 
 -Streetwize
 ***
-# Gameplay Changes
-#### Currently implemented
-- Damage redistributed for all Gears with Strings: all attacks leading to enders deal between the first two tiers of damage, and enders use the third tier. The increased damage on the first hit helps out combos, and Strings with two attacks do more damage overall. Damage was also adjusted based on the attack's speed for further balancing.
-- The half-second cooldown after completing a String has been removed; tapping L1 or Circle mid-attack still lets you buffer a new string.
-- Infinites removed by adjusting accumulated stun without changing actual hitstun:
-  - Stun cap raised from 38 to 96; Drain remains one point every tick
-  - Stun from melee hits raised from 120% damage to 220%
-  - Stun from projectiles raised from 60% to 100%
-- The combo counter only applies for projectiles with the limit remaining 4 hits.
-- Projectiles hitting from behind does 150% damage rather than 200%, and Guarding properly halves that.
-- The Heat drain for desert-immune Gears lowered from 8 to 4, giving the normal penalty on sand rather than none at all.
-- Popup attacks cause a vertical knockdown if they surpass the stun limit, preventing another form of infinites.
-- The game remembers the position of Bonus Battling after each battle for faster rematches.
-- The AI "rests" for 1.3 seconds rather than 3.
-- It is now possible to jump or attack while guarding, but not in blockstun.
-- Most attacks end sooner to help reduce clunkiness and make strings flow faster. Blockstun cap reduced from 20 to 15 to compensate.
-- Each Gear gets their own "combo stun" cap to force knockdowns on all strings. All but the secret Gear were given the most leeway possible, while ranged Gears have low limits.
-- Popup attacks cause a vertical knockdown if they surpass said cap.
-- "Combo stun" drain doubled when not in stun to restore the original's pacing.
-- Damage while downed altered: melee 80%, range 75%.
-- While downed, projectiles do not add to hit counter and ignore the back-check for extra damage.
-- Blocked projectiles from behind do 50% base damage rather than halve the boosted damage.
-- Heat cooldown while running buffed, with Dash cost increased to offset.
-- Terrain modifies cooldown by 1 in all instances rather than 2 only while running.
+# Changes
+#### QOL
+- Mirror matches no longer need a button held to access.
+- The game no longer forgets the last position of the "Bonus Battling" menu upon starting a battle.
 
+#### Control
+- Attack lockout upon reading an invalid attack has been set from 15 frames to 0; tapping L1 or Circle mid-attack still Blanks the buffer for a new string.
+- Guarding is now semi-actionable, allowing attacks and backdashes while holding L1. It remains impossible to interrupt during blockstun.
+- Deceleration is raised to tighten movement.
+
+#### Gameplay
+- Everyone now has their own HP values, mobility traits, stun limit, and costs for Ether bullets.
+- Damage rebalanced for all Gears with strings:
+  - All attacks leading to enders deal between the first two tiers of damage (10~20 > ~15) and Enders use the third tier, even for two-hit strings (~25)
+  - The attack's speed and alternative were taken into consideration when adjusting damage further
+- Most attacks recover faster, especially if they manually returned to idle like enders. Leading attacks were shortened to help with combos where possible.
+- The stun cap while blocking has been lowered from 20 frames to 15.
+- Infinites removed by adjusting "combo" stun without affecting time spent in stun:
+  - The threshold is raised from 38 to the highest amount for each Gear's melee strings to all knock down; projectile-only Gears have no use for this
+  - Melee hits raised from 120% damage to 220%
+  - Projectiles raised from 60% to 100%
+  - Drain is doubled while not in stun to compensate raised values
+- The combo tracker removed for melee; it only applies for projectiles while not in the downed state. The limit stays 4 hits.
+- Projectiles back-hits deal 150% damage from 200%, and Guarding now ignores that situation.
+- Popup attacks cause a vertical knockdown upon surpassing combo stun.
+- Damage multiplier removed. All Gears had 1.0 assigned to it anyway.
+- Damage reduced while prone:
+  - Melee deals 80% of its original value
+  - Projectiles lowered to 75% and ignore the back-check for extra damage
+- Heat mechanics altered:
+  - Movement cooldown -4 > -6
+  - Dash buildup +32 > +34
+  - Terrain effects also apply outside of movement
+  - Sand lowers cooldown by 1 for non-desert Gears
+  - Water adds 1 to cooldown
+- The AI "rests" for 1.3 seconds rather than 3.
 
 #### Future Planned Changes
-- Tone down downed hits: Halve damage taken, prevent double damage from back hits, and stop any stun accumulation.
-- Figure out how to prevent blockstun infinites.
+- Make trails update instantly rather than lag a frame behind
+- Realign hurt poses for better combo consistency
 ***
 # Gear Changes
 
 #### Terminology
+- Armor: A Gear's durability
+- Ether: How many frames it takes to cool off while idle after firing a bullet
+- Combo: The amount of stun you can deal before a forced knockdown
+- Speed: A Gear's mobility at max speed
+- Accel: How fast it takes to reach top speed (2x on desert)
+- Decel: The time before a Gear stops moving from full speed
+- (Desert+): Ignores the sand penalty
+- (Ocean+): Can dash while submerged
 - d: Damage
 - h: Active duration/Projectile start
-- e: End point (cancel)
-- #: Any attack leading to this
-- (New): A combo not present in the original
+- e: End point (actionable)
+- #: A or B (interchangable)
+- Advance: If an attack moves you forward
+- Trail: The visibility of any hit-trails
+- (New): Not present in the original
+
+Note: The game runs at 30 FPS. Numbers listed below are raw values and won't reflect frame data accurately in-game from engine quirks and Gears being sped up.
 
 #### Weltall
+> `Armor- 300`<br>`Ether- 144`<br>`Combo- 90`<br>`Speed- 22`<br>`Accel- 8f`<br>`Decel- 6f`
 - A: d 10 > 16
-- B: d 10 > 16
+- B: d 10 > 16, e 21 > 19
 - AA: d 20 > 15, e 18 > 17
-- AB: d 20 > 16
-- BA: d 20 > 16
-- BB: d 20 > 16,
-- AAA: Hit trail improved
-- AAB: d 25 > 30
-- ABA: Second hit made a bit more consistent
-- ABB/BBB: d 25 > 22
-- BAA: d 25 > 26
-- BBA: d 25 > 24
+- AB: d 20 > 16, h 10-12 > 9-13
+- BA: d 20 > 16, h 8-11 > 8-12, has more range
+- BB: d 20 > 15, e 26 > 24, has more range
+- AAA: e 28 > 26, Hit trail adjusted
+- AAB: d 25 > 30, h 16-20 > 15-20, e 30 > 29
+- ABA: d 20 > 19, Second hit more consistent
+- ABB: d 25 > 22
+- BAA: d 25 > 28
+- BAB: d 25 > 26
+- BBA: h 6-11 > 5-11, e 25 > 24, no Advance
+- BBB: d 25 > 26
+- Ether: Unchanged
 
-I want to say he's an average Gear with a slight emphasis on strength. As the Gear you use for the Kislev arc, making sure he's good was imperative. A few quirks were fixed to make his attacks far more reliable with less inconsistencies.
+I want to say he is balanced with a slight emphasis on strength. As who you use to progress the plot, it was imperative that he's solid. Most problems affecting his consistency have been fixed to make him simple and effective, regardless of skill, without being absurd. Even though his damage is above-average, his stats are the baseline.
 
 #### Vierge
+> `Armor- 295`<br>`Ether- 143`<br>`Combo- 82`<br>`Speed- 23`<br>`Accel- 6f`<br>`Decel- 4f`
 - A: d 10 > 15, e 20 > 17
-- B: d 10 > 15, e 17 > 15, Hit trail improved
-- AA/BB: d 20 > 14, e 25 > 21, Hit trail improved
+- B: d 10 > 15, e 17 > 15, Hit trail adjusted
+- AA/BB: d 20 > 14, e 25 > 21, Hit trail adjusted
 - AB: d 20 > 15, e 25 > 22
-- BA: d 20 > 15, h 10-13 > 10-14, e 31 > 27
-- AAA/ABB: d 25 > 24
-- ABA: d 25 > 26, Hit trail improved
-- BAA: d 25 > 22	
-- BAB: d 25 > 19
-- BBA: d 25 > 28
-- BBB: d 25 > 24, h 10-13 > 10-14, e 31 > 27
-- Ether: d 20 > 24, h 15 > 13
+- BA: d 20 > 15, h 10-13 > 10-14, e 31 > 28
+- AAA: e 30 > 28
+- AAB: d 25 > 24, e 30 > 26
+- ABA: d 25 > 26, e 31 > 30, h 15-24 > 15-23, Hit trail adjusted
+- ABB: d 25 > 24, e 30 > 28
+- BAA: d 25 > 22
+- BAB: d 25 > 18, e 35 > 34
+- BBA: d 25 > 26, e 41 > 40
+- BBB: now Dropkick, d 25 > 28, e 30 > 28
+- Ether: d 20 > 24, h 15 > 13, e 20 > 19
 
-She originally felt a bit clunky even though her attacks chained. Her new speed is a welcome change with her enders taking a small hit in return. She also had her Ether buffed to better represent Elly's prowess. All of this resulted in a nice foil to Weltall.
+The boss version was used here. Half of her enders were popups and made those strings unsafe. Fast-hitting moves with too much recovery left her in mediocrity. Following the new speed tweaks, changes were made that ended up making her a foil to Weltall, such as weakening her enders a little and buffing her Ether.
 
 #### Heimdall (Heimdal)
-- A/B: d 10 > 12
-- AA/AB/BA/BB: d 20 > 10
-- AAA/AAB/ABB/BBB: d 25 > 22
-- ABA/Ether: d 20 > 18
-- BAA/BAB/BBA: d 25 > 20
-
-This Gear attacks incredibly fast, so I decided to lower his damage in order to create more emphasis on combos utilizing the Blank mechanic, as well as weaken his ranged game. If you want an aggressive fighter, this is a great choice.
-
-#### Brigandier
-- A: d 10 > 15, e 25 > 21
-- B: d 10 > 18, e 25 > 23, no pushback
-- AA: d 20 > 15
-- AB: d 20 > 15, e 25 > 24
-- BA: d 20 > 15, e 38 > 35
-- BB: d 20 > 15, e 31 > 27
-- AAA: d 25 > 30
-- AAB: h 11-15 > 11-19, 15-29 > 20-28
-- ABA: d 25 > 22
-- BAA/BAB: d 25 > 28
-
-I don't dislike Bart, but I do not find his Gears interesting to use. They're mid-range fighters, yet inconsistent, clunky, and gimmicky. This Gear's BA enders don't combo at all. They seem to be a mixup that might be interesting if it weren't for the fact that you fight on a 3D plane. I've fixed both Gears up to the best of my ability.
-
-#### Renmazuo
-- A: d 6 > 8
-- B: d 10 > 14
-- BA: d 20 > 14
-- BB: d 20 > 14, h 7-8 > 6-8
-- AAB: d 10 > 11
-- ABB: d 8 > 9
-- BAA: d 25 > 22
-- BAB/BBB: d 25 > 20
-- BBA: d 25 > 24
-- Ether: d 20 > 16
-
-Being a ranged fighter doesn't exactly mean much when non-homing projectiles are easy to dodge. At the very least, it does mean you can keep people away while they need to stay on the move, which lets you cool off faster than your opponent. This Gear had lower damage than his Omnigear counterpart, but I decided to improve his ranged damage since it was slower.
-
-#### Stier
-- A: d 15 > 20, e 19 > 18
-- B: d 15 > 20
-- AA/AB/BB: d 25 > 20
-- BA: d 25 > 18
-- AAB/BAA: d 30 > 35
-- ABA: d 30 > 28
-- BAB: d 30 > 32
-- BBB: Hit trail improved
-- Ether: e 30 > 28
-
-This Gear needed to remain good to some extent as your final opponent. His power and speed are still intact, and he now recovers just a bit faster from Ether Bullets, which remains his weakness.
-
-#### Bladegash
-- A: d 10 > 15, Hit trail improved
-- B: d 10 > 15
-- AA: d 20 > 15, h 1-6 > 3-7
-- AB: h 7-13 > 6-12
-- BA: d 20 > 15
-- BB: d 20 > 15
-- AAA: h 4-12 > 4-13
-- AAB: d 25 > 24
-- ABB: d 25 > 20, h 7-13 > 6-12
-- BAA/BAB: Hit trail improved
-- BBB: d 25 > 22
-
-A Gear that seems really strong, although her sword could easily miss the opponent. There have been some attempts to fix that and it's better than it originally was, despite not being 100% consistent. I haven't figured how to make her stand out yet as far as damage is concerned.
-
-#### Siebzehn (Seibzehn)
-- A: d 20 > 22, e 32 > 29
-- B: d 42 > 44
-- AA: e 36 > 32
-- AB: d 24 > 20, e 29 > 27
-- AAA: d 28 > 48
-- AAB: d 28 > 24
-- ABA: d 28 > 50
-
-This Gear is among the best in combat, but pitiful in the Arena. His strings did underwhelming damage for how slow he was, and only one actually worked. His ranged attacks, while decent, weren't good enough to make up for that. His improved speed allows for a second working string, and the enders that remain too slow now do a substantial amount of damage to compensate.
-
-#### Crescens
-- A: d 10 > 15
-- B: d 10 > 15, e 19 > 16
-- AA/AB/BB: d 20 > 15
-- BA: d 20 > 15, h 12-16 > 12-17, lower dive, pushback added
-- AAB: d 25 > 20
-- BAA: d 25 > 24
-- BAB: d 25 > 28
-- BBA: d 25 > 22
-
-I'm not sure where exactly to go with this Gear yet. I'd love to give her aerial prowess, but sadly, jumping strikes don't exist, contrary to what the game might tell you. Her only major issue was her BA attack whiffing, which is now far less likely to happen.
-
-#### Chu-Chu
-- A: Punch, d 20 > 28, e 31 > 30
-- B: Kick, d 20 > 30, e 31 > 30
-- #A: Long Hop. d 30 > 18, e 31 > 30
-- #B: Hip Bump, d 30 > 20, e 31 > 30
-- ##A: Small Hop, d 35 > 38, e 31 > 30
-- ##B: Flip Kick, d 35 > 32, e 31 > 30
-
-Another awful character. What she had originally seemed arbitrary and created many gaps in her attacks. Streamlining her strings not only lets her combo properly, she can mix them to optimize damage or speed. Her six attacks now each correspond to a certain part of her AAA and BBB strings.
-
-#### Weltall 2
-- A/B: d 10 > 16
-- AA: d 20 > 15, e 18 > 17
-- AB/BA/BB: d 20 > 16
-- AAA: Hit trail improved
-- AAB: d 25 > 30
-- ABA: Second hit has Hit trail improved
-- ABB/BBB: d 25 > 22
-- BAA: d 25 > 26
-- BBA: d 25 > 24
-
-There are subtle differences in speed between the two Weltalls, but the larger size is a double-edged sword as far as reach and consistency are concerned. It's a shame there aren't any other differences to help make them more unique, as I'd like to switch up the strings and give this Gear attacks Fei learned past this point.
-
-#### Xenogears
-- A: d 10 > 15, e 28 > 27
-- B: h 13 > 14
-- AA: d 20 > 15, e 28 > 27
-- AB: d 20 > 15
-- BA: d 7 > 5, h 4 > 5
-- AAA: d 15 > 16
-- BBA: d 10 > 8
-- BBB: d 15 > 12
-
-The titular Gear was part of the reason why back-hits were nerfed. Being able to shoot homing projectiles without using heat is strong, which this Gear had in spades. His melee strings remain inconsistent unlike other Gears to give him some sort of weakness and balance his zoning potential. While still powerful, he should be easier to approach.
-
-#### El-Regulus (El-Regrs)
-- A/B: d 10 > 14
-- AA/AB/BB: d 20 > 14
-- BA: d 20 > 16, h 5-21 > 7-22, e 29 > 27
-- AAA/AAB/ABB/BAA/BAB/BBA/BBB: d 25 > 22
-- ABA: d 25 > 10, each hit lasts longer
-- Ether: d 20 > 24
-
-As a semi-hidden Gear, it's disappointing that she is a mixed bag. Her attacks are inconsistent despite being fast: A doesn't properly cover in front of her, and some strings flow poorly. This has been fixed mostly, although her lowered damage does allow for more combos.
-
-#### El-Fenrir
-- A: d 10 > 16, h 8-12 > 8-13, e 24 > 23, no longer hits twice
-- B: d 10 > 14, h 10-15 > 10-16, e 21 > 20
-- AA: d 20 > 16, 
-- AB: d 20 > 12, h 4-8 > 4-9
-- BA: d 20 > 18
-- BB: d 20 > 16, e 17 > 16
-- AAB: d 25 > 30
-- ABB: d 28 > 30
-- BAA: d 25 > 28
-- BAB: d 18 > 14, h 17-27 > 17-28
-- BBB: d 25 > 18, h 2-8 > 2-6, e 20 > 19
+> `Armor- 290`<br>`Ether- 145`<br>`Combo- 75`<br>`Speed- 24`<br>`Accel- 7f`<br>`Decel- 6f`
+- A: d 10 > 12
+- B: d 10 > 12
+- AA: d 20 > 11, h 3-5 > 3-6, Hit trail adjusted
+- AB: d 20 > 11, h 4-6 > 4-7, Hit trail adjusted
+- BA: d 20 > 13, e 25 > 21, Hit trail adjusted
+- BB: d 20 > 12
+- AAA: d 25 > 22, e 23 > 21, Hit trail adjusted
+- AAB: d 25 > 24, sticks further out
+- ABA: d 20 > 17, e 44 > 40, second hit moves further out
+- ABB: d 25 > 23
+- BAA: d 25 > 21, h 5-8 > 4-8, e 32 > 27
+- BAB: d 25 > 20, e 18 > 16
+- BBA: d 25 > 20, e 22 > 20
+- BBB: d 25 > 17, h 7-12 > 6-12, e 24 > 21
 - Ether: d 20 > 18
 
-This Gear retains some aspects of Heimdall, but he hits harder when using his blade. Part of the reason why is because he doesn't have the same agility. His strings are sensitive to slopes that his thin weapon makes hard to address, but it seems like a fair weakness.
+This Gear was proof that speed dominated the original meta, with only slow Ether bullets stopping him from being objectively superior to Weltall. He was also one of the few instances where lowering the damage was enough to balance him, and remains the only fighter who has access to more intricate combos despite the low limit.
 
-#### El-Andvari
-- A: d 10 > 15, e 28 > 27
-- B: d 10 > 15, e 17 > 16
-- AA: d 20 > 15, e 28 > 27
-- AB: d 20 > 15, e 25 > 23
-- BA: d 20 > 15, e 24 > 21
-- BB: d 20 > 15
-- AAB/ABA: Hops up instead of forward
-- BAB: h 17-27 > 17-28
-- Ether: d 12 > 15
 
-Like Brigandier, I don't quite know what to do with this Gear. I do believe this one is better than the predecessor, however, although BAA needs some adjustment to properly hit in front. I also fixed him up to the best of my ability.
+#### Brigandier
+> `Armor- 305`<br>`Ether- 144`<br>`Combo- 96`<br>`Speed- 21`<br>`Accel- 8f`<br>`Decel- 6f`
+<br>(Desert+)
+- A: d 10 > 16, e 25 > 20, Advance on
+- B: d 10 > 17, e 25 > 23, no pushback
+- AA: d 20 > 16, Advance on
+- AB: d 20 > 18, e 25 > 22, Advance on
+- BA: now Twin Crack, d 20 > 18, e 25 > 22
+- BB: d 20 > 16, e 31 > 24, Advance on
+- AAA: d 25 > 30, e 37 > 34, Advance on
+- AAB: h 11-15 > 11-19, 15-29 > 20-28, Advance on
+- ABA: d 25 > 26, Advance on
+- ABB: now Divekick, d 35 > 32, Advance on
+- BAA: d 25 > 26, e 31 > 27, Advance on, backward movement reduced
+- BAB: d 25 > 35, e 42 > 40, Advance on
+- BBA: Advance on
+- BBB: e 24 > 23, Advance on
+- Ether: d 20 > 19
 
-#### El-Renmazuo
-- A: d 8 > 6
-- B: d 10 > 15
-- BA/BB: d 22 > 14
-- AAA: d 10 > 8
-- AAB: d 10 > 9
-- ABA/BAA: d 25 > 22
-- ABB: d 10 > 7
-- BAB: d 25 > 19
-- BBB: d 25 > 22, h 1-6 > 2-7
-- Ether: d 20 > 16
+Bart is cool, but I found his Gears boring here. The crimson mid-range pirates had many flaws. This one had no scooting attacks, a double-hit which cut off the first hit too early, and a 2D mixup too slow to actually work and preceded an attack you could dodge. Though some quirks remain, he's far more functional now as a mini-powerhhouse.
 
-I had no idea how to balance this Gear until I took a closer look at the speed of the Renmazuos' attacks. With this Gear being the faster shot, I decide to give that damage to his weaker counterpart and keep his strikes stronger instead. Viable? I don't know, but he's certainly unique.
+#### Renmazuo
+> `Armor- 295`<br>`Ether- 143`<br>`Combo- 78`<br>`Speed- 25`<br>`Accel- 7f`<br>`Decel- 6f`
+- A: d 6 > 10, e 22 > 21
+- B: d 10 > 14
+- A# e 10 > 8
+- BA: d 20 > 14
+- BB: d 20 > 14, h 7-8 > 6-8
+- AAA: d 10 > 12, e 49 > 32
+- AAB: d 10 > 13, e 46 > 30
+- ABA: d 25 > 28, e 37 > 33
+- ABB: d 8 > 11, e 45 > 32
+- BAA: d 25 > 22, e 45 > 32
+- BAB: d 25 > 20, e 31 > 28
+- BBA: d 25 > 24, e 18 > 17
+- BBB: d 25 > 20, e 27 > 24
+- Ether: d 20 > 18
 
-#### El-Stier
+Being a ranged Gear means nothing if you're left open during non-homing attacks. That was largely why I lowered the recovery. At the very least, he could cool off faster than his opponent by forcing them to stay on the move. I took a bit off his Ether to compensate for his projectiles.
+
+#### Stier
+> `Armor- 310`<br>`Ether- 146`<br>`Combo- 120`<br>`Speed- 20`<br>`Accel- 10f`<br>`Decel- 7f`
 - A: d 15 > 20, e 19 > 18
-- B: d 15 > 20
-- AA: d 25 > 20, e 22 > 21
-- AB: d 25 > 20
-- BA: d 25 > 20, e 18 > 17
-- BB: d 25 > 18
-- AAB/BAB: d 30 > 35
-- BAA: d 30 > 32
-- BBA: d 30 > 28
+- B: d 15 > 20, Hit trail adjusted
+- A#: d 25 > 20
+- BA: d 25 > 18, e 18 > 14
+- BB: d 25 > 20, e 23 > 21
+- AAA: e 21 > 19
+- AAB: d 30 > 35, e 27 > 26
+- ABA: d 30 > 28, e 18 > 14
+- ABB: e 23 > 21, Hit trail adjusted
+- BAA: d 30 > 35, e 27 > 25
+- BAB: d 30 > 32, e 25 > 23
+- BBA: e 19 > 18
+- BBB: d 30 > 32, Hit trail adjusted
 - Ether: e 30 > 28
 
-Being Rico's Gear, he received similar tweaks to the predecessor to keep him on the same level. His altered moveset does little to change his overall strengths and weaknesses.
+If there were a grappler, Stier would have been it. Grabs might be a bit too hard to add, however. As your final opponent, both his damage and frame data surpass Weltall's, and his only negative was his Ether Bullets havnig just as much startup as recovery. Slower movement helps balance his melee prowess while the better armor solidifies his tankiness.
 
-#### Ganador
-- A: d 10 > 20
-- B: d 10 > 22
-- #A: d 20 > 25
-- AB: changed to match BB
-- #B: d 20 > 30
-- ABA/ABB: Removed
+#### Bladegash
+> `Armor- 305`<br>`Ether- 144`<br>`Combo- 82`<br>`Speed- 26`<br>`Accel- 8f`<br>`Decel- 6f`
+- A: d 10 > 16, Hit trail adjusted
+- B: d 10 > 15, e 24 > 23
+- AA: d 20 > 15, h 1-6 > 3-7, Hit trail adjusted
+- AB: h 7-13 > 6-12, Hit trail adjusted
+- BA: d 20 > 14
+- BB: d 20 > 14, e 20 > 19
+- AAA: d 25 > 26, h 4-12 > 4-13, e 27 > 25, Hit trail adjusted
+- AAB: Hit trail adjusted
+- ABA: d 25 > 30, e 41 > 39, Hit trail adjusted
+- ABB: d 25 > 20, h 7-13 > 6-12, Hit trail adjusted
+- BAA: Hit trail adjusted
+- BAB: d 25 > 28, Hit trail adjusted
+- BBA: Unchanged
+- BBB: d 25 > 24, e 18 > 17
+- Ether: h 15 > 16
 
-My favorite Gear, and the first tournament fight (not that it matters as a scripted battle). Slow attacks, but fast Ether shots. Some extra damage was all he needed for his strings to work. His 3-attack strings did the same damage as his 2-hit enders to keep him balanced, but were removed for more flexibility via Blanking. The route can be done by pressing A, L1/O, B. Curiously, he has damage for a BBB attack in his table despite not having one.
+A Gear that seems really strong, although her weapon missed at times. It seems that her swings didn't fully cover the sword. With damage tweaked similarly to El-Fenrir, she is a bit stronger for being overall slower.
 
-#### Titan
-- A: d 10 > 15, e 51 > 48, first hit has no pushback
-- B: d 10 > 18, e 25 > 19
-- AA: d 20 > 15
-- AB: d 20 > 15, e 25 > 19
-- BA: d 20 > 28
-- BB: d 20 > 25
-- AAA/ABA: d 25 > 28
-- Ether: d 20 > 24
+#### Siebzehn (Seibzehn)
+> `Armor- 330`<br>`Ether- 143`<br>`Combo- 116`<br>`Speed- 21`<br>`Accel- 7f`<br>`Decel- 5f`
+- A: d 20 > 22, e 32 > 29
+- B: d 42 > 60
+- AA: e 36 > 31
+- AB: d 24 > 20, e 29 > 27
+- AAA: d 28 > 48
+- AAB: d 28 > 20
+- ABA: d 28 > 50, e 37 > 36
+- ABB: d 28 > 35, e 33 > 32
+- Ether: Unchanged
 
-This Gear received some tweaks to make most of his combos works, but he still has a few issues. He should be less of a pushover now.
+This Gear is among the best in combat, yet pitiful in the Arena. Most of his attacks were weaker and slower than Stier's. His ranged attacks, while decent, failed to make up for ABB being the only working string. AAB now works, and the enders still too slow at least do a substantial amount of damage if they connect.
 
-#### Wind Shaver (WShaver)
+#### Crescens
+> `Armor- 280`<br>`Ether- 144`<br>`Combo- 102`<br>`Speed- 29`<br>`Accel- 5f`<br>`Decel- 4f`
+- A: d 10 > 17
+- B: d 10 > 17, e 19 > 16
+- AA: d 20 > 17, e 25 > 23
+- AB: d 20 > 17
+- BA: d 20 > 18, h 12-16 > 12-17, lower dive, pushback added
+- BB: d 20 > 17
+- AAA: d 25 > 28
+- AAB: d 25 > 22
+- ABA: d 25 > 28
+- ABB: d 25 > 26, e 29 > 27
+- BAA: d 25 > 26
+- BAB: d 25 > 30
+- BBA: d 25 > 28
+- BBB: d 25 > 26, e 30 > 28, pops up
+- Ether: d 20 > 25, h 15 > 13, e 18 > 17
+
+I didn't know what to do with her for the longest time. She probably would have been an aerial fighter if aerial melee attacks actually existed. She was eventually adjusted to reflect her RPG stats with an unparalled ratio between her damage output and mobility at the cost of low durability.
+
+#### Chu-Chu
+> `Armor- 320`<br>`Ether- 144`<br>`Combo- 105`<br>`Speed- 22`<br>`Accel- 8f`<br>`Decel- 6f`
+- A: Punch, d 20 > 28, e 31 > 29
+- B: Kick, d 20 > 30, h 19-23 > 19-24, e 31 > 29
+- #A: Long Hop, d 30 > 18, h 19-22 > 18-22, e 31 > 30
+- #B: Hip Bump, d 30 > 20, e 31 > 28
+- ##A: Small Hop, d 35 > 40, h 12-16 > 11-16, e 31 > 28
+- ##B: Flip Kick, d 35 > 32, e 31 > 30
+- Ether: d 30 > 35 h 16 > 15, e 17 > 16
+
+Yes, the fanbase hates her, but I can't ignore the buffs she needs as a main character. The strings she had originally made no sense and left gaps in her attacks. With six different attacks, they now each correspond to a certain part in her string that chu can mix for damage or speed. It may still be hard for her to land a hit, but the new order lets her combo properly for a lot of damage if she does.
+
+#### Weltall 2
+> `Armor- 285`<br>`Ether- 145`<br>`Combo- 104`<br>`Speed- 23`<br>`Accel- 7f`<br>`Decel- 5f`
 - A: d 10 > 18
-- B: d 10 > 25
-- AA/BB: d 20 > 15
+- B: d 10 > 18, e 21 > 19
+- AA: d 20 > 17, e 18 > 17
 - AB: d 20 > 18
-- BA: d 20 > 25
-- AAA/ABB/BBA: d 25 > 18
-- ABA/BAB: d 25 > 15
+- BA: d 20 > 18
+- BB: d 20 > 17, e 26 > 24
+- AAA: d 25 > 27, e 28 > 26, Hit trail adjusted
+- AAB: d 25 > 32, h 16-20 > 15-20, e 30 > 29
+- ABA: Second hit made more consistent
+- ABB: d 25 > 24
+- BAA: d 25 > 30
+- BAB: d 25 > 28
+- BBA: d 25 > 27, e 25 > 24, no Advance
+- BBB: d 25 > 28
 - Ether: d 20 > 22
 
-Another Gear with seemingly arbitrary strings. No attempt has been made to streamline them since he only has 3 attacks, but at the very least, they are improved and now do consistent damage regardless of where they are in the string.
+Upgraded Gears are meant to be superior, but I can't properly translate that to a balanced environment. The differences between the two Weltalls only being subtle made it hard to deviate them until it became possible to alter attributes. His larger size plays into the strengths and weaknesses added to this Gear seamlessly, making a solid Gear even better for those with more experience.
+
+#### Xenogears
+> `Armor- 270`<br>`Ether- 145`<br>`Combo- 68`<br>`Speed- 19`<br>`Accel- 9f`<br>`Decel- 7f`
+- A: d 10 > 16, e 28 > 27
+- B: e 25 > 24, no Advance
+- AA: d 20 > 16, e 28 > 27
+- AB: d 20 > 18
+- BA: Trail removed
+- BB: e 25 > 24, no Advance
+- AAA: d 15 > 17, e 72 > 69
+- AAB: e 30 > 25
+- ABA: Unchanged
+- ABB: Unchanged
+- BBA: Unchanged
+- BBB: e 31 > 28
+- Ether: d 20 > 22
+
+Unlike Weltall 2, Xenogears is a completely different beast and generally seen as the best in the game. System changes make Big X's awesome zoning prowess less overwhelming by lowering the free damage his onslaught of homing shots gave. He also has the worst durability in the game. His overall gameplay is otherwise intact, including his poor melee, along with some minor buffs in return. There is a damage nerf ready for the projectile enders in case he's still broken, but I'd rather not risk laming him unless absolutely necessary.
+
+#### El-Regulus (El-Regrs)
+> `Armor- 275`<br>`Ether- 144`<br>`Combo- 70`<br>`Speed- 24`<br>`Accel- 7f`<br>`Decel- 5f`
+- A: d 10 > 12, reaches in front of her
+- B: d 10 > 13, e 19 > 18
+- AA: d 20 > 12
+- AB: d 20 > 13, h 8-18 > 8-13
+- BA: d 20 > 14, h 5-21 > 9-20, e 29 > 21
+- BB: d 20 > 12, e 22 > 21
+- AAA: d 25 > 22
+- AAB: d 25 > 23, e 30 > 27
+- ABA: d 25 > 6, each hit lasts longer, e 43 > 42
+- ABB: d 25 > 22, e 22 > 21
+- BAA: d 25 > 21, e 32 > 29
+- BAB: d 25 > 28, e 34 > 32
+- BBA: e 27 > 26
+- BBB: d 25 > 24. e 30 > 25
+- Ether: d 20 > 24
+
+As a semi-hidden Gear, some serious oversights held her back from what she should have been. The frame of animation where A swings in front of her gets skipped, her multi-thrust skips possible hits, and some strings are too slow to combo. BAB was the only thing I couldn't fix. Her damage was slightly lowered to help level out her speed.
+
+#### El-Fenrir
+> `Armor- 290`<br>`Ether- 144`<br>`Combo- 90`<br>`Speed- 25`<br>`Accel- 8f`<br>`Decel- 6f`
+- A: d 10 > 16, e 24 > 22, no longer hits twice, pushback added
+- B: d 10 > 15, h 10-15 > 10-16, e 21 > 20, pushback added
+- AA: d 20 > 15, h 1-6 > 3-6, pushback added
+- AB: d 20 > 14, h 4-8 > 4-9, e 13 > 12, pushback added
+- BA: d 20 > 18, pushback added
+- BB: d 20 > 16, e 17 > 16, pushback added
+- AAA: e 33 > 27
+- AAB: d 25 > 31, h 19-23 > 19-24, e 39 > 35
+- ABA: d 20 > 18, e 47 > 44, no Advance
+- ABB: d 28 > 32, h 13-18 > 16-20, e 32 > 29, no Advance
+- BAA: d 25 > 28, pops up, h 8-13 > 9-13, e 38 > 33 
+- BAB: d 18 > 11, each hit has longer duration, e 35 > 33
+- BBA: e 27 > 25
+- BBB: d 25 > 20, h 2-8 > 2-6, e 20 > 18
+- Ether: d 20 > 18
+
+This Gear retains some aspects of Heimdall, but lacks the same finesse. He hits harder when using his blade in exchange. His thin weapon causes problems with elevation that are hard to address, though it seems like a fair weakness for how strong he is.
+
+#### El-Andvari
+> `Armor- 300`<br>`Ether- 144`<br>`Combo- 90`<br>`Speed- 21`<br>`Accel- 8f`<br>`Decel- 6f`
+<br>(Desert+)
+- A: d 10 > 18, e 28 > 27
+- B: d 10 > 16, e 17 > 16
+- AA: d 20 > 17, e 28 > 24
+- AB: d 20 > 17, e 25 > 22, no Advance
+- BA: d 20 > 17, e 24 > 21
+- BB: d 20 > 16
+- AAA: Unchanged
+- AAB: d 25 > 30, no Advance
+- ABA: d 25 > 30, forward movement reduced
+- ABB: d 20 > 22
+- BAA: d 20 > 21, both hits adjusted to whiff less
+- BAB: h 17-27 > 17-28, e 42 > 39
+- BBA: d 25 > 28
+- BBB: e 26 > 25
+- Ether: d 12 > 20, e 31 > 18
+
+Like Brigandier, I had trouble with this Gear. I do believe this one is better with more coherent strings, although a few quirks were still present. I also fixed him up to the best of my ability. It turns out that the whips are a pain to properly adjust since they're spawned objects rather than a part of his model.
+
+#### El-Renmazuo
+> `Armor- 290`<br>`Ether- 143`<br>`Combo- 78`<br>`Speed- 24`<br>`Accel- 7f`<br>`Decel- 6f`
+- A: e 21 > 20
+- B: d 10 > 15
+- A#: e 8 > 7
+- BA: d 22 > 14
+- BB: d 22 > 14
+- AAA: e 38 > 28
+- AAB: d 10 > 11, e 38 > 26
+- ABA: e 36 > 31
+- ABB: d 10 > 9, e 37 > 29
+- BAA: e 33 > 30
+- BAB: d 25 > 19, e 33 > 27
+- BBA: e 29 > 26
+- BBB: d 25 > 22, h 1-6 > 2-7
+- Ether: d 20 > 18
+
+This Gear did what Renmazuo wants to do but better. I had no idea how to balance him until looking closer at the speed of their attacks. This one shot faster, so I gave the other stronger projectiles and this one slightly better melee damage, alongside tweaks similar to what the predecessor had gotten.
+
+#### El-Stier
+> `Armor- 305`<br>`Ether- 146`<br>`Combo- 124`<br>`Speed- 20`<br>`Accel- 10f`<br>`Decel- 8f`
+- A: d 15 > 20, h 5-13 > 5-10, e 19 > 17
+- B: d 15 > 20
+- AA: d 25 > 20, h 6-13 > 6-14, e 22 > 19
+- AB: now Low Punch, d 25 > 20
+- BA: d 25 > 20, e 18 > 17
+- BB: d 25 > 18
+- AAA: d 30 > 32, e 32 > 30
+- AAB: d 30 > 35, e 31 > 28
+- ABA: d 30 > 34, e 43 > 40
+- ABB: d 30 > 32, e 25 > 23
+- BAA: d 30 > 32, e 31 > 29
+- BAB: d 30 > 35, e 39 > 38, forces knockdown, Hit trail adjusted
+- BBA: d 30 > 28, no Advance
+- BBB: e 24 > 21, no Advance
+- Ether: d 20 > 21, e 30 > 28
+
+He didn't feel much different from Stier, so most adjustments between the two were in line with each other. This Gear gets a few extra buffs to help justify the lower HP as an Omnigear.
+
+#### Ganador
+> `Armor- 310`<br>`Ether- 143`<br>`Combo- 80`<br>`Speed- 21`<br>`Accel- 11f`<br>`Decel- 9f`
+- A: d 10 > 20
+- B: d 10 > 22, e 36 > 34
+- #A: d 20 > 25, h 1-16 > 4-16
+- AB: matches BB
+- #B: d 20 > 30, e 31 > 29, popup hit
+- ABA: Removed
+- ABB: Removed
+- Ether: Unchanged
+
+My favorite Gear. With fast Ether shots, what held him back was a lack of damage on his slow swings. I had the B# and AB# enders do the same damage to prevent overtuning him, but 3-strings were removed for more flexibility via Blanking. That route can still be done with A, L1/O, B.
+
+#### Titan
+> `Armor- 310`<br>`Ether- 140`<br>`Combo- 90`<br>`Speed- 19`<br>`Accel- 9f`<br>`Decel- 7f`
+- A: d 10 > 15, e 51 > 48, first hit has no pushback
+- B: d 10 > 18, e 25 > 19
+- AA: d 20 > 19, e 27 > 25
+- AB: d 20 > 18, e 25 > 19
+- BA: d 20 > 30, e 31 > 29
+- BB: d 20 > 25, e 46 > 40
+- A#A: d 25 > 32, e 31 > 29
+- AAB (New) Hammer Drop d 30
+- ABB: now Side Swing, d 25 > 31
+- Ether: d 20 > 25, e 51 > 46
+
+This Gear had several kinks, but as an early fight, I can see why he was weak. He becomes far less of a pushover with working combos and good damage, yet still cannot do Ether in the air without the dash-slope exploit..
+
+#### Wind Shaver (WShaver)
+> `Armor- 300`<br>`Ether- 140`<br>`Combo- 68`<br>`Speed- 18`<br>`Accel- 6f`<br>`Decel- 5f`
+- A/AB/AAA/ABB/BBA: d 18, e 31 > 29
+- AA/BB/ABA/BAB: d 15, e 21 > 19
+- B/BA/AAB/BAA/BBB: d 25, e 31 > 27
+- Ether: d 20 > 22, h 16 > 12, e 17 > 13
+
+As a Gear with arbitrary strings and few attacks, there was little effort to make him competitive. I think he's worse than Tin Robo. At the very least, his attacks are improved and do consistent damage regardless of their position in the string.
 
 #### Firewheel
-- A: d 10 > 15
-- B: d 10 > 14, e 21 > 19
-- AA: d 20 > 14, e 21 > 19
-- AB/BA: d 20 > 15
-- BB: d 20 > 18
-- AAA: d 25 > 35
+> `Armor- 320`<br>`Ether- 146`<br>`Combo- 92`<br>`Speed- 30`<br>`Accel- 12f`<br>`Decel- 10f`
+- A: d 10 > 16
+- B: d 10 > 15, e 21 > 18
+- AA: d 20 > 15, e 21 > 19
+- AB: d 20 > 18
+- BA: d 20 > 18, e 43 > 36, hits slightly higher
+- BB: d 20 > 20
+- AAA: d 25 > 35, e 52 > 48
+- AAB: Unchanged
+- ABA: e 43 > 36, hits slightly higher
 - ABB: d 6 > 8
-- BAA/BBB: d 25 > 28
-- BBA: d 25 > 22
+- BAA: d 25 > 28, h 11-31 > 5-31, e 41 > 40
+- BAB: d 25 > 30, e 29 > 28
+- BBA: d 25 > 22, e 28 > 24
+- BBB: d 25 > 20
+- Ether: Unchanged
 
-He has a rather neat design, and does have a few things holding this Gear back. Being perceived as easy despite being so far in the tourney prompted a few buffs to hopefully put him on the same level as Hatamoto.
+This Gear has a rather neat design, but does have a few things holding him back. Being perceived as easy despite being so far in the tourney (and an endgame enemy according to the code) prompted some buffs to put him closer to the same level as Hatamoto. Since he rolls around, I thought it might be interesting to make his mobility rather polarized.
 
 #### SilverStar
-- A: d 10 > 14
-- B: d 10 > 12
-- AA/AB/BA/BB: d 20 > 12
-- AAA/BAA/BAB/BBB: d 25 > 20
-- ABA: d 25 > 18
-- ABB: d 25 > 22
-- BBA: d 25 > 14
+> `Armor- 290`<br>`Ether- 144`<br>`Combo- 80`<br>`Speed- 26`<br>`Accel- 8f`<br>`Decel- 6f`
+- A: d 10 > 15
+- B: d 10 > 13
+- AA: d 20 > 14
+- AB: d 20 > 13, e 15 > 13
+- BA: d 20 > 14. e 16 > 15
+- BB: d 20 > 14, e 18 > 16
+- AAA: d 25 > 22, e 17 > 16
+- AAB: d 25 > 24, e 33 > 31
+- ABA: d 25 > 20, e 19 > 18
+- ABB: d 25 > 24, e 30 > 28
+- BAA: d 25 > 21, h 9-14 > 9-16, e 27 > 26, uses popup state
+- BAB: d 25 > 23, e 30 > 29
+- BBA: d 25 > 14, h 5-11 > 5-12, e 25 > 24, 2nd hit uses normal state
+- BBB: d 25 > 22, e 31 > 30
 - Ether: d 20 > 18, h 15 > 16
 
-Undoubtedly deserving of the penultimate story fight with speed outclassing Stier's. His damage was lowered to compensate for his fast attacks, but remains just as dangerous with the new mechanics in place.
+Undoubtedly deserving of the penultimate story fight with speed outclassing Stier's. After the nerfs to his Ether, his damage was lowered only slightly to keep the threatening prowess he has at close-range intact.
 
 #### Musha
-- A: d 10 > 25, e 31 > 30, has slightly more reach
+> `Armor- 280`<br>`Ether- 144`<br>`Combo- 64`<br>`Speed- 25`<br>`Accel- 8f`<br>`Decel- 6f`
+- A: d 10 > 25, e 31 > 30, has` slightly more reach
 - B: d 10 > 12, e 31 > 30
 - BA: d 10 > 16, e 31 > 30
 - BB: d 8 > 10
+- Ether: Unchanged
 
-This Gear received buffs to be somewhat competitive in case people actually liked zoning. This makes him more challenging for the story, but his aggression stays the same.
+This Gear received buffs to be somewhat competitive in case people actually liked zoning. This makes him more challenging for the story, but any strategy stays the same.
 
 #### Hatamoto
-- A: d 10 > 16
-- B: d 10 > 15, e 25 > 24
-- #A: d 20 > 15
-- #B: d 20 > 18
-- AAB/ABA: e 25 > 24
-- #BB: d 25 > 18
+> `Armor- 305`<br>`Ether- 143`<br>`Combo- 84`<br>`Speed- 24`<br>`Accel- 7f`<br>`Decel- 5f`
+- A: d 10 > 16, h 14-21 > 14-20
+- B: d 10 > 15, h 8-17 > 8-16, e 25 > 22
+- #A: d 20 > 15, e 22 > 21
+- #B: d 20 > 14
+- #AA: d 25 > 24, e 25 > 23
+- AAB: d 25 > 24, h 8-17 > 8-16, e 25 > 22
+- ABA: d 25 > 24, h 8-17 > 8-16, e 25 > 22
+- #BB: d 25 > 20
+- BAB: h 14-21 > 14-20
+- BBA: d 25 > 24, e 22 > 21
+- Ether: d 20 > 19, e 20 > 18
 
-Thought of as solid in the original, he has been tweaked only slightly to remain such, although his signature twirls were adjusted for consistency and to prevent making #BA always the optimal combo.
+Mainly thought of as solid in the original due to the twirls. Balancing them was a little difficult since his #BA enders were normal attacks, but I found a good solution. He gets a slight damage reduction to compensate for the new speed.
 
 #### Backfirer
-- A: d 8 > 10, shoots 1 frame later
-- B: Homes in on the enemy
+> `Armor- 275`<br>`Ether- N/A`<br>`Combo- 64`<br>`Speed- 20`<br>`Accel- 9f`<br>`Decel- 7f`
+- A: Homes in, d 20 > 24, e 41 > 40
+- B: d 8 > 10, h 1 > 2
 
-An intentionally-weak Gear made decent on accident with one change. The cannon shot was way too slow to ever actually hit, so I made it home. I somewhat regret making this change since its core issue of being so easy to dodge was fixed too well. There's no reason to remove it, so I toned down the side turret instead.
+[DEV NOTE REDACTED: DISPARAGE THIS GEAR AT YOUR OWN PERIL.]
 
 #### Shinobi
-- A: d 15 > 18
-- B: d 16 > 20
-- AA: d 30 > 20
-- AB: d 30 > 18
-- Ether: d 23 > 24
+> `Armor- 295`<br>`Ether- 143`<br>`Combo- 64`<br>`Speed- 29`<br>`Accel- 5f`<br>`Decel- 5f`
+- A: d 15 > 18, e 31 > 27
+- B: d 16 > 25, e 31 > 29. knocks down
+- AA: d 30 > 28, e 31 > 27
+- AB: d 30 > 25, e 31 > 30, h 9-14 > 9-15, starts a bit further out
+- BA: e 31 > 29
+- Ether: d 23 > 24, h 16 > 15, e 17 > 16
 
-I think I nerfed his enders because they were too similar in frame data, but I haven't gotten around to the real improvements for him yet. He's going to chain faster, and will stick further out during AB. 
+I think I nerfed his enders because they were too similar in frame data, but I tried to speed him up starters in return. The only issue that needs to be addressed now is the lack of range on AB, which is oddly animated.
 
 #### Wyrm
+> `Armor- 315`<br>`Ether- 144`<br>`Combo- 96`<br>`Speed- 27`<br>`Accel- 6f`<br>`Decel- 5f`
+<br>(Desert+)
 - A: d 10 > 12
 - B: d 10 > 18
-- AA: d 20 > 18
-- AB/BA: d 20 > 15
-- BB: d 20 > 10
-- AAB: (New) d 10
-- ABA/BAB: d 25 > 20
-- BBA: (New) d 14
+- AA: d 20 > 18, e 31 > 29
+- AB: d 20 > 15, e 20 > 18
+- BA: d 20 > 15, e 20 > 18
+- BB: d 20 > 10, e 41 > 39
+- #AA/#BB: d 25 > 30, e 41 > 38
+- AAB: (New) Triple Wriggle, d 14, e 41 > 39
+- ABA: d 25 > 16
+- BAB: d 25 > 16
+- BBA: (New) Bite, d 28
+- Ether: Unchanged
 
-It's based on the Germanic dragons that appear like worms. I was reluctant to even select this monster at first, but grew adjusted to it when I learned it can slip through opponents between their legs. Crude humor aside, it is an interesting way to confuse your opponent. It has a full set of moves now even though some strings are still too slow to work. I'm not sure how much I can do to fix that, but I'll try.
+This creepy monster is based on the Germanic dragons who resemble worms. It can slip past certain Gears between their legs, which may confuse your opponent. It was hard to find combos that worked, so I tried to give the best variety I could.
 
 #### Tin Robo
+> `Armor- 300`<br>`Ether- 144`<br>`Combo- 94`<br>`Speed- 24`<br>`Accel- 9f`<br>`Decel- 7f`
 - A: d 10 > 15
-- B: d 10 > 15, e 30 > 25
-- AA/BA: d 20 > 25
-- BA: d 20 > 25
-- BB: d 20 > 15, e 29 > 24
+- B: d 10 > 16, e 30 > 25
+- AA: d 20 > 35, no Advance
+- AB: d 20 > 17, no Advance
+- BA: d 20 > 20, e 34 > 32
+- BB: d 20 > 16, e 29 > 24
 - AAA: Removed
-- ABB: d 25 > 20
+- ABA: (New) Flail, d 20
+- ABB: d 25 > 22, e 38 > 36
+- BBA: (New) Stomp, d 22
+- BBB: d 25 > 18,  e 34 > 32
+- Ether: Unchanged
 
-I saw some room for improvement despite being intentionally bad to some degree. It remains quite linear, but is no longer awful with faster B strings and the removal of its useless AAA attack.
+Despite being intentionally weak, all the possible improvement made it become around mid-tier. It should remain easy in the story with the buffs Weltall has. The high combo limit does not actually help it do longer strings since its enders are double-hits. As such, this Gear treads the line of being a handicap.
 
 #### Rankar
-- A/B: d 10 > 20
-- AAA/ABA/BAA/BBB: d 25 > 28
+> `Armor- 330`<br>`Ether- 146`<br>`Combo- 120`<br>`Speed- 23`<br>`Accel- 9f`<br>`Decel- 6f`
+- A: d 10 > 25, e 24 > 23
+- B: d 10 > 24, e 21 > 19
+- AA: d 20 > 25, e 18 > 17
+- AB: d 20 > 24, e 21 > 19
+- BA: d 20 > 25, e 24 > 23
+- BB: d 20 > 25, e 18 > 17
+- A#A: d 25 > 35, e 42 > 34
+- AAB: now Flame, d 25 > 38
+- ABB: d 25 > 40, e 37 > 33
+- B#A: d 25 > 35, e 42 > 34
+- B#B: d 25 > 40, e 37 > 33
+- BBB: d 25 > 38
+- Ether: d 20 > 30
 
-I don't think I can make him viable, but I did give him a nice damage buff to at least let him have something in return for his stiff attacks.
+Despite being the first boss you fight, having base damage for such a slow fighter just made him awful. The massive damage buff couldn't fix everything, although Blanking helps make some Enders properly combo.
 
 #### Etone
-- A/B: d 10 > 18
-- AB/BA: d 20 > 28
+> `Armor- 290`<br>`Ether- 141`<br>`Combo- 72`<br>`Speed- 23`<br>`Accel- 8f`<br>`Decel- 6f`
+- A: now poke, d 10 > 17, h 4-6, e 2 > 13
+- B: now homing shot, d 10 > 25
+- AA: (New) vertical swipe, d 28, h 18-30 > 18-25
+- AB: d 20 > 26, h 15-30 > 15-22
+- A#: Cosmetic trail timings altered to make hits clearer
+- BA: Removed
+- ABA: Removed
+- Ether: Unchanged
 
-Despite having fast projectiles, this Gear's physical attacks are too slow and unreliable for him to be viable. It's a shame, honestly. Who would have that the longer weapon would be inferior?
+For a while, this Gear was outright awful. The effort to make the pair unique made this one need to rely on projectiles to even use physical attacks. The unused poke attack was what it needed to be reasonably playable by being able to confirm into the slower attacks.
 
 #### Neo Etone
-- A: d 10 > 20
-- B: d 10 > 12
-- AB/BA: d 20 > 15
+> `Armor- 290`<br>`Ether- 141`<br>`Combo- 64`<br>`Speed- 23`<br>`Accel- 8f`<br>`Decel- 6f`
+- A: now homing shot, d 10 > 18, e 31 > 19
+- B: d 10 > 15, h 1-10 > 2-10, e 10 > 11
+- AB: Removed
+- BA: now overhead blast, Chalice lowered
+- BB: (New) lunge, d 22, h 10-30 > 9-30, e 31 > 29, no Advance
+- Ether: Unchanged
 
-The only reason this Gear is decent is because B and BA are easy to spam. His A and AB are quite slow. Even though it may seem like the Etones could be a fun or equal matchup, it's rather one-sided.
+The B attacks were so easy to spam while the A attacks were too slow to be reliable, but it was still better than the original. Amid being able to make the original more viable, this one also received a few buffs to help it stay good.
 
 #### Golem
-- A/B: d 10 > 15
-- AA/AB/BA/BB: d 20 > 15
+> `Armor- 315`<br>`Ether- 144`<br>`Combo- 84`<br>`Speed- 26`<br>`Accel- 11f`<br>`Decel- 9f`
+- A: d 10 > 15
+- B: d 10 > 16
+- AA: d 20 > 15
+- AB: d 20 > 15
+- BA: d 20 > 30
+- BB: d 20 > 14
+- AAA: Unchanged
+- AAB: d 25 > 22
+- ABA: e 34 > 33
+- ABB: d 25 > 28, e 35 > 34
+- BBB: d 25 > 24
+- Ether: Unchanged
 
-A surprisingly solid monster with fast attacks. Even though his AAA is too slow to be of any practical use, it's a useful gimmick to teach newer players the importance of movement.
+A monster surprisingly fun to play as. The changes it gets are relatively minimal with how rounded it is. Even though AAA is too slow to be of any practical use, it can teach newer players the importance of movement.
 
 #### Fixbot
-- A/B: d 10 > 15
-- AA/AB/BA/BB: d 20 > 15
+> `Armor- 305`<br>`Ether- 142`<br>`Combo- 90`<br>`Speed- 27`<br>`Accel- 8f`<br>`Decel- 6f`
+- All Melee attacks cause no pushback
+- All hit trails have been adjusted
+- A: d 10 > 16, e 31 > 24
+- B: d 10 > 15
+- AA: d 20 > 10, e 31 > 29
+- #B: d 20 > 15
+- BA: d 20 > 16, e 31 > 24
+- AAA: (new) Slow Jab. d 26
+- AAB: Otherwise unchanged
+- ABA: e 31 > 24
+- ABB: (new) Shock, d 18
+- BAA: (new) Fast Jab. d 25
+- BAB: d 25 > 26, e 31 > 24
+- BBA: d 25 > 18, e 31 > 29
+- BBB: (new) Fast Jab, d 25
+- Ether: d 20 > 17
 
-I have absolutely no idea what I'm going to do with this Gear. He only has three unique attacks that are spread out through four linear strings. With all of them melee, there's little room for flexibility.
+With only three unique attacks spread throughout four linear strings, this Gear may have been been limited to compensate the dumb AI's commitment to strings. I decided to fill in the blanks for a bit more flexibility, not that there was much to begin with. None of its melee attacks have pushback because I needed to make the multi-hit more consistent, and attack properties were shared between moves.
 
 #### Worker
-- B: d 10 > 20
-
-A limited Gear who needs his melee combos fixed. Once that's done, he shouldn't be awful by any means.
-
-#### Dozer
-- A: d 15 > 18
-
-This Gear might also benefit from chaining faster, but for now it gets a slight damage buff to make sure his string will work in the future. B will also home in on the opponent to make up for its slow speed.
-
-#### Death(scythe)
-- Unchanged
-
-Already possessing high damage, the only real improvement it needs is to attack faster, which will come next update. I may also switch around B and AB to give it a decent poking attack.
-
-#### Merman
-- A: d 10 > 14
-- B: d 8 > 12
-- AA/AB: d 20 > 14
-- AAA/ABA: d 25 > 22
-- AAB: (New) d 25
-- ABB: d 12 > 10
-
-Another hidden high-tier Gear. His projectiles were absurd, but nerfing back-hits has helped level him out without needing to nerf them. AAB is quite situational right now and was added to fill out his moveset. It will get refined later.
-
-#### Salvager
-- A: d 10 > 18
-- B: d 10 > 12, e 14 > 15
-- AA: d 20 > 18
-- AB: e 14 > 15
-- BB: d 20 > 14, e 14 > 15
-- AAA: d 25 > 22
-- AAB: d 0 > 25
-- BBB: d 25 > 20, e 14 > 15
+> `Armor- 295`<br>`Ether- 138`<br>`Combo- 68`<br>`Speed- 27`<br>`Accel- 7f`<br>`Decel- 5f`
+- A: d 15 > 12, e 31 > 16
+- B: d 10 > 15
+- AA: now Headbutt, d 30 > 12
+- AB: d 20 > 15
+- AAA: (New) Zoom, d 30, h 51-61 > 43-61, e 71 > 69
+- AAB: (New) Fire, d 15
 - Ether: d 20 > 12
 
-The best non-Hero Gear in the game. This small fellow could spam spins and Ether Bullets incredibly fast, and was used for 100% speedruns. Nerfs were inevitable, but hey: AAB does damage now.
+This mediocre Gear would have been alright if the second hit of both A attacks worked properly. A little creative compromise was needed to fix that, but it makes A far less of a commital now. Combine that with fast ethers and strong bullets, and you have the ability to poke, harass, and confirm however you wish.
+
+#### Dozer
+> `Armor- 300`<br>`Ether- N/A`<br>`Combo- 96`<br>`Speed- 20`<br>`Accel- 8f`<br>`Decel- 6f`
+- A: d 15 > 18, e 36 > 28
+- B: Homes in, e 61 > 59
+- AA: e 49 > 31
+- AB: (New) Double Spin, d 24, e 31 > 30
+- AAA: d 28 > 24, h 11-15 > 11-16, e 31 > 30
+- AAB: (New) Punch, d 28
+
+This Gear gets a slight damage buff, but can attack much faster now along with some more reliable strings for damage. It is still awfully slow, and not much more that can be done about that.
+
+#### Death(scythe)
+> `Armor- 325`<br>`Ether- 144`<br>`Combo- 96`<br>`Speed- 28`<br>`Accel- 4f`<br>`Decel- 12f`
+<br>(Ocean+)
+- A: e 62 > 57
+- B: Now Flame, e 31 > 30
+- AA: e 62 > 61
+- AB: Now Tail 2, e 62 > 60
+- Ether: Unchanged
+
+I am unsure what else I can do with this monster. Getting something to poke with is massive, but its strings stay rather useless with laggy, two-second attacks.
+
+#### Merman
+> `Armor- 290`<br>`Ether- 140`<br>`Combo- 88`<br>`Speed- 25`<br>`Accel- 5f`<br>`Decel- 11f`
+<br>(Ocean+)
+- A: d 10 > 14
+- B: d 8 > 12, e 51 > 48
+- AA: d 20 > 14, e 21 > 20
+- AB: d 20 > 18, e 26 > 25
+- AAA: d 25 > 22
+- AAB: (New) Twist, d 26
+- ABA: d 25 > 22
+- ABB: d 12 > 10, e 41 > 37
+- Ether: d 20 > 24, e 51 > 46
+
+Another hidden high-tier Gear. His projectiles were absurd, but nerfing back-hits has helped level that out without needing to nerf them much. AAB is somewhat inconsistent, and was added to fill out his moveset.
+
+#### Salvager
+> `Armor- 275`<br>`Ether- 138`<br>`Combo- 74`<br>`Speed- 28`<br>`Accel- 8f`<br>`Decel- 6f`
+<br>(Ocean+)
+- A: d 10 > 18, e 25 > 22
+- B: d 10 > 12
+- AA: d 20 > 16
+- AB: d 20 > 22
+- BB: d 20 > 15
+- AAA: d 25 > 22
+- AAB: d 0 > 24, e 31 > 29
+- BBB: d 25 > 18
+- Ether: d 20 > 12
+
+The best non-Hero Gear, used for speedruns. This gremlin can easily spam spins and Ether Bullets. It remains the only Gear who benefits from spamming one attack more than doing a full string with infinites gone, making it tough to balance.
 
 #### Trooper
-- B: d 10 > 12
-- AB: d 10 > 14
-- BA: d 20 > 25
-- AAB: d 10 > 16
+> `Armor- 325`<br>`Ether- N/A`<br>`Combo- 166`<br>`Speed- 20`<br>`Accel- 8f`<br>`Decel- 6f`
+- A: e 41 > 31
+- B:  e 46 > 40
+- AA: e 28 > 22
+- AB: d 10 > 12, e 46 > 40
+- BA: d 20 > 25, e 41 > 35
+- AAA: e 47 > 43
+- AAB: d 10 > 15, e 46 > 40
 
-I'm not sure if I can fix this Gear's ability to combo, but maybe I can help it shoot sooner. Either way, this Gear is a good example of why there isn't a focus to make everyone balanced.
+This Gear is a good example of why I cannot make everyone viable. It was given buffs to at least make it feel better, but there is little room for improvement.
 
 #### Twinburner
-- A: d 10 > 15
-- B: d 18 > 20
-- AA: d 20 > 25
-- AB: d 15 > 18
-- BA: d 20 > 22
+> `Armor- 310`<br>`Ether- 144`<br>`Combo- 100`<br>`Speed- 22`<br>`Accel- 7f`<br>`Decel- 5f`
+- A: d 10 > 15, e 31 > 28
+- B: e 32 > 31
+- AA: d 20 > 25, e 31 > 30, Trail enabled
+- AB: d 15 > 18, e 31 > 30, No advance
+- BA: d 20 > 22, e 31 > 30, last two shots removed, No advance
+- Ether: Unchanged
 
-It's a shame this Gear is rather limited because he probably could have a really cool moveset. At the very least, what he has isn't bad at all. The damage buff he gets along with the universal buffs should let him be somewhat competitive.
+What this Gear has is neat, but it feels like he could have had one or two more attacks. The damage buffs, intended to mitigate that, made BA even more devastating on block. Two nerfs fixed that infinite in exchange for a little speed boost.
 
 #### Sand Trooper (S-Trooper)
-- AB: d 20 > 35
-- AAB: d 30 > 28
+> `Armor- 310`<br>`Ether- N/A`<br>`Combo- 112`<br>`Speed- 20`<br>`Accel- 8f`<br>`Decel- 6f`
+- A: e 24 > 22
+- B: e 43 > 33
+- AA: e 22 > 19
+- AB: d 20 > 35, e 43 > 33
+- AAA: e 25 > 23
+- AAB: d 30 > 25, e 24 > 22
+<br>(Desert+)
 
-Probably my favorite low-tier Gear, even though I didn't have time to tweak him. He has some room for improvement with faster chains. His Ether damage is listed as 10 despite not having one, but I'll just make his normal shot home instead.
+Probably my favorite low-tier Gear with strings that work, now better. AAB was nerfed rather than buffing AAA in case it's too good. With his range, I decided to try low recovery instead of homing on his projectile to set him apart.
 
 #### Sand Tripper (S-Tripper)
-- Unchanged
+> `Armor- 290`<br>`Ether- 144`<br>`Combo- 64`<br>`Speed- 24`<br>`Accel- 8f`<br>`Decel- 6f`
+- A: d 15 > 17 e 31 > 27
+- B: now Rapidfire, d 20 > 8, e 26 > 25
+- AA: d 10 > 8, e 26 > 25
+- AB: d 20 > 22 e 31 > 28
+- BA: Removed
+- Ether: d 20 > 18
+<br>(Desert+)
 
-Another Gear I didn't touch. Suggestive name aside, this Gear doesn't have too much. AA does decent damage, but his melee attacks are generally slow. His fast Ether speed does help with approaching. I'm probably going to make his B the gun when I fix him up since B and BA are worthless.
+This Gear needed was a few tweaks to be passable. He now has a projectile on-command like other "zoning" Gears. It needed to be toned down a bit with how easy it was to spam, but the melee that worked stayed intact.
+
 
 #### Sphar (Sufal)
-- A: d 15 > 22
-- B: d 10 > 20
+> `Armor- 315`<br>`Ether- 144`<br>`Combo- 64`<br>`Speed- 22`<br>`Accel- 5f`<br>`Decel- 4f`
+- A: d 15 > 22, e 31 > 28
+- B: d 10 > 20, e 36 > 35, first hit no pushback
 - AA: d 20 > 25
+- AB: e 31 > 29
 - BA: d 20 > 30
+- Ether: h 16 > 15, e 17 > 16
 
-One of the late bosses who is rather undercooked. I gave him a few tweaks to be better, but I have no intention of trying to make such a limited character competitive.
+One of the late bosses who is rather limited. He gets a few tweaks to be better, but I have no intention of trying to make such a slow and gimmicky Gear feasible.
 
 #### EG-Gunner
-- Unchanged
+> `Armor- 305`<br>`Ether- 142`<br>`Combo- 64`<br>`Speed- 23`<br>`Accel- 8f`<br>`Decel- 6f`
+- A: d 30 > 35, h 14-18 > 13-18, e 31 > 28
+- B: e 31 > 27 
+- AA: Removed
+- AB: Removed
+- BA: Removed
+- BB: now Rapidfire, d 30 > 20, first shot 1 > 2
+- ABA: Removed
+- BAB: Removed
+- Ether: Unchanged
 
-Yet another Gear I haven't touched, but do intend to fix up now that I know how to modify Gears more. I'll try to simplifying his moveset a little since it's unintuitive and a bit awkward, especially now that the string cooldown is removed.
+This Gear had an awkward moveset and high damage. It's now simplified and made faster to streamline his gameplay, especially since cooldown is removed.
 
 #### EG-Armor
-- A: d 15 > 18
-- B: d 10 > 15
-- AA: d 20 > 18
-- AB: d 20 > 15
-- BBB: d 18 > 15
+> `Armor- 315`<br>`Ether- 143`<br>`Combo- 68`<br>`Speed- 21`<br>`Accel- 10f`<br>`Decel- 8f`
+- A: d 15 > 16
+- B: d 10 > 15, e 39 > 25
+- #A: now Rifle d 20 > 15, h 4-8 > 4-9
+- BA: d 20 > 12, e 31 > 29
+- BB: d 20 > 14
+- AAA: now Low Shot, d 25 > 28, h 12 > 11, e 33 > 31, no Advance
+- AAB: now Kick, d 25 > 22
+- ABA: now Spread, d 25 > 12, e 31 > 29, no Advance
+- ABB: now Charge, d 25 > 24, e 26 > 23
+- B#A: Straight Shot, e 39 > 36, no Advance
+- BAB: e 41 > 39, no Advance
+- BBB: d 25 > 14, no Advance
+- Ether: Unchanged
 
-Having a full moveset is quite a surprise considering the two other EG Gears don't have such. B will have less recovery in the next update so he can use his ranged attacks more liberally.
+This one having a full set of attacks is a shock when the two other were so limited. Even more is how fast it attacks. With iffy strings, I made new ones that fit its arsenal better.
 
 #### Pedestal
-- A: d 12 > 17
-- AA/AB/BA: d 22 > 17
-- AAA/ABA/ABB/BAA/BBA: d 25 > 28
+> `Armor- 320`<br>`Ether- 144`<br>`Combo- 92`<br>`Speed- 20`<br>`Accel- 9f`<br>`Decel- 7f`
+- A: d 12 > 17, e 30 > 28
+- B: Right Swing, e 29 > 27
+- AA: d 22 > 17, e 26 > 24
+- AB: d 22 > 17, e 29 > 27
+- BA: d 22 > 17, e 30 > 28
+- BB: Left Swing, e 26 > 24
+- AAA: d 25 > 28, e 36 > 34
+- AAB: Unchanged
+- ABA: d 25 > 28
+- ABB: d 25 > 28
+- BAA: d 25 > 28
+- BAB: Unchanged
+- BBA: d 25 > 28
+- BBB: Double Shot, d 20 > 12
+- Ether: Unchanged
 
-Don't think too hard about where this Gear shoots Ether bullets from. Despite receiving more damage, it still can't do all of its combos properly. Fixing them enables infinites, so that will have to wait until I can make popup attacks properly knock down.
+Please disregard where this Gear shoots Ether bullets from. As an end-game enemy with a full moveset, I had no qualms making sure it was viable. Although some of the system changes nerf its potential for Infinites, it still has a curious blend of tankiness, melee, and zoning.
 
 #### Edin
-- A/B: d 10 > 14
-- AA/BA/BB: d 20 > 14
-- AB: d 20 > 18
-- AAA/AAB/BAA/BAB/BBA/BBB: d 25 > 22
-- ABA: d 35 > 32
-- Ether: d 20 > 22
-
-An interesting Gear you fight in the endgame. She bears some resemblance to Regulus, so I tweaked her damage similarly. Her AB, however, moves backwards instead of forwards, giving it even less range than it would have otherwise. Hopefully I can fix that soon. I'd also like to add separate hits on her BA string to make her more unique.
-
-#### EG-Blade
-- A: d 18 > 20
-- B: d 10 > 15
-- AA/AB/BA: d 20 > 22
-- BB: d 20 > 15
-- AAB: d 25 > 20
-- ABA: d 25 > 22
+> `Armor- 290`<br>`Ether- 144`<br>`Combo- 80`<br>`Speed- 24`<br>`Accel- 7f`<br>`Decel- 5f`
+-All but AAB have their hit trails adjusted to cover more area
+- A: d 10 > 14
+- B: d 10 > 12
+- AA: d 20 > 14, e 24 > 23
+- AB: d 20 > 18, movement reversed
+- BA: d 20 > 9, hits twice
+- BB: d 20 > 14
+- AAA: h 10-15 > 10-16, d 25 > 23, e 31 > 29
+- AAB: d 25 > 22, e 39 > 33
+- ABA: e 31 > 28, realigned and sticks out less
+- ABB: d 35 > 32, realigned and sticks out less
+- BAA: d 25 > 20
+- BAB: d 25 > 12, e 30 > 27, hits twice
+- BBA: d 25 > 22
+- BBB: d 25 > 20, e 27 > 22
 - Ether: d 20 > 24
 
-This Gear seems like people would sleep on it, but it definitely has a lot of potential. The damage adjustments help greatly, but it will be able to chain faster in the next update.
+An interesting Gear you fight in the endgame. She bears some similarities to Regulus, so I took a few cues from her. Fixing her AB to move forward barely lets it combo. I had to remove the "fake" trail to make BA and BAB hit twice, and a good balance between that and the rest of her kit was hard to find.
+
+#### EG-Blade
+> `Armor- 295`<br>`Ether- 145`<br>`Combo- 96`<br>`Speed- 22`<br>`Accel- 6f`<br>`Decel- 4f`
+- A: d 18 > 20, h 13-18 > 13-19, e 31 > 27
+- B: d 10 > 15, e 17 > 16
+- #A: d 20 > 25, h 15-19 > 15-20, e 31 > 28
+- AB: d 20 > 22, h 16-18 > 16-21, e 31 > 28
+- BB: d 20 > 18, e 17 > 16
+- AAA: (New) Flip, d 24
+- AAB: d 25 > 18, e 17 > 16
+- ABA: d 25 > 22, e 31 > 28
+- ABB: (New) Stab, d 18
+- BAA: (New) Laser, d 22
+- BAB: (New) Flip, d 24
+- Ether: d 20 > 24, e 31 > 30
+
+I didn't realize this Gear had two forms between dagger and sword, but they're merged here. It has a lot of potential even though some people think otherwise. In trade for losing infinites, it gets many improvements all around as well as an expanded moveset.
 
 #### Argento
-- A/B: d 18 > 22
+> `Armor- 270`<br>`Ether- 146`<br>`Combo- 90`<br>`Speed- 18`<br>`Accel- 8f`<br>`Decel- 6f`
+- A: d 18 > 22
+- B: d 18 > 22, e 16 > 15 
 - AA: Now the same punch as BA
 - #A: d 26 > 22, e 18 > 17
-- AB/BB: d 26 > 22
-- AAA: h 10-15 > 10-16, hit trail improved
+- AB: d 26 > 22, e 16 > 15 
+- BB: d 26 > 22
+- AAA: d 28 > 27, e 17 > 16
 - AAB: d 28 > 26
-- BAA: d 24 > 28
-- BAB: d 28 > 24
-- Ether: d 24 > 22
+- ABA: d 28 > 24, h 11-13 > 10-13, e 27 > 26, 2nd hit pops up
+- ABB: Unchanged
+- BAA: d 24 > 30, h 8-13 > 8-14
+- BAB: d 28 > 24, 2nd hit pops up
+- BBA: Has slightly more coverage
+- BBB: d 28 > 27
+- Ether: Unchanged
 
-With fast attacks and high damage, he was likely intended to be OP, especially as the secret Gear. The problem was that the mechanics did not allow him to fully utilize his combos. He became far more powerful with that fixed, and was given changes to be somewhat of an alternative to Rico's Gears.
+As the secret Gear, his fast attacks and high damage were likely meant to make him unfair. The mechanics worked against him as all but BB# knocked down prematurely. His melee prowess was among the best in the game, but his attacks are uniquely slower than everyone else by being animated 25% slower. I chose to lean into his "boss" status by making him volatile and inflexible.
