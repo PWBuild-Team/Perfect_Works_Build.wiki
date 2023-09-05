@@ -2,7 +2,7 @@
 
 While not a complete retranslation, the aim of the script patch is a story that's as faithful as possible to the Japanese version of the game, and to raise the dialogue's presentation to a more modern standard of consistency by sticking to a [[style guide|Game-Script-Style-Guide]].
 
-It uses the original English localisation by Richard Honeywood as its basis, and so the overall tone and classic scenes will remain familiar to long-time players, but many names, key terms, mistranslations, and countless instances of incorrect grammar and punctuation have been corrected. Most importantly, we have attempted to restore the various philsophical, mythological, and religious references that were originally intended by the creators.
+It uses the original English localisation by Richard Honeywood as its basis, and so the overall tone and classic scenes will remain familiar to long-time players, but many names, key terms, mistranslations, and countless instances of incorrect grammar and punctuation have been corrected. Most importantly, we have attempted to restore the various philosophical, mythological, and religious references that were originally intended by the creators.
 
 Some official details from Perfect Works have been added to deepen the in-game lore. Where the original game script (even in Japanese) is contradicted by information in Perfect Works, dialogue has been changed to reflect Perfect Works.
 
@@ -108,6 +108,7 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 # Other
 
 - English-dubbed FMV sequences are replaced with English-subtitled Japanese versions.
+- Voice samples from battles, the card game etc are also replaced with the Japanese versions (note that the cost, as with most undubs, is that these are unsubtitled).
 - The various jukeboxes in the game now show the official English track titles when playing.
 - All characters with portraits are named except the Gazel.
 - E prefix has been added to the names of the Omnigears.
