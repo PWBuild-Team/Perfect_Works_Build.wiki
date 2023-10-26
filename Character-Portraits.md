@@ -12,6 +12,6 @@ Dialogue portraits vs menu portraits, with patch:
 
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/portraits_patched.png" height="537" width="263"></a>
 
-NOTE: If your emulator or scaler is already applying some kind of correction to the game's overall aspect ratio, there is probably no need to apply this fix on top of that - see what looks the most natural on your setup - but be aware that in this case the menu portraits look slightly off (stretched vertically).
+NOTE: If your emulator or scaler is already applying some kind of correction to the game's overall aspect ratio, there is probably no need to apply this fix on top of that - see what looks the most natural on your setup - but be aware that in this case the menu portraits look slightly off (stretched vertically). It also doesn't need to be applied if you are running the Perfect ART Works pack as that corrects the portraits already.
 
 This patch also fixes minor transparency issues in some portraits (the most well known being adult Emeralda's eyebrow), and replaces Roni Fatima's "recoloured Sigurd" portrait with his unique design from Perfect Works.
