@@ -1,12 +1,12 @@
 # Introduction:
-Xenogears is frankly; terribly balanced. Not exactly its fault in particular, Squaresoft games were all infamous for this, even their well-balanced games like Chrono Trigger had hiccups. Most of the cast has been rebalanced primarily around Billy and Emeralda as they’re frankly the most balanced party members in the game across gears and on-foot. Buffs are the priority! There are some necessary nerfs we begrudgingly made, but we really wanted to focus on buffing the roster. The issue with the roster's balance, primarily a bunch of not useful options and characters, was where the focus was. Characters and gears will be discussed in the same sections. 
+Xenogears is, frankly, terribly balanced. Not exactly its fault in particular, since Squaresoft games were all infamous for this. Even their well-balanced games like Chrono Trigger had hiccups. Most of the cast has been rebalanced primarily around Billy and Emeralda as they’re generally the most balanced party members in the game both on Gear and foot. Buffs are the priority! There are some nerfs done out of necessity, but we truly wanted to focus on buffing the roster. The primary goal for the rebalance is to help improve characters and options that were seen as useless.
 ***
 # Characters:
 Elly:
 - Hit 7 to 10
 - Ether 15 to 20
 
-To help offset this and due to us not being a fan of strictly nerfing characters without compensations to other parts of their kit, Elly is receiving buffs for on-foot that will make her more inviting of an option. Though she is a mandatory party member fairly often, this is in gear sections a majority of the time. So this will hopefully make her a bit more flexible overall. 
+To help offset her Aerods nerf and due to us not being fond of strictly nerfing characters without anything in return, Elly is getting buffs for on-foot that should make her more inviting of an option. Though she is a mandatory party member fairly often, this is in Gear sections a majority of the time. So this will hopefully make her a bit more flexible overall. 
 
 
 Bart:
@@ -15,9 +15,9 @@ Bart:
 - Ether 7 to 14
 - Evade 14 to 16
 
-Bart is generally one of the weakest characters in the game due to mediocrity. For most of the game, anything he can do others can do better. Wild Smile is his biggest selling point, though its effects can be replicated with an Evasion Ring. The goal was to rework Bart to be much more supportive and improve his jack-of-all-trades nature to be more useful for him. 
+Bart is generally one of the weakest characters in the game due to mediocrity. For most of the game, anything he can do, others can do better. Wild Smile is his biggest selling point, yet its effects can be replicated with an Evasion Ring. The goal was to rework Bart to be much more supportive and improve his jack-of-all-trades nature to be more useful for him. 
 
-These stat changes should allow Bart to be a lot more useful overall, without just buffing his attack stat to compensate for his middling toolkit. It also helps give him a sense of identity on the roster, as well as using generally underutilized stats in the game. No one in particular focused on Defense or Evasion, so efforts are being made to help these stats play more of an impact as well as diversify the party. 
+These stat changes should let Bart be far more useful overall, without simply amping his attack to compensate his middling toolkit. It also helps give him a sense of identity on the roster by using stats largely underutilized to give them more of an impact in the game.
 
 
 Rico:
@@ -27,15 +27,20 @@ Rico:
 - Hit 10 to 18
 - Agility 7 to 8
 
-Rico is iconically bad. He's tied for lowest speed in the game. His Agility and Hit stats are obviously bad, but he doesn’t have anything to compensate for this. When he joins, most of his stats are worse than Fei’s. Which really undersells how he’s one of the few people who could beat Fei in a 1v1 fight. Combined with no utility like healing or area of effect damage and Rico is comedically undercooked. The easy solution would be just to give him high speed, but that just ruins the diversity of the cast. If that’s what we changed, people would still not pick Rico because he’s just a worse Citan. We decided to double down on making Rico a juggernaut. His stats and growths have been adjusted to make him an offensive behemoth, so he has noticeable strengths. We also slightly raised his agility to match the boss fight and to prevent the Ganondorf conundrum of giving a character so much power and having them still not be good because they don’t get to use it. Plus, this ties him with Elly, instead of putting him with the characters who lack deathblows. The same goes for his Hit rate, as his accuracy is actually hilariously good for his boss fight. The balance for Rico’s absurd stats is his complete lack of any utility (no healing, cures, AOE, elemental coverage etc).
+Rico is ironically undercooked, with subpar stats and no utility. All of his moves target a single person, be it himself or an enemy. This would be fine if his stats made up for that. Most of them are worse than Fei’s when he joins, gravely underselling the power he showed Fei in their fight. The easy solution would be to give him high speed, but that ruins the diversity of the cast. People would still avoid Rico since he’d just be too similar to Citan without any utility. We chose to double down on making him a juggernaut. His stats and growths are adjusted to reflect that. Also, we raised his agility a bit to match the boss fight to prevent the powerhouse conundrum of giving a character so much strength while being too slow to make good use of it. This ties him with Elly, rather than those who lack deathblows. The same goes for Hit rate, as his accuracy is hilariously good for his boss fight. The balance for Rico’s absurd stats remains his complete lack of utility (no healing, cures, AOE, elemental coverage etc.).
 
 
 Emeralda:
 - Agility: 12 to 14
 
+With her damage relatively low, being able to attack more frequently should help make up for that.
+
 
 Chu-Chu:
 - Ether 12 to 25
+
+Love her, hate her, she still deserves some attention. This helps the effectiveness of her spells, especially healing.
+
 
 Margie:
 - Healing now has a base 30 power rather than 20.
@@ -51,11 +56,13 @@ Stier:
 - Attack modifier: 12 to 14
 - Agility 7 to 8
 
-Stier was given a point of agility to help differentiate it from Siebzehn. They have very similar builds, which led to Stier being outclassed by Siebzehn once Power Magics came into play. This gives distinctions to similar characters. 
+Stier was given a point of agility to help differentiate it from Siebzehn. They start off with very similar builds, but Stier gets outclassed once Power Magics came into play.
 
 
 Siebzehn:
 - Agility 8 to 6
+
+Siebzehn more than makes up for Maria being pitifully weak on her own. The speed nerf helps balance it without getting too invasive on its damage. In return, Maria has one of her spells buffed.
 
 
 El-Renmazuo:
@@ -72,4 +79,4 @@ Yggdrasil IV:
 ***
 # Deathblow learning rates:
 
-All deathblow learning rates (sans Emeralda) have been doubled to minimize grinding and in case the encounters patch has been applied. Elly's has been changed to 8 from 3 so that players have more time to get her deathblows for plot related reasons.
+All deathblow learning rates (sans Emeralda) have been doubled to minimize grinding and in case the encounters patch has been applied. Elly's has been changed to 8 from 3 so that players have more time to get her deathblows for plot-related reasons.
