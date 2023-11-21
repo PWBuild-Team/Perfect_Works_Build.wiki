@@ -5,6 +5,7 @@ Xenogears is, frankly, terribly balanced. Not exactly its fault in particular, s
 Elly:
 - Hit 7 to 10
 - Ether 15 to 20
+- Agility 8 to 9
 
 To help offset her Aerods nerf and due to us not being fond of strictly nerfing characters without anything in return, Elly is getting buffs for on-foot that should make her more inviting of an option. Though she is a mandatory party member fairly often, this is in Gear sections a majority of the time. So this will hopefully make her a bit more flexible overall. 
 
