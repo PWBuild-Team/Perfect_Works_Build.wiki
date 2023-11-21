@@ -114,7 +114,9 @@ This will let Fei choose to be a magic focused or physical character to make usi
 - Yang Power: Ether Up 
 - Yin Power: Attack Up 
 
-Defense buffs simply don’t work in gears. So their effects have been altered to function better. 
+Defence buffs simply don’t work in gears. So their effects have been altered to function better.
+
+Xenogears has no fuel costs attached to any of its attacks and deathblows.
 
 
 ## Vierge:
@@ -134,6 +136,8 @@ Changed the properties of Citan's buffs to differentiate him from Fei more.
 - Koga: Ether Defense Up
 - Yamiga: Attack Up
 
+Fenrir's attacks and deathblows have been reduced by 50%.
+
 
 ## Bart:
 - ~~White Cologne~~ Divvy Up: Next Ether affects all
@@ -146,18 +150,32 @@ Allows Bart to have useful part wide buffs in exchange for no healing.
 - White Cologne: Level 50 to 40.
 - Wind/Earth/Fire/Water Mode: Level 56 to 45.
 
+## Andvari:
+- Ygg D.Charge: Fuel cost: 600 to 480
+
+Andvari's attacks and deathblows have been reduced by 50%.
+
 
 ## Billy:
 - Goddess Eyes: Ether Up
 
 Goddess Eyes now raises Ether as part of the theme of reworking defensive buffs. Billy was the basis for most balance changes, as he’s arguably the most well-rounded character. Outside of low survivability, Billy makes a case for being the best gear pilot and fighter on foot. But it’s not really for anything overtuned. His gear damage is just the best in the game with nothing else going for it, and his on foot builds are very flexible at the cost of sacrificing other strengths. Raising his DPS with the doubler but lowering his support use, making all of his Ether options phenomenal but crippling his defense, pure support love for weaker offense and defense etc. Outside of quality of life changes that needed to be done simply because they weren’t working, we didn’t want to touch Billy. He’s good as is. 
 
+## El Renmazuo:
+
+- Jessie Cannon: Fuel cost: 500 to 400
+
+El Renmazuo's attacks and deathblows have been reduced by 50%. 
 
 ## Rico:
 - ~~Steel Body~~ Steel Focus: Accuracy Up
 - ~~Steel Spirit~~ Steel Tempo: Haste, self-only
 
 Rico’s spirit moves have been changed to help him out more; Steel Spirit was effectively useless due to Rico’s garbage Ether Defense, and Steel Body was literally useless because it just... didn’t work. Steel Focus and Steel Tempo are there to offset his defining weaknesses of speed and accuracy without breaking him as a character. 
+
+## El Stier:
+
+El Stier's attacks and deathblows have been reduced by 50%. 
 
 
 ## Chu-Chu:
