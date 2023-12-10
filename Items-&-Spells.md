@@ -71,8 +71,8 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Samson's Hair can be bought at the Tamuz (first visit) for 1000.
 - Omegasol now costs 150.
 - Speed Ring now costs 3000.
-- Ether Maxer is now sold by Hammer, Tamuz and Shevat's shops.
-- Ether Reversa is now sold by Solaris and Crashed Shevat's shops. Its price has been increased to 20,000.
+- Ether Maxer is now sold at Hammer, Tamuz, Shevat and Solaris' shops.
+- Ether Reversa is now sold at Tamuz, Shevat, Solaris and Crashed Shevat's shops. Its price has been increased to 20,000.
 - V18-2000 is now V18-2500.
 - V15-2000 is now V15-3000.
 - All of Elly's elemental rods cost 2600.
@@ -160,6 +160,8 @@ Andvari's attacks and deathblows have been reduced by 50%.
 - Goddess Eyes: Ether Up
 
 Goddess Eyes now raises Ether as part of the theme of reworking defensive buffs. Billy was the basis for most balance changes, as he’s arguably the most well-rounded character. Outside of low survivability, Billy makes a case for being the best gear pilot and fighter on foot. But it’s not really for anything overtuned. His gear damage is just the best in the game with nothing else going for it, and his on foot builds are very flexible at the cost of sacrificing other strengths. Raising his DPS with the doubler but lowering his support use, making all of his Ether options phenomenal but crippling his defense, pure support love for weaker offense and defense etc. Outside of quality of life changes that needed to be done simply because they weren’t working, we didn’t want to touch Billy. He’s good as is. 
+
+- Wind/Earth/Fire/Water Shield: Level 55 to 40.
 
 ## El Renmazuo:
 
