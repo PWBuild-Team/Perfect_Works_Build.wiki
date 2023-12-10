@@ -38,7 +38,7 @@ Unless stated otherwise, the stat changed is HP.
 - Dive Bomber: 30 to 60 
 - Lucre Bug: 77 to 150 
 - Neo Gimmick: 7 to 14 
-- Bloody Bros: HP 8888 Atk 75 to 100 
+- Bloody Bros: HP 8888 Atk 75 to 125
 ***
 # Monster weaknesses:
 
@@ -59,8 +59,8 @@ Unless stated otherwise, the stat changed is HP.
 - Haishao (Dominia): HP 2800 to 4000. Def 100 to 125. EthDef 40 to 100
 - Bladegash: HP 3000 to 6000 Hit 30 to 80
 - Haishao (Ramsus): Def 100 to 125. EthDef 50 to 100
-- Bloody (Ethos Transport): HP 8888 Atk 75 to 100 
-- Giant Wels: HP 7000 to 14000 Atk 300 to 350 EthDef 0 to 250 Hit 30 to 50
+- Bloody (Ethos Transport): HP 8888 Atk 75 to 125
+- Giant Wels: HP 7000 to 10000 Atk 300 to 320 EthDef 0 to 100 Hit 30 to 50
 - Throne: HP 2500 to 3000 Atk 80 to 120
 - Seraphita: HP 2000 to 2500 
 - Id: 3000 to 6666
@@ -80,19 +80,19 @@ Unless stated otherwise, the stat changed is HP.
 - Ft Hurricane HP 13000 to 40000 Agility 14 to 7
 - Sufal Mass: HP 4800 to 12000 Ether 45 to 90 EDef 50 to 80. Attack modifier 50 to 75.
 - Sufal: Agility 7 to 10 Eth 20 to 50 
-- Dominia: 4000 to 20000
-- Cherubina: 2500 to 15000
-- Throne: HP 2500 to 18000 Eth 40 to 80
-- Seraphita: 2500 to 17000
+- Dominia: 4000 to 12000
+- Cherubina: 2500 to 8500
+- Throne: HP 2500 to 10000 Eth 40 to 80
+- Seraphita: 2500 to 9700
 - G-Elements: HP 45000 to 60000 Def 600 to 300 EthDef 0 to 600 Hit 60 to 100
 - Hammer: Hit 40 to 80
 - Alpha Weltal: EthDef 100 to 800 Hit 50 to 100
 - Ophiomorphous: HP 25000 to 30000 EthDef 50 to 500
-- Id Xenogears: HP 30400 to 60000 Atk 825 to 1000 Ether 90 to 150 EthDef 100 to 200
-- Alpha Weltall (Bethlehem): HP 15000 to 30000 Atk 650 to 800 Eth 100 to 150 EthDef 100 to 700 Hit 50 to 100
+- Id Xenogears: HP 30400 to 50000 Atk 825 to 1000 Ether 90 to 150 EthDef 100 to 200
+- Alpha Weltall (Bethlehem): HP 15000 to 22000 Atk 650 to 800 Eth 100 to 150 EthDef 100 to 700 Hit 50 to 100
 - Harlute: EthDef 0 to 255
 - Metatron: EthDef 0 to 200
 - Sundel: EthDef 0 to 800
 - Marlute: EthDef 0 to 300
 - Deus: HP 75000 to 150000 EthDef 0 to 700
-- Ouroboros: HP 50000 to 75000
+- Ouroboros: HP 50000 to 60000
