@@ -144,10 +144,10 @@ Fenrir's attacks and deathblows have been reduced by 50%.
 
 Allows Bart to have useful part wide buffs in exchange for no healing. 
 
-- Divvy Up: Level 28 to 24.
+- White Lure: Level 28 to 24.
 - Red Cologne: Level 38 to 32.
 - Blue Cologne: Level 42 to 36.
-- White Cologne: Level 50 to 40.
+- Divvy Up: Level 50 to 40.
 - Wind/Earth/Fire/Water Mode: Level 56 to 45.
 
 ## Andvari:
