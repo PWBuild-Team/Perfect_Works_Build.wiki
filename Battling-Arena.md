@@ -1,21 +1,24 @@
 # Introduction
-Competitive games have been part of my life for ages, but I'd dare not call myself a pro at such. My skills lie in breaking games down as an analyst to help others learn and improve. I have rebalanced niche fighters for the past decade, finding uncharted territory fun to explore. If I knew about Xenogears back then, I would've been in love with the Battling Arena despite its poor quality.
+Competitive games have been part of my life for ages, but I'd dare not call myself a pro at such. My skills lie in breaking games down as an analyst to help others learn and improve. I have rebalanced niche fighters for the past decade, finding uncharted territory fun to explore. If I knew about Xenogears back then, I would've been in love with the Battling Arena despite its blatant issues.
 
-There really isn't much to complain over a minigame in a rushed product. The team didn't need to go as far as they did, but a compromise was needed having done so anyway. Some programmers try to use math for game balance, but that only works when the scope is rather small. Attack speed was the most important property in determining who's good when everything else was generally identical. There is a LOT to improve, with two versions of the Arena present to satisfy both both casual and hardcore players. **(Note: Extra mode not yet available).**
+There isn't much to complain about with Xenogears being made on a crunch. The team didn't need to go as far as they did, but chose to expand it anyway. The problem was that math was likely used for balancing this game. Such is only fine when the scope is rather small. With so many properties identical across a massive and diverse roster, attack speed became the most important trait for viability.
 
-The mechanics were tightened to fix most issues, while the roster stays a little loose. The basis is that it's a game made back in the 90s. 49 Gears is too many to properly balance with some too slow or limited to be viable anyway. I'm trying to make all major Gears solid and the lesser Gears more fleshed-out and coherent. As such, some liberties were taken that are not accurate to the RPG aspect.
+There was a LOT to improve, and I managed to give it most of the polish it deserves. The mechanics were tightened to fix most issues, while the roster stays a little loose with more adjustable stats to make everyone stand out more. The basis is that it's a game made back in the 90s. 49 Gears is too many to properly balance with some too slow or limited to be viable anyway. I'm trying to make all major Gears solid and the lesser Gears more fleshed-out and coherent. As such, some liberties were taken that are not accurate to the RPG aspect.
+There are two versions of the Arena present to satisfy both both casual and hardcore players. **(Note: Expert mode not available until 0.4).**
 
 -Streetwize
 ***
 # Changes
 ### QOL
 - Mirror matches no longer need a button held to access.
-- The game no longer forgets the last position of the "Bonus Battling" menu upon starting a battle.
+- The game no longer forgets the last position of the "Bonus Battling" menu after starting a battle.
 
 ### Control
 - Attack lockout upon reading an invalid attack has been set from 15 frames to 0; tapping L1 or Circle mid-attack still Blanks the buffer for a new string.
 - Guarding is now semi-actionable, allowing attacks and backdashes while holding L1. It remains impossible to interrupt during blockstun.
-- Deceleration is raised to tighten movement.#### Gameplay
+- Deceleration is raised to tighten movement.
+
+### Gameplay
 - Everyone now has their own HP values, mobility traits, and costs for Ether bullets
 - Damage rebalanced for all Gears with strings:
 -- All attacks leading to enders deal between the first two tiers of damage (10~20 > ~15)
@@ -33,35 +36,31 @@ The mechanics were tightened to fix most issues, while the roster stays a little
 -- Terrain effects also apply outside of movement
 -- Sand lowers cooldown by 1
 -- Water adds 1 to cooldown
+-- Overheat penalty lowered from 40% rounded down to 37.5% rounded up.
 - AI delay periods shortened for both "next action" and "disengagement" to be much more interactive overall.
+- AI heat management adjusted to limit itself to 50% yellow rather than 0%.
 
 ### Basic Changes
 - The timer for hit-count tracking uses the current stun for melee attacks rather than base damage for cleaner tracking.
+- Hit-count limit has been raised from 4 to 5 for melee to better aid multi-hit attacks; projectiles remain 4.
 - Guarding a projectile that hits your back halves the boosted damage.
-- Combo stun theshold adjusted to the lowest possible value before the third hit, but is locked until stun expires.
+- Combo stun threshold adjusted to the lowest possible value before the third hit, but is locked until stun expires.
 
-### Extra Changes
+### Expert Changes
 - The timer for hit-count tracking is only applied for projectiles against a non-downed opponent; all other instances do not add to it.
 - Guarding a projectile that hits your back deals 50% base damage.
 - Combo stun threshold adjusted to the highest possible value on the third hit for all strings to knock down, for all but the secret Gear.
 - Combo stun accumulation raised from 120%/60% to 220%/100% for melee/projectiles; drain is doubled while not in stun to compensate.
 - Damage is lowered to 80% for melee and 75% for projectiles against a downed opponent.
 
-**Extra Gear tweaks**
+**Expert Gear tweaks**
 
 - Siebzehn: B d 60 (one-hit knockdown)
-- Xenogears: BA, d 7, BBA d 12, BBB d 15
-- El-Regulus: ABA d 7
+- Xenogears: HP 270, BA, d 7, BBA d 12, BBB d 15
 - El-Fenrir: BAB d 11
-- Wyrm: ABA/BAB d 16, AAB d 14
 - Tin Robo: ABA d 20
 - Dozer: AB d 24
-- Edin: BA d 9, BAB d 12
 
-### Future Planned Changes
-- Realign hurt poses for better combo consistency
-- Raise Basic mode's combo limit from 4 to 5 hits for melee to let multihits work better
-- Make trails update instantly rather than lag a frame behind
 ***
 # Gear Changes
 
@@ -118,7 +117,7 @@ I want to say he is balanced with a slight emphasis on strength. As who you use 
 - BAB: d 25 > 18, e 35 > 34
 - BBA: d 25 > 26, e 41 > 40
 - BBB: now Dropkick, d 25 > 28, e 30 > 28
-- Ether: d 20 > 24, h 15 > 13, e 20 > 19
+- Ether: d 20 > 22, h 15 > 13, e 20 > 19
 
 This is the boss version. Half of her enders being popups stopped them from knocking down. Alongside fast-hitting attacks with too much recovery, she was stuck in mediocrity. After some speed tweaks, changes were made that ended up making her a foil to Weltall, such as weakening her enders a little and buffing her Ether.
 
@@ -173,7 +172,7 @@ Bart is cool, but his Gears were lacking here. The crimson mid-range pirates had
 - BB: d 20 > 14, h 7-8 > 6-8
 - AAA: d 10 > 11, e 49 > 32
 - AAB: d 10 > 13, e 46 > 30
-- ABA: d 25 > 28, e 37 > 33
+- ABA: d 25 > 25, e 37 > 33
 - ABB: d 8 > 10, e 45 > 32
 - BAA: d 25 > 22, e 45 > 32
 - BAB: d 25 > 20, e 31 > 28
@@ -194,11 +193,11 @@ It's probably from a lack of oversight, but the fact his non-homing shots had fa
 - AAB: d 30 > 35, e 27 > 26
 - ABA: d 30 > 28, e 18 > 14
 - ABB: e 23 > 21, Hit trail adjusted
-- BAA: d 30 > 35, e 27 > 25
+- BAA: d 30 > 34, e 27 > 25
 - BAB: d 30 > 32, e 25 > 23
 - BBA: e 19 > 18
 - BBB: d 30 > 32, Hit trail adjusted
-- Ether: e 30 > 25
+- Ether: d 20 > 21, e 30 > 25
 
 Stier would have been the grappler if grabs existed. As your final opponent in the story, both his damage and frame data surpass Weltall's, and the only negative was his Ether having just as much startup as recovery. Slower movement helps balance his melee prowess while the better armor solidifies his new tankiness.
 
@@ -252,7 +251,7 @@ This Gear is among the best in combat, yet pitiful in Battling. Most of his atta
 - BAB: d 25 > 30
 - BBA: d 25 > 27
 - BBB: e 30 > 28, pops up
-- Ether: d 20 > 25, h 15 > 13, e 18 > 17
+- Ether: d 20 > 24, h 15 > 13, e 18 > 17
 
 I didn't know what to do with her for the longest time. She probably would have been an aerial fighter if you could fight in the air. She was eventually adjusted to reflect how she works in the RPG closer with an unparalled ratio between damage output and mobility at the cost of low durability.
 
@@ -289,7 +288,7 @@ Yes, the fanbase hates her, but I can't ignore the buffs she needs as a main cha
 Upgraded Gears are meant to be superior, but that can't easily translate to a balanced environment. The two versions being subtly different made deviating them impossible until I could change more attributes. His larger size plays into the strengths and weaknesses added to this Gear seamlessly, making a solid Gear even better for those with more experience. This will be a common trend for these upgraded Gears.
 
 #### Xenogears
-> `Armor- 270`<br>`Ether- 143`<br>`Speed- 20`<br>`Accel- 9f`<br>`Decel- 7f`
+> `Armor- 275`<br>`Ether- 138`<br>`Speed- 20`<br>`Accel- 9f`<br>`Decel- 7f`
 - A: d 10 > 16, e 29 > 26
 - B: e 25 > 24, no Advance
 - AA: d 20 > 16, e 29 > 27, range reduced but gap lessened
@@ -304,7 +303,7 @@ Upgraded Gears are meant to be superior, but that can't easily translate to a ba
 - BBB: d 15 > 12, e 31 > 28
 - Ether: d 20 > 22
 
-Unlike Weltall, Big X is a zoning monster and generally seen as the best in the game. How he was nerfed depends on the mode: Basic lowers his damage directly as Extra's mechanics help reduce it in certain situations. His overall gameplay otherwise stays the same, including his poor melee, along with some small buffs in return.
+Unlike Weltall, Big X is a zoning monster and generally seen as the best in the game. How he was nerfed depends on the mode: Basic lowers his damage directly as Extra's mechanics help reduce it in certain situations. In return for the heavy nerfs, its awful strings are slightly better, and becomes the most heat-efficient Gear in the game.
 
 #### El-Regulus (El-Regrs)
 > `Armor- 285`<br>`Ether- 144`<br>`Speed- 24`<br>`Accel- 7f`<br>`Decel- 5f`
@@ -316,13 +315,13 @@ Unlike Weltall, Big X is a zoning monster and generally seen as the best in the 
 - BB: d 20 > 12, e 22 > 21
 - AAA: d 25 > 22
 - AAB: d 25 > 23, e 30 > 27
-- ABA: d 25 > 12, each hit lasts longer, e 43 > 42
+- ABA: d 25 > 8, each hit lasts longer, e 43 > 42
 - ABB: d 25 > 22, e 22 > 21
 - BAA: d 25 > 21, e 32 > 29
 - BAB: d 25 > 28, e 34 > 32
 - BBA: e 27 > 26
 - BBB: d 25 > 24. e 30 > 25
-- Ether: d 20 > 25
+- Ether: d 20 > 23
 
 As a semi-hidden Gear, a few oversights held her back from what she should have been. The frame of animation where A swings in front of her gets skipped, her multi-jab dropped possible hits, and some strings were too slow to combo. BAB was the only thing I couldn't fix. Her damage was slightly lowered to help level out her speed, which can be taken advantage of in Extra mode.
 
@@ -339,7 +338,7 @@ As a semi-hidden Gear, a few oversights held her back from what she should have 
 - ABA: d 20 > 18, e 47 > 44, no Advance, first hit no pushback
 - ABB: d 28 > 32, h 13-18 > 16-20, e 32 > 29, no Advance
 - BAA: d 25 > 28, pops up, h 8-13 > 9-13, e 38 > 33 
-- BAB: d 18 > 14, each hit has longer duration, e 35 > 33
+- BAB: d 18 > 10, each hit has longer duration, e 35 > 33
 - BBA: e 27 > 25
 - BBB: d 25 > 20, h 2-8 > 2-6, e 20 > 18
 - Ether: d 20 > 19
@@ -376,7 +375,7 @@ Like Brigandier, I had trouble with this Gear. I do believe this one is better w
 - BB: d 22 > 14
 - AAA: d 10 > 9, e 38 > 28
 - AAB: d 10 > 11, e 38 > 26
-- ABA: e 36 > 31
+- ABA: d 25 > 24, e 36 > 31
 - ABB: d 10 > 8, e 37 > 29
 - BAA: d 25 > 24, e 33 > 30
 - BAB: d 25 > 21, e 33 > 27, coverage altered
@@ -402,9 +401,9 @@ It seems whoever designed this knew Renmazuo wasn't a good Gear for Battling. Th
 - BAB: d 30 > 35, e 39 > 38, popup hit, Hit trail adjusted
 - BBA: d 30 > 29, no Advance
 - BBB: d 30 > 27, e 24 > 21, no Advance
-- Ether: d 20 > 21, e 30 > 25
+- Ether: d 20 > 22, e 30 > 25
 
-He didn't feel much different from Stier, so most adjustments between the two were in line with each other. This Gear gets a few extra buffs to help justify the lower HP as an Omnigear.
+He didn't feel much different from Stier, so most adjustments between the two were in line with each other. This Gear gets a few extra buffs to help justify the lower HP as an Omnigear. An additional measure was taken with this Gear to prevent overtuning by limiting his combo ability, which was then retroactively applied to Stier as well.
 
 #### Ganador
 > `Armor- 310`<br>`Ether- 144`<br>`Speed- 21`<br>`Accel- 11f`<br>`Decel- 9f`
@@ -530,15 +529,15 @@ I think I nerfed his enders because they were too similar in frame data, but I t
 #### Wyrm
 > `Armor- 315`<br>`Ether- 144`<br>`Speed- 26`<br>`Accel- 6f`<br>`Decel- 5f`
 <br>(Desert+)
-- A: d 10 > 12
+- A: Unchanged
 - B: d 10 > 18
 - AA: d 20 > 18, e 31 > 29
 - AB: d 20 > 15, e 20 > 18
 - BA: d 20 > 15, e 20 > 18
 - BB: d 20 > 10, e 41 > 39
 - #AA/#BB: d 25 > 30, e 41 > 38
-- AAB: (New) Wriggle, d 16, e 41 > 39
-- ABA/BAB: d 25 > 18
+- AAB: (New) Wriggle, d 14, e 41 > 39
+- ABA/BAB: d 25 > 16
 - BBA: (New) Bite, d 28
 - Ether: Unchanged
 
@@ -817,17 +816,17 @@ I had no qualms overtuning it a little as an end-game enemy with a full moveset.
 > `Armor- 290`<br>`Ether- 144`<br>`Speed- 24`<br>`Accel- 7f`<br>`Decel- 5f`
 -All but AAB have their hit trails adjusted to cover more area
 - A: d 10 > 14
-- B: d 10 > 12
+- B: d 10 > 13
 - AA: d 20 > 14, e 24 > 23
 - AB: d 20 > 18, movement reversed
-- BA: d 20 > 10, hits twice
+- BA: d 20 > 9, hits twice
 - BB: d 20 > 14
 - AAA: h 10-15 > 10-16, d 25 > 23, e 31 > 29
 - AAB: d 25 > 22, e 39 > 33
 - ABA: e 31 > 28, realigned and sticks out less
 - ABB: d 35 > 32, realigned and sticks out less
 - BAA: d 25 > 20
-- BAB: d 25 > 14, e 30 > 27, hits twice
+- BAB: d 25 > 12, e 30 > 27, hits twice
 - BBA: d 25 > 22
 - BBB: d 25 > 20, e 27 > 22
 - Ether: d 20 > 24
