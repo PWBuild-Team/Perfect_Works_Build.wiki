@@ -136,7 +136,7 @@ Changed the properties of Citan's buffs to differentiate him from Fei more.
 - Koga: Ether Defense Up
 - Yamiga: Attack Up
 
-Fenrir's attacks and deathblows have been reduced by 50%.
+Fuel for Fenrir's attacks and deathblows have been reduced by 50%.
 
 
 ## Bart:
@@ -153,7 +153,7 @@ Allows Bart to have useful part wide buffs in exchange for no healing.
 ## Andvari:
 - Ygg D.Charge: Fuel cost: 600 to 480
 
-Andvari's attacks and deathblows have been reduced by 50%.
+Fuel for Andvari's attacks and deathblows have been reduced by 50%.
 
 
 ## Billy:
@@ -167,7 +167,7 @@ Goddess Eyes now raises Ether as part of the theme of reworking defensive buffs.
 
 - Jessie Cannon: Fuel cost: 500 to 400
 
-El Renmazuo's attacks and deathblows have been reduced by 50%. 
+Fuel for El Renmazuo's attacks and deathblows have been reduced by 50%. 
 
 ## Rico:
 - ~~Steel Body~~ Steel Focus: Accuracy Up
@@ -177,7 +177,7 @@ Rico’s spirit moves have been changed to help him out more; Steel Spirit was e
 
 ## El Stier:
 
-El Stier's attacks and deathblows have been reduced by 50%. 
+Fuel for El Stier's attacks and deathblows have been reduced by 50%. 
 
 
 ## Chu-Chu:
