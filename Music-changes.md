@@ -1,0 +1,1 @@
+Contains edits to the music when the music change patch has been applied. More details will be added when version 0.4 has been released.
