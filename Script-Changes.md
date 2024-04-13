@@ -1,3 +1,5 @@
+0.4 edits in progress.
+
 # Introduction:
 
 While not a complete retranslation, the aim of the script patch is a story that's as faithful as possible to the Japanese version of the game, and to raise the dialogue's presentation to a more modern standard of consistency by sticking to a [[style guide|Game-Script-Style-Guide]].
@@ -27,6 +29,11 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot07.png" align="centre" height="194" width="263"></a>
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot10.png" align="centre" height="194" width="263"></a>
+
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot13.png" align="centre" height="194" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot14.png" align="centre" height="194" width="263"></a>
+
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot15.png" align="centre" height="194" width="263"></a>
 ***
 # Name changes:
 
@@ -86,6 +93,12 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Arbot = Araboth
 - Miang's Gear = Type-1 Vierge
 - Neo Etone (Boss) = Arch Etone
+- Edin = Edain
+- Eagle Armor = Egil Armor
+- Eagle Blade = Egil Blade
+- Eagle Blade = Egil Gunner
+- Ignas = Ignis
+- Aquvy = Aqvi
 ***
 # Story changes:
 
@@ -108,13 +121,14 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 ***
 # Other
 
-- English-dubbed FMV sequences are replaced with English-subtitled Japanese versions.
+- English-dubbed FMV sequences are replaced with English-subtitled Japanese versions (you can choose to opt out).
 - Voice samples from battles, the card game etc are also replaced with the Japanese versions (note that the cost, as with most undubs, is that these are unsubtitled).
 - The various jukeboxes in the game now show the official English track titles when playing.
 - All characters with portraits are named except the Gazel.
 - E prefix has been added to the names of the Omnigears.
 - Accept/Cancel has been changed to Enter/Delete.
 - DeathBlow has been changed to Deathblow.
+- Name changes between the game, the arena selection screen and the arena portraits are harmonised.
 ***
 # Music changes:
 
