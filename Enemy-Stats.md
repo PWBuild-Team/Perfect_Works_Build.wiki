@@ -1,3 +1,5 @@
+0.4 changes in progress.
+
 # Monster stats:
 
 Unless stated otherwise, the stat changed is HP.
@@ -17,8 +19,8 @@ Unless stated otherwise, the stat changed is HP.
 - Geburah Guard: 160 to 350
 - Solaris Guard: 200 to 530 
 - Gimmick: 6 to 12 
-- Wels: 200 to 300 
-- Neo Wels: 200 to 400 
+- Wels: HP 200 to 300 EDef 15 to 30. Now weak to Light rather than very weak.
+- Neo Wels: 200 to 400. Now weak to Light rather than very weak.
 - Dorothy: 300 to 400 
 - Tin Robo: 138 to 250 
 - Medusoid: 65 to 130
@@ -39,11 +41,13 @@ Unless stated otherwise, the stat changed is HP.
 - Lucre Bug: 77 to 150 
 - Neo Gimmick: 7 to 14 
 - Bloody Bros: HP 8888 Atk 75 to 125
+- Security Cubes: Def 255 to 200
 ***
 # Monster weaknesses:
 
 - Abandon is now weak to Poison 
-- Wels are now weak to Confuse 
+- Wels are now weak to Confuse. Now weak to Light rather than very weak.
+- Neo Wels are now weak to Light rather than very weak.
 ***
 # Boss stats:
 
