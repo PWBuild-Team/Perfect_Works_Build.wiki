@@ -113,6 +113,7 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Operation Aveh > Operation Av
 - Road to Nisan > Route to Nisan
 - Recapture Aveh > Recapture Av
+- Escape Ignas > Escape Ignis
 - Friends Again > Reunion
 - Reapers' Ship > Wels' Ship
 - Gate 1 Margie > Gate 1 Nisan
@@ -125,7 +126,7 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Voice samples from battles, the card game etc are also replaced with the Japanese versions (note that the cost, as with most undubs, is that these are unsubtitled).
 - The various jukeboxes in the game now show the official English track titles when playing.
 - All characters with portraits are named except the Gazel.
-- E prefix has been added to the names of the Omnigears.
+- El prefix has been added to the names of the Omnigears.
 - Accept/Cancel has been changed to Enter/Delete.
 - DeathBlow has been changed to Deathblow.
 - Name changes between the game, the arena selection screen and the arena portraits are harmonised.
