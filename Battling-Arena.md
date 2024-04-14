@@ -433,7 +433,7 @@ My favorite Gear. With fast Ether shots, what held him back was a lack of damage
 
 This Gear had several kinks, but as an early fight, I can see why he was made weak. He becomes far less of a pushover with working combos and good damage, yet still cannot do Ether in the air without the dash-slope exploit. In return, the cost is lowered more than usual since he has to commit to two.
 
-#### Wind Shaver (WShaver)
+#### Twinshaver (WShaver)
 > `Armor- 300`<br>`Ether- 140`<br>`Speed- 18`<br>`Accel- 6f`<br>`Decel- 5f`
 - A/AB/AAA/ABB/BBA: d 18, e 31 > 29
 - AA/BB/ABA/BAB: d 15, e 21 > 19
@@ -462,7 +462,7 @@ As a Gear few attacks, there was little effort to make it competitive since it h
 
 This Gear has a rather neat design, but does have a few things holding him back. Being perceived as easy despite being so far in the tourney (and an endgame enemy in the main file's strings) prompted some buffs to put him closer to the same level as Hatamoto. Since he rolls around, I thought it might be interesting to make his mobility rather polarized.
 
-#### SilverStar
+#### Silverstar
 > `Armor- 290`<br>`Ether- 144`<br>`Speed- 26`<br>`Accel- 8f`<br>`Decel- 6f`
 - A: d 10 > 15
 - B: d 10 > 13
@@ -480,7 +480,7 @@ This Gear has a rather neat design, but does have a few things holding him back.
 - BBB: d 25 > 22, e 31 > 30
 - Ether: d 20 > 18, h 15 > 16
 
-Undoubtedly deserving of the penultimate story fight with speed outclassing Stier's. After the nerfs to his Ether, his damage was lowered only slightly to keep the threatening prowess he has at close-range intact.
+Undoubtedly deserving of the penultimate story fight with speed outclassing Stier's. After the nerfs to her Ether, her damage was lowered only slightly to keep the threatening prowess she has at close-range intact.
 
 #### Musha
 > `Armor- 280`<br>`Ether- 144`<br>`Speed- 25`<br>`Accel- 8f`<br>`Decel- 6f`
@@ -578,7 +578,7 @@ Even with all the buffs, it still shouldn't be a problem for Weltall to fight. M
 
 Despite being the first boss you fight, having base damage for such a slow fighter just made him awful. The massive damage buff couldn't fix everything, although Blanking helps make some Enders properly combo.
 
-#### Etone
+#### Etone 1
 > `Armor- 290`<br>`Ether- 141`<br>`Speed- 23`<br>`Accel- 8f`<br>`Decel- 6f`
 - A: now poke, d 10 > 17, h 4-6, e 2 > 13
 - B: now homing shot, d 10 > 25
@@ -591,7 +591,7 @@ Despite being the first boss you fight, having base damage for such a slow fight
 
 For a while, this Gear was outright awful. The effort to make the pair unique made this one need to rely on projectiles to even use physical attacks. The unused poke attack was what it needed to be reasonably playable by being able to confirm into the slower attacks.
 
-#### Neo Etone
+#### Etone 2
 > `Armor- 290`<br>`Ether- 141`<br>`Speed- 23`<br>`Accel- 8f`<br>`Decel- 6f`
 - A: now homing shot, d 10 > 18, e 31 > 19
 - B: d 10 > 15, h 1-10 > 2-10, e 10 > 11
@@ -727,7 +727,7 @@ This Gear is a good example of why I cannot make everyone viable. It was given b
 
 What this Gear has is neat, but it feels like he could have had one or two more attacks. The damage buffs, intended to mitigate that, made BA even more devastating on block. Two nerfs fixed that infinite in exchange for a little speed boost.
 
-#### Sand Trooper (S-Trooper)
+#### Spear Trooper (S-Trooper)
 > `Armor- 310`<br>`Ether- N/A`<br>`Speed- 20`<br>`Accel- 8f`<br>`Decel- 6f`<br>(Desert+)
 - A: e 24 > 22
 - B: e 43 > 33
@@ -760,7 +760,7 @@ This Gear needed was a few tweaks to be passable. He now has a projectile on-com
 
 One of the late bosses who is rather limited. It gets some tweaks to be better, but I have no intention of trying to make such a slow and gimmicky Gear viable.
 
-#### EG-Gunner
+#### Egil Gunner (EG-Gunner)
 > `Armor- 305`<br>`Ether- 142`<br>`Speed- 23`<br>`Accel- 8f`<br>`Decel- 6f`
 - A: d 30 > 35, h 14-18 > 13-18, e 31 > 28
 - B: e 31 > 27
@@ -774,7 +774,7 @@ One of the late bosses who is rather limited. It gets some tweaks to be better, 
 
 This Gear had an awkward moveset and high damage. It's now simplified and made faster to streamline their gameplay, especially since cooldown is gone.
 
-#### EG-Armor
+#### Egil Armor (EG-Armor)
 > `Armor- 315`<br>`Ether- 143`<br>`Speed- 21`<br>`Accel- 10f`<br>`Decel- 8f`
 - A: d 15 > 16
 - B: d 10 > 15, e 39 > 25
@@ -812,7 +812,7 @@ Having a full set of attacks is a big surprise when the two other were so limite
 
 I had no qualms overtuning it a little as an end-game enemy with a full moveset. Although some of the system changes nerf its potential for Infinites, it has a curious blend of tankiness and zoning that makes for a decent threat if it manages to keep the opponent out.
 
-#### Edin
+#### Edain (Edin)
 > `Armor- 290`<br>`Ether- 144`<br>`Speed- 24`<br>`Accel- 7f`<br>`Decel- 5f`
 -All but AAB have their hit trails adjusted to cover more area
 - A: d 10 > 14
@@ -833,7 +833,7 @@ I had no qualms overtuning it a little as an end-game enemy with a full moveset.
 
 An interesting Gear you fight in the endgame. She bears some similarities to Regulus, so I took a few cues from her. Fixing her AB to move forward barely lets it combo. I had to remove the "fake" trail to make BA and BAB hit twice, and a good balance between that and the rest of her kit was hard to find.
 
-#### EG-Blade
+#### Egil Blade (EG-Blade)
 > `Armor- 295`<br>`Ether- 145`<br>`Speed- 22`<br>`Accel- 6f`<br>`Decel- 4f`
 - A: d 18 > 20, h 13-18 > 13-19, e 31 > 27
 - B: d 10 > 15, e 17 > 16
