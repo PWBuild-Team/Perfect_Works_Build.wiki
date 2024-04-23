@@ -1,5 +1,3 @@
-0.4 edits in progress.
-
 # Introduction:
 
 While not a complete retranslation, the aim of the script patch is a story that's as faithful as possible to the Japanese version of the game, and to raise the dialogue's presentation to a more modern standard of consistency by sticking to a [[style guide|Game-Script-Style-Guide]].
@@ -130,6 +128,8 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Accept/Cancel has been changed to Enter/Delete.
 - DeathBlow has been changed to Deathblow.
 - Name changes between the game, the arena selection screen and the arena portraits are harmonised.
+- Elemental item names have been replaced with the continent names akin to the Japanese version.
+- Sufal Mass FMV now uses higher audio quality.
 ***
 # Music changes:
 
