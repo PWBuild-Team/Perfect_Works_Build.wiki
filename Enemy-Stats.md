@@ -1,5 +1,3 @@
-0.4 changes in progress.
-
 # Monster stats:
 
 Unless stated otherwise, the stat changed is HP.
