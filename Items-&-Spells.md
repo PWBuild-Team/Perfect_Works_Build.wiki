@@ -1,5 +1,3 @@
-0.4 changes in progress.
-
 # General:
 - The damage formula has been reworked slightly. On-foot multipliers is lowered from 5/4x to 4/3.5x and Gear went to 4/3.75x, it adds the attack's power to the offensive stat before that multiplier, and deathblows calculations were adjusted differently for both types, although they are meant to be around the same otherwise with the new changes in place.
 
