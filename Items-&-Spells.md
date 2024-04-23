@@ -1,5 +1,17 @@
 0.4 changes in progress.
 
+# General:
+- The damage formula has been reworked slightly. On-foot multipliers is lowered from 5/4x to 4/3.5x and Gear went to 4/3.75x, it adds the attack's power to the offensive stat before that multiplier, and deathblows calculations were adjusted differently for both types, although they are meant to be around the same otherwise with the new changes in place.
+
+# New effects:
+- Inflict weakness to each element without blocking the opposite element.
+- Resist Up.
+- Resist Down.
+- Wither: 25% loss of both defences.
+- Weaken: 25% loss of both offenses.
+- Eth Def Down.
+- Def down.
+
 # Field equipment changes:
 
 ## Elly:
@@ -104,13 +116,14 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - S Chargers are now sold at Tamuz in late disc 1.
 - O2 Cylinders are now sold at Tamuz.
 - A Chargers are now sold at Tamuz.
-- A/C is now sold at Av.
+- A/C is now sold at Av and the Yggdrasil.
 - GNRS20 is now sold at the Anima Dungeons.
 - X Chargers are now sold at the Anima Dungeons.
 - Beam Coat now weighs 80. It is sold by Hammer.
 - Magic Guard and Engine Guard cost 750. They are sold at Av, Nisan and Kislev.
 - E Circuits are now called Ether Circuits.
 - Beam Jammer are now dropped by Swordsmen.
+- B Circuit is now called Heater.
 
 # New items:
 
@@ -125,16 +138,20 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - SPD Drive: Increases Agility by 1.
 - Combo Drive: Increases deathblow learning rate by 2.
 - Omni Drive: Increases ATK/DEF/ETH/EDF by 3.
-- SpellAmp: Ether Up in a gear.
-- Ether Shield: EthDef Up in a gear.
-- ShockSprings: EV Up in a gear.
-- AutoAim Cam: ACC Up in a gear.
-- Overclocker: PWR Up in a gear.
-- AutoBooster: Automatic booster. Weighs 360. Costs 15000G.
-- TurboEngine: Automatic booster. Weighs 420. Costs 25000G.
-- SubGenerator: Automatic booster which uses 25% less fuel. Weighs 40. Costs 5000G.
-- SuperGenerator: Automatic booster which uses 50% less fuel. Weighs 60. Costs 10000G.
-- HyperGenerator: Automatic booster which uses 100% less fuel. Weighs 120. Costs 15000G.
+- SpellAmp: Ether Up in a gear. Sold at Tamuz.
+- Ether Shield: EthDef Up in a gear. Sold at the Yggdrasil after Arc-en-ciel.
+- ShockSprings: EV Up in a gear. Sold at Shevat.
+- AutoAim Cam: ACC Up in a gear. Sold in most shops outside of Hammer's.
+- Overclocker: PWR Up in a gear. Sold in Shevat.
+- AutoBooster: Automatic booster. Weighs 360. Costs 15000G. Sold at the Yggdrasil after Arc-en-ciel.
+- TurboEngine: Automatic booster. Weighs 420. Costs 25000G. Sold at the Anima Dungeons.
+- SubGenerator: Automatic booster which uses 25% less fuel. Weighs 40. Costs 5000G. Sold at Kislev.
+- SuperGenerator: Automatic booster which uses 50% less fuel. Weighs 60. Costs 10000G. Sold at Shevat.
+- HyperGenerator: Automatic booster which uses 100% less fuel. Weighs 120. Costs 15000G. Sold at the Snowfield Hideout.
+- Deathblower X: Allows all X Deathblows to be used. Sold at Big Joe's shop. Costs 40000G
+- C Circuit has been replaced with A/C DX, which boosts Agility by 4 in the desert. Sold at Bart's Lair and Av.
+- D Circuit has been replaced with O2 DX, which boosts Agility by 4 in the water. Sold at Tamuz near the end of disc 1.
+- Element Coat: Element resist up. Sold in Shevat.
 
 ***
 # Item changes:
@@ -158,6 +175,10 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - HP Drives increase by 25.
 - EP Drives increase by 10.
 - All other drives increase by 5.
+***
+# Removed items:
+- A Circuit
+- C Circuit+
 ***
 # Monster drops:
 
@@ -264,6 +285,17 @@ Fuel for Andvari's attacks and deathblows have been reduced by 50%.
 
 
 ## Billy:
+- Adam's Apple: Can't use Ether.
+- Gunholic: Pierce. Power 30 to 5.
+- Hell Blast: Uses Ether.
+- Nut Crack: ACC and EVA Up.
+- Sky Walker: Pierce. Power 42 to 10.
+- Devil Blast: Stop.
+- Banfrau: Pierce. Power 50 to 20.
+- True Dream: Ether Def Down.
+- Holy Gate: Uses Ether.
+- Dear Friend: Pierce. Power 68 to 30.
+
 - Light Ether bullets are now his initial equip over Fire and Wind.
 
 - Holy Light: Power 10 to 8.
@@ -281,15 +313,35 @@ Goddess Eyes now raises Ether as part of the theme of reworking defensive buffs.
 Fuel for El Renmazuo's attacks and deathblows have been reduced by 50%. 
 
 ## Rico:
+- Rico Rocket: Power 26 to 30.
+- Death Drive: Power 30 to 34.
+- Banderas: Pierce. Power 34 to 20.
+- Dragon Fist: A++/D--. Uses Ether. Power 38 to 40.
+- Fire Bomb: Weaken. Power 42 to 44.
+- Pile Crasher: Wither. Power 46 to 48.
+- Spin Strike: Confuse. Power 50 to 52.
+- Death Roll: Pierce. Power 54 to 40.
+
 - ~~Steel Spirit~~ Steel Charge: Haste, self-only. Learns at level 40 rather than 50.
 
-Rico’s spirit moves have been changed to help him out more; Steel Spirit was effectively useless due to Rico’s garbage Ether Defense, and Steel Body was literally useless because it just... didn’t work. Steel Focus and Steel Tempo are there to offset his defining weaknesses of speed and accuracy without breaking him as a character. 
+Rico’s spirit moves have been changed to help him out more; Steel Spirit was effectively useless due to Rico’s garbage Ether Defense, and Steel Body was literally useless because it just... didn’t work. Steel Charge offsets his defining weaknesses of speed without breaking him as a character, and Steel Body works as intended. 
 
 - Steel Mettle: Level 60 to 55.
 
 ## El Stier:
 
 Fuel for El Stier's attacks and deathblows have been reduced by 50%. 
+
+## Emeralda:
+- Leg Cutter: Self A++/D--.
+- Wave Cutter: Eth Def Down.
+- Leg Spin: Def Down.
+- Hammerhead: ACC Down.
+- Grand Arm: Add Earth.
+- Divider: EVA Up.
+- Flying Arm: Eth Up.
+- Reycount: Uses Ether.
+- Dark Beast: Low% death.
 
 
 ## Chu-Chu:
