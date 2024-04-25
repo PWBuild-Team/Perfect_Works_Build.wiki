@@ -2,11 +2,11 @@
 - The damage formula has been reworked slightly. On-foot multipliers is lowered from 5/4x to 4/3.5x and Gear went to 4/3.75x, it adds the attack's power to the offensive stat before that multiplier, and deathblows calculations were adjusted differently for both types, although they are meant to be around the same otherwise with the new changes in place.
 
 # New effects:
-- Inflict weakness to each element without blocking the opposite element.
+- Inflict weakness to each element without blocking the opposite element. (Bart only)
 - Resist Up.
 - Resist Down.
-- Wither: 25% loss of both defences.
-- Weaken: 25% loss of both offenses.
+- Wither: 10% loss of both defences.
+- Weaken: 10% loss of both offenses.
 - Eth Def Down.
 - Def down.
 
@@ -142,10 +142,10 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - AutoAim Cam: ACC Up in a gear. Sold in most shops outside of Hammer's.
 - Overclocker: PWR Up in a gear. Sold in Shevat.
 - AutoBooster: Automatic booster. Weighs 360. Costs 15000G. Sold at the Yggdrasil after Arc-en-ciel.
-- TurboEngine: Automatic booster. Weighs 420. Costs 25000G. Sold at the Anima Dungeons.
-- SubGenerator: Automatic booster which uses 25% less fuel. Weighs 40. Costs 5000G. Sold at Kislev.
-- SuperGenerator: Automatic booster which uses 50% less fuel. Weighs 60. Costs 10000G. Sold at Shevat.
-- HyperGenerator: Automatic booster which uses 100% less fuel. Weighs 120. Costs 15000G. Sold at the Snowfield Hideout.
+- TurboEngine: Automatic booster which uses 25% less fuel. Weighs 420. Costs 25000G. Sold at the Anima Dungeons.
+- SubGenerator: Booster consumption lowered by 25% less fuel. Weighs 40. Costs 5000G. Sold at Kislev.
+- SuperGenerator: Booster consumption lowered by 50% less fuel. Weighs 60. Costs 10000G. Sold at Shevat.
+- HyperGenerator: Booster consumption lowered by 100% less fuel. Weighs 120. Costs 15000G. Sold at the Snowfield Hideout.
 - Deathblower X: Allows all X Deathblows to be used. Sold at Big Joe's shop. Costs 40000G
 - C Circuit has been replaced with A/C DX, which boosts Agility by 4 in the desert. Sold at Bart's Lair and Av.
 - D Circuit has been replaced with O2 DX, which boosts Agility by 4 in the water. Sold at Tamuz near the end of disc 1.
