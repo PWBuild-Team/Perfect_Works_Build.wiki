@@ -136,11 +136,11 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - SPD Drive: Increases Agility by 1.
 - Combo Drive: Increases deathblow learning rate by 2.
 - Omni Drive: Increases ATK/DEF/ETH/EDF by 3.
-- SpellAmp: Ether Up in a gear. Sold at Tamuz.
-- Ether Shield: EthDef Up in a gear. Sold at the Yggdrasil after Arc-en-ciel.
-- ShockSprings: EV Up in a gear. Sold at Shevat.
-- AutoAim Cam: ACC Up in a gear. Sold in most shops outside of Hammer's.
-- Overclocker: PWR Up in a gear. Sold in Shevat.
+- SpellAmp: Ether Up in a gear. Sold at Tamuz. Costs 2000.
+- Ether Shield: EthDef Up in a gear. Sold at the Yggdrasil after Arc-en-ciel. Costs 1500.
+- ShockSprings: EV Up in a gear. Sold at Shevat. Costs 3000.
+- AutoAim Cam: ACC Up in a gear. Sold in most shops outside of Hammer's. Costs 500.
+- Overclocker: PWR Up in a gear. Sold in Shevat. Costs 3000.
 - AutoBooster: Automatic booster. Weighs 360. Costs 15000G. Sold at the Yggdrasil after Arc-en-ciel.
 - TurboEngine: Automatic booster which uses 25% less fuel. Weighs 420. Costs 25000G. Sold at the Anima Dungeons.
 - SubGenerator: Booster consumption lowered by 25% less fuel. Weighs 40. Costs 5000G. Sold at Kislev.
