@@ -98,9 +98,9 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - AngelArS now boosts Def by 150. Boosts EthDef by 80. Weighs 220.
 - All Elemental Ar now weighs 300.
 - Cast Ar boosts Def by 4. Weighs 200.
-- Lite Ar1 now boosts Def by 60. Weighs 20.
-- Lite Ar2 now boosts Def by 150. Weighs 40.
-- Lite Ar3 now boosts Def by 300. Weighs 60.
+- Lite Ar1 now boosts Def by 60. Weighs 80.
+- Lite Ar2 now boosts Def by 90. Weighs 115.
+- Lite Ar3 now boosts Def by 180. Weighs 155.
 - Extra Ar now boosts Def by 10. Weighs 10.
 - Extra Ar1 now boosts Def by 20. Weighs 25.
 - Extra Ar2 now boosts Def by 35. Weighs 50.
