@@ -335,7 +335,7 @@ Fuel for El Stier's attacks and deathblows have been reduced by 50%.
 - Wave Cutter: Eth Def Down.
 - Leg Spin: Def Down.
 - Hammerhead: ACC Down.
-- Grand Arm: Add Earth.
+- Grand Arm: Earth elemental.
 - Divider: EVA Up.
 - Flying Arm: Eth Up.
 - Reycount: Uses Ether.
