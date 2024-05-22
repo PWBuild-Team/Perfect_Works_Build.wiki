@@ -345,8 +345,8 @@ Fuel for El Stier's attacks and deathblows have been reduced by 50%.
 ## Chu-Chu:
 - Forest Dance (foot): Heals all allies
 - Forest Dance (giant): Power: 50 to 70
-- Culen Prayer and Myrm Prayer have been combined.
-- Nature's Rhumba: New spell. Inflicts slow. 
+- Culen Prayer and Myrm Prayer have been combined into Easing Prayer.
+- Nature Rhumba: New spell. Inflicts slow. 
 
 Chu-Chu’s healing is the selling point of the character outside abusing Drives, but in reality its output is pitiful. Especially considering how you don’t want to drag out gear fights, and you’re sacrificing damage for survivability. Healing is now adjusted to better support your attackers and make her a real viable pick.
 
