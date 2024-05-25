@@ -9,7 +9,7 @@ Contains edits to the music placement in specific scenes when the music change p
 * Fuse now plays when the Elements merge over Soaring. 
 * Blue Traveller plays in Big Joe's shop over Soaring. 
 * We Wounded Shall Advance to the Light is used instead of Earthly Tears, Mortal Thoughts for Sophia's sacrifice.
-* Fuse plays when Shakhan arrives over Deadly Dance. 
+* Crimson Knights plays when Shakhan arrives over Deadly Dance. 
 * Blackmoon Forest is replaced with Dream of the Brave after the land crab scene.
 * Bonds of Sea and Fire is used instead of Where Dreams Hatch after Neo Etones.
 * Blue Traveller is used over Soaring in Anima Relic info dump.
