@@ -65,7 +65,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Magnetic Coat: Can be purchased at all gear shops outside of Hammer.
 - Power Magic: Now called EtherGNRS. Ether Amp +10 to +7. Can be purchased at the Anima Dungeons and Merkabah (first trip).
 - Elemental Stones now have Bart's elemental mode effects.
-- Ar Guard is now called Body Guard. Can be purchased at Tamuz. Tank Guard and Ar Repairer's effects have been implemented into it.
+- Ar Guard is now called Body Guard. Can be purchased at Tamuz. Tank Guard and Ar Repairer's effects have been implemented into it. Costs 6000. Weighs 360.
 - Frame HP10 now weighs 180.
 - Frame HP30 now weighs 205.
 - Frame HP50 now weighs 230.
@@ -112,9 +112,9 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Extra Ar8 now boosts Def by 800. Weighs 500.
 - All chargers can now be purchased in Merkabah.
 - S Chargers are now sold at Tamuz in late disc 1.
-- O2 Cylinders are now sold at Tamuz.
+- O2 Cylinders are now sold at Tamuz. Costs 250.
 - A Chargers are now sold at Tamuz.
-- A/C is now sold at Av and the Yggdrasil.
+- A/C is now sold at Av and the Yggdrasil. Costs 250.
 - GNRS20 is now sold at the Anima Dungeons.
 - X Chargers are now sold at the Anima Dungeons.
 - Beam Coat now weighs 80. It is sold by Hammer.
@@ -136,11 +136,11 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - SPD Drive: Increases Agility by 1.
 - Combo Drive: Increases deathblow learning rate by 2.
 - Omni Drive: Increases ATK/DEF/ETH/EDF by 3.
-- SpellAmp: Ether Up in a gear. Sold at Tamuz. Costs 2000.
-- Ether Shield: EthDef Up in a gear. Sold at the Yggdrasil after Arc-en-ciel. Costs 1500.
-- ShockSprings: EV Up in a gear. Sold at Shevat. Costs 3000.
-- AutoAim Cam: ACC Up in a gear. Sold in most shops outside of Hammer's. Costs 500.
-- Overclocker: PWR Up in a gear. Sold in Shevat. Costs 3000.
+- SpellAmp: Ether Up in a gear. Sold at Tamuz. Costs 2000. Weighs 240.
+- Ether Shield: EthDef Up in a gear. Sold at the Yggdrasil after Arc-en-ciel. Costs 1500. Weighs 240.
+- ShockSprings: EV Up in a gear. Sold at Shevat. Costs 3000. Weighs 240.
+- AutoAim Cam: ACC Up in a gear. Sold in most shops outside of Hammer's. Costs 500. Weighs 240.
+- Overclocker: PWR Up in a gear. Sold in Shevat. Costs 3000. Weighs 240.
 - AutoBooster: Automatic booster. Weighs 360. Costs 15000G. Sold at the Yggdrasil after Arc-en-ciel.
 - TurboEngine: Automatic booster which uses 25% less fuel. Weighs 420. Costs 25000G. Sold at the Anima Dungeons.
 - SubGenerator: Booster consumption lowered by 25% less fuel. Weighs 40. Costs 5000G. Sold at Kislev.
@@ -149,7 +149,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Deathblower X: Allows all X Deathblows to be used. Sold at Big Joe's shop. Costs 40000G
 - C Circuit has been replaced with A/C DX, which boosts Agility by 4 in the desert. Sold at Bart's Lair and Av.
 - D Circuit has been replaced with O2 DX, which boosts Agility by 4 in the water. Sold at Tamuz near the end of disc 1.
-- Element Coat: Element resist up. Sold in Shevat.
+- Element Coat: Element resist up. Sold in Shevat. Costs 3000. Weighs 240.
 
 ***
 # Item changes:
