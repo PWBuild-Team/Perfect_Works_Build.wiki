@@ -344,7 +344,7 @@ Fuel for El Stier's attacks and deathblows have been reduced by 50%.
 
 ## Chu-Chu:
 - Forest Dance (foot): Heals all allies
-- Forest Dance (giant): Power: 50 to 70
+- Forest Dance (giant): Power: 50 to 70. Heals all allies.
 - Culen Prayer and Myrm Prayer have been combined into Easing Prayer.
 - Nature Rhumba: New spell. Inflicts slow. 
 
