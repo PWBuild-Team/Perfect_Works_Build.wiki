@@ -450,3 +450,33 @@ Yggdrasil IV:
 # Deathblow learning rates:
 
 All deathblow learning rates (sans Emeralda) have been increased by 2 to minimize grinding and in case the encounters patch has been applied.
+
+# Deathblow experience rates:
+
+Deathblow experience rates have been edited in order to make the moves used to learn them more intuitive. If a character uses the exact command required to perform a deathblow, then they will gain experience toward using that deathblow.
+
+TTX:
+- T1: 40 to 50
+- T2: 0 to 20
+- X: 11 to 30
+
+SX:
+- X: 30 to 50
+
+TSTX:
+- T2: 290 to 0
+- T3: 0 to 150
+- S1: 210 to 0
+- S2: 0 to 65
+
+SSTX:
+- T2: 340 to 0
+- T3: 0 to 200
+- S1: 260 to 210
+
+SSX:
+- S1: 310 to 260
+
+XTX:
+- T1: 440 to 0
+- T2: 0 to 340
