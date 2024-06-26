@@ -49,18 +49,22 @@ Unless stated otherwise, the stat changed is HP.
 ***
 # Boss stats:
 
-- Swordknight: Atk 90 to 100. Def 40 to 30 
+- Swordknight: Atk 90 to 100. Def 40 to 35 
 - Aegisknight: Atk 80 to 90. Def 60 to 50 
-- Wandknight: Atk 90 to 100. Def 40 to 30
-- Clawknight: Atk 80 to 90. Def 40 to 30
+- Wandknight: Atk 90 to 100. Def 40 to 35
+- Clawknight: Atk 80 to 85. Def 40 to 30
 - Schpariel: Atk 90 to 100. Def 40 to 30. Hit 20 to 80
 - Ramsus: Def 35 to 38
 - Wiseman: XP 1 to 4000
-- Hecht: HP 7500 to 9500 Atk 200 to 250 Def 70 to 100 Ether 25 to 50
+- Wandknight R: EthDef 20 to 30
+- Aegisknight R: EthDef 20 to 30
+- Clawknight R: EthDef 20 to 30
+- Wandknight R: EthDef 20 to 30
+- Hecht: HP 7500 to 8500 Atk 200 to 225 Def 70 to 85 Ether 25 to 35
 - Fis.6 HP 6800 to 17000 Atk 204 to 250 Def 80 to 100 EthDef 80 to 90
-- Haishao (Dominia): HP 2800 to 4000. Def 100 to 125. EthDef 40 to 100
+- Haishao (Dominia): HP 2800 to 4000. Def 100 to 105. EthDef 40 to 70
 - Bladegash: HP 3000 to 6000 Hit 30 to 80
-- Haishao (Ramsus): Def 100 to 125. EthDef 50 to 100
+- Haishao (Ramsus): Def 100 to 110. EthDef 50 to 75
 - Bloody (Ethos Transport): HP 8888 Atk 75 to 125
 - Giant Wels: HP 7000 to 10000 Atk 300 to 320 EthDef 0 to 100 Hit 30 to 50
 - Throne: HP 2500 to 3000 Atk 80 to 120
@@ -72,12 +76,12 @@ Unless stated otherwise, the stat changed is HP.
 - White Knights: HP 290 to 600 
 - Achtzehn: HP 12000 to 19000 Atk 600 to 800 Def 300 to 400 Ether 20 to 35 EDef 0 to 200 
 - Shakhan: HP 18000 to 28000 Ether 120 to 200 EthDef 100 to 200
-- Bladegash 2: HP 4000 to 14000 Atk 500 to 400 Hit 30 to 80
-- Marinebasher: HP 5000 to 15000 Def 300 to 200 EDef 100 to 300
-- Skyghene: HP 5000 to 16000 Evade 35 to 55 Hit 30 to 90 
-- Grandgrowl: HP 6000 to 18000 Def 350 to 100 Edef 50 to 350
+- Bladegash 2: HP 4000 to 10000 Atk 500 to 400 Hit 30 to 80
+- Marinebasher: HP 5000 to 12000 Def 300 to 200 EDef 100 to 300
+- Skyghene: HP 5000 to 14000 Evade 35 to 45 Hit 30 to 60 
+- Grandgrowl: HP 6000 to 15000 Def 350 to 100 Edef 50 to 200
 - Crescens: EDef 100 to 1000 Hit 50 to 70
-- Grahf (Solaris): Atk 180 to 200 Eth 60 to 150
+- Grahf (Solaris): Atk 180 to 190 Eth 60 to 105
 - Vendetta: HP 12000 to 22000 EthDef 50 to 200 Hit 50 to 60
 - Ft Hurricane HP 13000 to 40000 Agility 14 to 7
 - Sufal Mass: HP 4800 to 12000 Ether 45 to 90 EDef 50 to 80. Attack modifier 50 to 75.
