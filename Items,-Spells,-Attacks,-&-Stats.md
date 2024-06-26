@@ -121,7 +121,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Magic Guard and Engine Guard cost 750. They are sold at Av, Nisan and Kislev.
 - E Circuits are now called Ether Circuits.
 - Beam Jammer are now dropped by Swordsmen.
-- B Circuit is now called Heater. It is sold at the Snowfield Hideout.
+- B Circuit is now called GHeater. It is sold at the Snowfield Hideout. Costs 250.
 
 # New items:
 
