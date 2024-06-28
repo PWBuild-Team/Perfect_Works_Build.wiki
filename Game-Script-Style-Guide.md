@@ -28,6 +28,10 @@ For all spelling, the target is US English.
 - S-Stuttered words at the start of a sentence are capitalised before and after the dash, but otherwise n-not.
     - Before the dash, everything up to the first vowel of the stuttered word should be r-repeated, th-thanks.
 - Asterisks around onomatopoeic words like \*huff\*, \*groan\*, but not around phonetics like argh, tch.
+- Words within asterisks should not be capitalised (unless all caps) or have any punctuation outside them, apart from ellipses. Generally treat them like standalone clauses.
+    - \*sigh\* If you insist...
+    - \*cough\*... Know what I mean? ...\*cough\*
+    - ...\*huff, puff\*...
 - Em dash with spaces for emphasis of explanatory clauses — this being one example.
 - Parenthetical em dashes where — such as in this example — deemed suitable. Again include the spaces.
 - Immediate em dash then a space for end of a line where someone is— Interrupted by themself or someone else.
@@ -41,6 +45,7 @@ For all spelling, the target is US English.
 Use title case for the speakers of dialogue boxes, location names, items, in-game books etc:
 - Mysterious Woman
 - Man in Black
+- Red-Haired Man
 - Mountain Path
 - Entrance to Shevat Palace
 - Ether Doubler
