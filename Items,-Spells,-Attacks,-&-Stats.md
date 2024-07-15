@@ -236,7 +236,6 @@ Elly is a peculiar character. She herself is fine, and her gear isn’t too impr
 
 ## Citan:
 - All pre-elemental sword deathblows are two points weaker.
-- All elemental sword deathblows are four points weaker.
 - Ukigumo/Amaoto: ATK Up.
 - Mufu/Engetsu: Add Water.
 - Jinrai/Amagumo: Add Wind.
@@ -246,11 +245,15 @@ Elly is a peculiar character. She herself is fine, and her gear isn’t too impr
 - Ougi/Myogetsu: Resist Up.
 - Tsunami Ice/Crystal Water: Add Water.
 
+Citan was interesting to make DB effects for. With everything else he already has, it was decided that his Deathblows would solely benefit himself. A peculiar note is that his sword elementals had 4 less power than the unarmed versions. It was likely done to offset the extra power from his sword. We chose to nerf the rest of his DBs in a similar manner for the same reason.
+
 ## Heimdall/Fenrir:
 - Sazanami: Heals a single gear
 - ~~Renki~~ Kataku: Restores Gear Def
 
 Fuel for Fenrir's attacks and deathblows have been reduced by 50%.
+
+Heimdall and Fenrir both gain the ability to heal in place of Renki, given the move's lack of usefulness in Gear with to the limited options it has. Heimdall stays bad at fighting, but he has more merit in support before Chu-Chu joins. Fenrir just gets even better.
 
 
 ## Bart:
@@ -322,7 +325,7 @@ Fuel for El Renmazuo's attacks and deathblows have been reduced by 50%.
 
 - ~~Steel Spirit~~ Steel Charge: Haste, self-only. Learns at level 40 rather than 50.
 
-Rico’s spirit moves have been changed to help him out more; Steel Spirit was effectively useless due to Rico’s garbage Ether Defense, and Steel Body was literally useless because it just... didn’t work. Steel Charge offsets his defining weaknesses of speed without breaking him as a character, and Steel Body works as intended. 
+Rico’s spirit moves have been changed to help him out more; Steel Spirit was effectively useless due to Rico’s garbage Ether Defense, and Steel Body was literally useless because it just... didn’t work. Steel Charge offsets his defining weaknesses of speed without breaking him as a character, and Steel Body now works as intended. 
 
 - Steel Mettle: Level 60 to 55.
 
@@ -375,19 +378,34 @@ Elly:
 - Hit 7 to 10
 - Ether 15 to 20
 - Agility 8 to 9
+- Max Ether 80 to 85
+- Max Ether Def 70 to 75
 
 To help offset her Aerods nerf and due to us not being fond of strictly nerfing characters without anything in return, Elly is getting buffs for on-foot that should make her more inviting of an option. Though she is a mandatory party member fairly often, this is in Gear sections a majority of the time. So this will hopefully make her a bit more flexible overall. 
 
+
+Citan:
+- Attack 18 to 16
+- Max Attack 100 to 95
+
+Citan is good. Really, really good. His high speed and strength allows him to swiftly dish out high damage with little downtime on support thanks to Renki. There is generally never a reason NOT to have him in your party outside of Gear battles. He didn't exactly need another weakness beside Heimdall, but something had to give. This change does little to hurt his overall usefulness while keeping his damage in check for majority of the game. His attack cap was originally tied with Rico, further denting any sort of merit for the big guy. It goes back to 100 once he gets his sword though.
 
 Bart:
 
 - Defense 10 to 14
 - Ether 7 to 14
 - Evade 14 to 16
+- Max Ether 45 to 48
+- Max EP 90 to 94
 
 Bart is generally one of the weakest characters in the game due to mediocrity. For most of the game, anything he can do, others can do better. Wild Smile is his biggest selling point, yet its effects can be replicated with an Evasion Ring. The goal was to rework Bart to be much more supportive and improve his jack-of-all-trades nature to be more useful for him. 
 
 These stat changes should let Bart be far more useful overall, without simply amping his attack to compensate his middling toolkit. It also helps give him a sense of identity on the roster by using stats largely underutilized to give them more of an impact in the game.
+
+
+Billy:
+- Max Ether 75 to 78
+- Max Ether Defense 65 to 70
 
 
 Rico:
@@ -396,18 +414,33 @@ Rico:
 - Defense 23 to 38
 - Hit 10 to 18
 - Agility 7 to 8
+- Max Attack 100 to 120
+- Max Hit 30 to 34
+- Max Evasion 28 to 30
+- Max EP 70 to 75
 
-Rico is ironically undercooked, with subpar stats and no utility. All of his moves target a single person, be it himself or an enemy. This would be fine if his stats made up for that. Most of them are worse than Fei’s when he joins, gravely underselling the power he showed Fei in their fight. The easy solution would be to give him high speed, but that ruins the diversity of the cast. People would still avoid Rico since he’d just be too similar to Citan without any utility. We chose to double down on making him a juggernaut. His stats and growths are adjusted to reflect that. Also, we raised his agility a bit to match the boss fight to prevent the powerhouse conundrum of giving a character so much strength while being too slow to make good use of it. This ties him with Elly, rather than those who lack deathblows. The same goes for Hit rate, as his accuracy is hilariously good for his boss fight. The balance for Rico’s absurd stats remains his complete lack of utility (no healing, cures, AOE, elemental coverage etc.).
+Rico is infamous as one of the worst party members in the game. His stat growth is subpar, and his moves are all single targets with little utility. This could work if his stats made up for that. Most of them are worse than Fei’s when he joins, gravely underselling the boss fight. The simple solution is to give him high speed, but that ruins the diversity of the cast. Rico would remain a suboptimal pick since Citan outclasses him in utility. We chose to double down on making him a juggernaut. His stats and growths are adjusted to reflect that. Also, we raised his agility a bit to match the boss fight to prevent the powerhouse conundrum of giving a character so much strength while being too slow to make good use of it. This ties him with Elly instead of those who lack deathblows. The same goes for Hit rate. Rico’s absurd starting stats are offset by his complete lack of utility (no healing, cures, AOE, elemental coverage etc.) alongside slower stat growth from starting so much higher.
 
 
 Emeralda:
-- Agility: 12 to 14
+- Child
+-- Agility: 12 to 14
+-- Max Ether 70 to 75
+-- Max Ether Defense 62 to 65
+- Adult
+-- Max Attack 135 to 130
+-- Max Defense 120 to 115
+-- Max Hit 88 to 68
+-- Max Evasion 92 to 72
+-- Max Ether Defense 112 to 110
 
-With her damage relatively low, being able to attack more frequently should help make up for that.
+Emeralda is a rather rounded character with damage stats between Fei and Elly. Her main issue is that she struggled to stand out from all the other party members as a kid. Being the intended replacement for Elly, her Ether caps were buffed slightly to help with that. She also gets more speed so she can make better use of her kit. It is worth noting that her grown-up version is nerfed a little in return to stop her from becoming too broken. They were absurdly high, but stay above other party members.
 
 
 Chu-Chu:
 - Ether 12 to 25
+- Max Ether 42 to 45
+- Max EP 88 to 90
 
 Love her, hate her, she still deserves some attention. This helps the effectiveness of her spells, especially healing.
 
@@ -478,5 +511,4 @@ SSX:
 - S1: 310 to 260
 
 XTX:
-- T1: 440 to 0
-- T2: 0 to 340
+- T1: 440 to 390
