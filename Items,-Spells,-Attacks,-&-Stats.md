@@ -434,7 +434,7 @@ Adult:
  * Max Evasion 92 to 72
  * Max Ether Defense 112 to 110
 
-Emeralda is a rather rounded character with damage stats between Fei and Elly and . While not awful as a child, the main issue is that she struggled against the other party members with low damage and little utility. At least not until she grows up. Giving her more turns helps offset that without directly buffing her, though her Ether caps were raised just a bit as the intended replacement for Elly. Her grown-up version gets nerfed slightly in return to stop her from becoming too powerful. Those caps were absurdly, though they stay above the other party members.
+Emeralda is a rather rounded character with damage stats between Fei and Elly, and excels in accuracy and evasion. While not awful as a kid, she struggled to stand out against others with low damage and little utility. Not until she grows up at least and becomes overpowered. Giving her more turns helps offset that without directly buffing her, though her Ether caps were raised just a bit as the intended replacement for Elly. Her grown-up version gets nerfed slightly in return to stop her from becoming too powerful. Those caps were absurd, though they stay above the other party members.
 
 
 ### Chu-Chu:
