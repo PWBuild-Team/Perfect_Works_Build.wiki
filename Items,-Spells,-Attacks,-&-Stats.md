@@ -1,3 +1,5 @@
+Xenogears is, frankly, terribly balanced. Not exactly its fault in particular, since Squaresoft games were all infamous for this. Even their well-balanced games like Chrono Trigger had hiccups. Most of the cast has been rebalanced primarily around Billy and Emeralda as they’re generally the most balanced party members in the game both on Gear and foot. Buffs are the priority! There are some nerfs done out of necessity, but we truly wanted to focus on buffing the roster. The primary goal for the rebalance is to help improve characters and options that were seen as useless.
+***
 # General:
 - The damage formula has been reworked slightly. On-foot multipliers is lowered from 5/4x to 4/3.5x and Gear went to 4/3.75x, it adds the attack's power to the offensive stat before that multiplier, and deathblows calculations were adjusted differently for both types, although they are meant to be around the same otherwise with the new changes in place.
 
@@ -47,7 +49,7 @@ Barts whips having status effects are a really underused part of his kit. His wh
 ## Citan:
 - Yamato Sword: Has an instant death effect.
 
-The Yamoto Sword is the entire reason and main reward for going to the Duneman Isles. However, the blade the dragons drop here literally does more damage. This is hyper demotivating. So the instant death effect was given to make players not only feel more satisfied for getting this, it also gives you a more fun tool to play with. 
+The Yamoto Sword is the entire reason and main reward for going to the Duneman Isles. However, the blade the dragons drop here literally does more damage. This is hyper demotivating. So the instant death effect was given to make players not only feel more satisfied for getting this, it also gives you a more fun tool to play with.
 
 ## Armour and accessories:
 - Elly Jr Doll: +35 Ether rather than randomly inc/dec Ether power.
@@ -58,10 +60,10 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 
 # Gear equipment changes:
 
-- Serpent GWhip: Add 'Def Down' 
+- Serpent GWhip: Add 'Def Down'
 - BSnake GWhip: Add 'Power loss'
 - SBlood GWhip: Add 'Camera damage'
-- Thor GWhip: +100 to +150, effect moved to CCracka GWhip 
+- Thor GWhip: +100 to +150, effect moved to CCracka GWhip
 - Magnetic Coat: Can be purchased at all gear shops outside of Hammer.
 - Power Magic: Now called EtherGNRS. Ether Amp +10 to +7. Can be purchased at the Anima Dungeons and Merkabah (first trip).
 - Elemental Stones now have Bart's elemental mode effects.
@@ -127,8 +129,8 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 
 - Cross: Fei exclusive. +1 Ether/Ether Def. Same effect as Holy Pendant. Initial equip on Fei.
 - NisanCross: Fei exclusive. +10 Ether/Ether Def. Same effect as Holy Pendant. Dropped by Ophiomorphous
-- CCracka GWhip: +90 Attack and Inflicts Slow on hit. Available to buy at Tammuz after Gate 2 
-- Lasher GWhip: +75 Attack and Inflicts Fuel Leak on hit. Available to buy in Nisan after Gate 1 
+- CCracka GWhip: +90 Attack and Inflicts Slow on hit. Available to buy at Tammuz after Gate 2
+- Lasher GWhip: +75 Attack and Inflicts Fuel Leak on hit. Available to buy in Nisan after Gate 1
 - Citan Jr Doll: Increases speed by 2. Available to buy in the Yggdrasil III in Disc 2 for 60000.
 - Rico Jr Doll: Increases attack by 32. Available to buy in the Yggdrasil III in Disc 2 for 60000.
 - Maria Jr Doll: Increases EtherDef by 40. Available to buy in the Yggdrasil III in Disc 2 for 60000.
@@ -154,7 +156,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 ***
 # Item changes:
 
-- Eyeballs, Fangs, Scales and Ivory have had their sale prices doubled. With encounters dropping, this change is done as a way to keep their value. This is particularly useful for Anima Dungeon 2 as if you’re revisiting the dungeon you’re certainly here because you need money for Big Joe's shop. 
+- Eyeballs, Fangs, Scales and Ivory have had their sale prices doubled. With encounters dropping, this change is done as a way to keep their value. This is particularly useful for Anima Dungeon 2 as if you’re revisiting the dungeon you’re certainly here because you need money for Big Joe's shop.
 - Speed Star now costs 2500.
 - Samson's Hair can be bought at the Tamuz (first visit) for 1000.
 - Omegasol now costs 150.
@@ -181,7 +183,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 # Monster drops:
 
 - The Executioner drops the ExecutionerGown.
-- Alpha Weltall at Raziel now drops a Power Crisis. The Alpha Weltall fight is great. Its rewards, not so much. You need the Trader's Card just to get it, and it’s generic armor. Not even the best for pure defense. So at base for beating the boss you’ll receive a Power Crisis. This will make the few sections left on foot at least a little more enjoyable if you miss the first one or want more. 
+- Alpha Weltall at Raziel now drops a Power Crisis. The Alpha Weltall fight is great. Its rewards, not so much. You need the Trader's Card just to get it, and it’s generic armor. Not even the best for pure defense. So at base for beating the boss you’ll receive a Power Crisis. This will make the few sections left on foot at least a little more enjoyable if you miss the first one or want more.
 - Ophiomorphous drops the NisanCross.
 - Chimera drop Gild Bullions in both pools.
 ***
@@ -189,7 +191,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 
 ## All characters:
 
-Deathblow AP has been lowered in areas to increase the viability of Combo:
+Deathblow AP has been lowered to increase the viability of Combo:
 
 - TX: 4 AP > 2 (Fei)/3 AP
 - TTX: 5 AP > 2 (Fei)/3 AP
@@ -223,12 +225,10 @@ Xenogears has no fuel costs attached to any of its attacks and deathblows.
 - Bright Spark: Eth effect up.
 - Sting Kick: Poison.
 - All elemental deathblows use the Ether stat.
-
-- Tier 3 spells: Level 55 to 45.
+* Tier 3 spells: Level 55 to 45.
 
 ## Vierge:
 - Mirror Ar is now her initial equipment over Beam Jammer.
-
 - AERODS: Power: 50 to 40. Fuel cost: 400 to 800
 
 Elly is a peculiar character. She herself is fine, and her gear isn’t too impressive. But AERODs throws all that out the window, allowing her to one shot several of the game's bosses. While bosses are getting a buff, she hits 9999 way too early and easily because of Ether Doublers and Power Magics. So along with Power Magics in general being nerfed simply for being too beneficial for how easy they are to get; AERODs are also losing some points from its power output so that, while the classic boss slayer build will still be a thing, you must now commit more to it to get results. This should give bosses more of a presence in the first disc as Elly soundly obliterates the mid-game, and let other options shine for gears because AERODs becomes a crutch for many players. And given its... limited availability, this isn’t exactly healthy to goad players to dump all investment into Vierge only to lose it in disc 2.
@@ -253,7 +253,7 @@ Citan was interesting to make DB effects for. With everything else he already ha
 
 Fuel for Fenrir's attacks and deathblows have been reduced by 50%.
 
-Heimdall and Fenrir both gain the ability to heal in place of Renki, given the move's lack of usefulness in Gear with to the limited options it has. Heimdall stays bad at fighting, but he has more merit in support before Chu-Chu joins. Fenrir just gets even better.
+Heimdall and Fenrir both gain the ability to heal in place of Renki, given the move's lack of usefulness in Gear with the limited options it has. Heimdall stays bad at fighting, but he has more merit in support before Chu-Chu joins. Fenrir just gets even better.
 
 
 ## Bart:
@@ -266,18 +266,18 @@ Heimdall and Fenrir both gain the ability to heal in place of Renki, given the m
 - Justice: Power 50 to 54.
 - Elemental deathblows apply weaknesses to the element Bart is using.
 
-- ~~White Cologne~~ Divvy Up: Next Ether affects all. Costs 3 EP rather than 6. Learns at level 40 rather than 50.
+* ~~White Cologne~~ Divvy Up: Next Ether affects all. Costs 3 EP rather than 6. Learns at level 40 rather than 50.
 
-Allows Bart to have useful part wide buffs in exchange for no healing. 
+Allows Bart to have useful party-wide buffs in exchange for no healing.
 
 - White Lure: Level 28 to 24.
 - Red Cologne: Level 38 to 32.
 - Blue Cologne: Level 42 to 36.
 - Wind/Earth/Fire/Water Mode: Level 56 to 45.
 
-- Land Break: TTSX to TSTX.
-- Prominence: TSTX to STTX.
-- Tornado: STTX to TTSX.
+* Land Break: TTSX to TSTX.
+* Prominence: TSTX to STTX.
+* Tornado: STTX to TTSX.
 
 ## Andvari:
 - Ygg D.Charge: Fuel cost: 600 to 480
@@ -297,12 +297,12 @@ Fuel for Andvari's attacks and deathblows have been reduced by 50%.
 - Holy Gate: Uses Ether.
 - Dear Friend: Pierce. Power 68 to 30.
 
-- Light Ether bullets are now his initial equip over Fire and Wind.
+* Light Ether bullets are now his initial equip over Fire and Wind.
 
 - Holy Light: Power 10 to 8.
 - Goddess Eyes: Ether Up
 
-Goddess Eyes now raises Ether as part of the theme of reworking defensive buffs. Billy was the basis for most balance changes, as he’s arguably the most well-rounded character. Outside of low survivability, Billy makes a case for being the best gear pilot and fighter on foot. But it’s not really for anything overtuned. His gear damage is just the best in the game with nothing else going for it, and his on foot builds are very flexible at the cost of sacrificing other strengths. Raising his DPS with the doubler but lowering his support use, making all of his Ether options phenomenal but crippling his defense, pure support love for weaker offense and defense etc. Outside of quality of life changes that needed to be done simply because they weren’t working, we didn’t want to touch Billy. He’s good as is. 
+Goddess Eyes now raises Ether as part of the theme of reworking defensive buffs. Billy was the basis for most balance changes, as he’s arguably the most well-rounded character. Outside of low survivability, Billy makes a case for being the best gear pilot and fighter on foot. But it’s not really for anything overtuned. His gear damage is just the best in the game with nothing else going for it, and his on foot builds are very flexible at the cost of sacrificing other strengths. Raising his DPS with the doubler but lowering his support use, making all of his Ether options phenomenal but crippling his defense, pure support love for weaker offense and defense etc. Outside of quality of life changes that needed to be done simply because they weren’t working, we didn’t want to touch Billy. He’s good as is.
 
 - Wind/Earth/Fire/Water Shield: Level 55 to 40.
 - Goddess Wake: Level 60 to 45.
@@ -311,7 +311,7 @@ Goddess Eyes now raises Ether as part of the theme of reworking defensive buffs.
 
 - Jessie Cannon: Fuel cost: 500 to 400
 
-Fuel for El Renmazuo's attacks and deathblows have been reduced by 50%. 
+Fuel for El Renmazuo's attacks and deathblows have been reduced by 50%.
 
 ## Rico:
 - Rico Rocket: Power 26 to 30.
@@ -323,15 +323,15 @@ Fuel for El Renmazuo's attacks and deathblows have been reduced by 50%.
 - Spin Strike: Confuse. Power 50 to 52.
 - Death Roll: Pierce. Power 54 to 40.
 
-- ~~Steel Spirit~~ Steel Charge: Haste, self-only. Learns at level 40 rather than 50.
+* ~~Steel Spirit~~ Steel Charge: Haste, self-only. Learns at level 40 rather than 50.
 
-Rico’s spirit moves have been changed to help him out more; Steel Spirit was effectively useless due to Rico’s garbage Ether Defense, and Steel Body was literally useless because it just... didn’t work. Steel Charge offsets his defining weaknesses of speed without breaking him as a character, and Steel Body now works as intended. 
+Rico’s spirit moves have been changed to help him out more; Steel Spirit was effectively useless due to Rico’s garbage Ether Defense, and Steel Body was literally useless because it just... didn’t work. Steel Charge offsets his defining weaknesses of speed without breaking him as a character, and Steel Body now works as intended.
 
 - Steel Mettle: Level 60 to 55.
 
 ## El Stier:
 
-Fuel for El Stier's attacks and deathblows have been reduced by 50%. 
+Fuel for El Stier's attacks and deathblows have been reduced by 50%.
 
 ## Emeralda:
 - Leg Cutter: Self A++/D--.
@@ -349,7 +349,7 @@ Fuel for El Stier's attacks and deathblows have been reduced by 50%.
 - Forest Dance (foot): Heals all allies
 - Forest Dance (giant): Power: 50 to 70. Heals all allies.
 - Culen Prayer and Myrm Prayer have been combined into Easing Prayer.
-- Nature Rhumba: New spell. Inflicts slow. 
+- Nature Rhumba: New spell. Inflicts slow.
 
 Chu-Chu’s healing is the selling point of the character outside abusing Drives, but in reality its output is pitiful. Especially considering how you don’t want to drag out gear fights, and you’re sacrificing damage for survivability. Healing is now adjusted to better support your attackers and make her a real viable pick.
 
@@ -361,9 +361,9 @@ Chu-Chu’s healing is the selling point of the character outside abusing Drives
 ## Maria:
 - Graviton Gun: 30 EP to 15 EP
 
-On foot; Maria is actually pretty good and fairly underrated, as novice players are often turned off by her low speed and no deathblows. Due to her insanely high damaging spells that run off Siebzhen’s Ether stats including Power Magics, Maria can be a fairly strong on foot character with a good understanding of the game's mechanics. 
+On foot; Maria is actually pretty good and fairly underrated, as novice players are often turned off by her low speed and no deathblows. Due to her insanely high damaging spells that run off Siebzhen’s Ether stats including Power Magics, Maria can be a fairly strong on foot character with a good understanding of the game's mechanics.
 
-But Graviton Gun is way too costly in spite of this. By end-game you’ll only be able to use it twice and with the doubler equipped without the Economether, you're only capable of using it once. Maria isn’t even available for many on foot sections, so this should encourage players to use her and experiment more with an ability they would normally never see. 
+But Graviton Gun is way too costly in spite of this. By end-game you’ll only be able to use it twice and with the doubler equipped without the Economether, you're only capable of using it once. Maria isn’t even available for many on foot sections, so this should encourage players to use her and experiment more with an ability they would normally never see.
 
 # Mechanical changes:
 - Defend now boosts AP.
@@ -371,26 +371,25 @@ But Graviton Gun is way too costly in spite of this. By end-game you’ll only b
 - Weaken effect has been added which lowers attack by 10.
 
 # Stat changes:
-Xenogears is, frankly, terribly balanced. Not exactly its fault in particular, since Squaresoft games were all infamous for this. Even their well-balanced games like Chrono Trigger had hiccups. Most of the cast has been rebalanced primarily around Billy and Emeralda as they’re generally the most balanced party members in the game both on Gear and foot. Buffs are the priority! There are some nerfs done out of necessity, but we truly wanted to focus on buffing the roster. The primary goal for the rebalance is to help improve characters and options that were seen as useless.
-***
-# Characters:
-Elly:
+
+## Characters:
+### Elly:
 - Hit 7 to 10
 - Ether 15 to 20
 - Agility 8 to 9
 - Max Ether 80 to 85
 - Max Ether Def 70 to 75
 
-To help offset her Aerods nerf and due to us not being fond of strictly nerfing characters without anything in return, Elly is getting buffs for on-foot that should make her more inviting of an option. Though she is a mandatory party member fairly often, this is in Gear sections a majority of the time. So this will hopefully make her a bit more flexible overall. 
+To help offset her Aerods nerf and due to us not being fond of strictly nerfing characters without anything in return, Elly is getting buffs for on-foot that should make her more inviting of an option. Though she is a mandatory party member fairly often, this is in Gear sections a majority of the time. So this will hopefully make her a bit more flexible overall.
 
 
-Citan:
+### Citan:
 - Attack 18 to 16
 - Max Attack 100 to 95
 
-Citan is good. Really, really good. His high speed and strength allows him to swiftly dish out high damage with little downtime on support thanks to Renki. There is generally never a reason NOT to have him in your party outside of Gear battles. He didn't exactly need another weakness beside Heimdall, but something had to give. This change does little to hurt his overall usefulness while keeping his damage in check for majority of the game. His attack cap was originally tied with Rico, further denting any sort of merit for the big guy. It goes back to 100 once he gets his sword though.
+Citan is good. Really good. His high speed and strength grant him the highest DPS with little downtime on support thanks to Renki. There is usually never a reason NOT to have him in your party outside of Gear battles. He didn't need another weakness beside Heimdall, but something had to give. This change does little to hurt his overall usefulness while keeping his damage in check for majority of the game. His attack cap was tied with Rico in the base game, further denting any sort of merit for the big guy. It goes back to 100 once Citan gets his sword.
 
-Bart:
+### Bart:
 
 - Defense 10 to 14
 - Ether 7 to 14
@@ -398,17 +397,17 @@ Bart:
 - Max Ether 45 to 48
 - Max EP 90 to 94
 
-Bart is generally one of the weakest characters in the game due to mediocrity. For most of the game, anything he can do, others can do better. Wild Smile is his biggest selling point, yet its effects can be replicated with an Evasion Ring. The goal was to rework Bart to be much more supportive and improve his jack-of-all-trades nature to be more useful for him. 
+Bart is generally one of the weakest characters in the game due to mediocrity. For most of the game, anything he can do, others can do better. Wild Smile is his biggest selling point, yet its effects can be replicated with an Evasion Ring. The goal was to rework Bart to be much more supportive and improve his jack-of-all-trades nature to be more useful for him.
 
 These stat changes should let Bart be far more useful overall, without simply amping his attack to compensate his middling toolkit. It also helps give him a sense of identity on the roster by using stats largely underutilized to give them more of an impact in the game.
 
 
-Billy:
+### Billy:
 - Max Ether 75 to 78
 - Max Ether Defense 65 to 70
 
 
-Rico:
+### Rico:
 - HP 110 to 200
 - Attack 28 to 60
 - Defense 23 to 38
@@ -419,25 +418,26 @@ Rico:
 - Max Evasion 28 to 30
 - Max EP 70 to 75
 
-Rico is infamous as one of the worst party members in the game. His stat growth is subpar, and his moves are all single targets with little utility. This could work if his stats made up for that. Most of them are worse than Fei’s when he joins, gravely underselling the boss fight. The simple solution is to give him high speed, but that ruins the diversity of the cast. Rico would remain a suboptimal pick since Citan outclasses him in utility. We chose to double down on making him a juggernaut. His stats and growths are adjusted to reflect that. Also, we raised his agility a bit to match the boss fight to prevent the powerhouse conundrum of giving a character so much strength while being too slow to make good use of it. This ties him with Elly instead of those who lack deathblows. The same goes for Hit rate. Rico’s absurd starting stats are offset by his complete lack of utility (no healing, cures, AOE, elemental coverage etc.) alongside slower stat growth from starting so much higher.
+Rico is infamous as one of the worst party members in the game. His stat growth is subpar, and his moves are all single targets with little utility. This could work if his stats made up for that. Most of them are worse than Fei’s when he joins, gravely underselling his boss fight. The simple solution is to give him high speed, but that ruins the diversity of the cast. Rico would remain a suboptimal pick since Citan outclasses him in utility. We chose to double down on making him a juggernaut. His stat starts and growths are adjusted to reflect that. Also, we raised his agility a bit to match the boss fight and prevent the powerhouse conundrum, where a character has so much strength yet too slow to make good use of it. This moves him away from those who lack deathblows. The same goes for Hit rate as a boss. Rico’s absurd starting stats are offset by his poor utility (no healing, cures, AOE, limited elemental coverage, etc.) alongside slower stat growth from starting higher.
 
 
-Emeralda:
-- Child
--- Agility: 12 to 14
--- Max Ether 70 to 75
--- Max Ether Defense 62 to 65
-- Adult
--- Max Attack 135 to 130
--- Max Defense 120 to 115
--- Max Hit 88 to 68
--- Max Evasion 92 to 72
--- Max Ether Defense 112 to 110
+### Emeralda:
+Child:
+ * Agility: 12 to 14
+ * Max Ether 70 to 75
+ * Max Ether Defense 62 to 65
 
-Emeralda is a rather rounded character with damage stats between Fei and Elly. Her main issue is that she struggled to stand out from all the other party members as a kid. Being the intended replacement for Elly, her Ether caps were buffed slightly to help with that. She also gets more speed so she can make better use of her kit. It is worth noting that her grown-up version is nerfed a little in return to stop her from becoming too broken. They were absurdly high, but stay above other party members.
+Adult:
+ * Max Attack 135 to 130
+ * Max Defense 120 to 115
+ * Max Hit 88 to 68
+ * Max Evasion 92 to 72
+ * Max Ether Defense 112 to 110
+
+Emeralda is a rather rounded character with damage stats between Fei and Elly. Her main issue is that she struggled to stand out from all the other party members as a kid. To help with being the intended replacement for Elly, her Ether caps were buffed slightly. She also gets more speed so she can make better use of her . It is worth noting that her grown-up version is nerfed a little in return to stop her from becoming too powerful. Those caps were absurdly high, though they stay higher than the other party members.
 
 
-Chu-Chu:
+### Chu-Chu:
 - Ether 12 to 25
 - Max Ether 42 to 45
 - Max EP 88 to 90
@@ -445,39 +445,38 @@ Chu-Chu:
 Love her, hate her, she still deserves some attention. This helps the effectiveness of her spells, especially healing.
 
 
-Margie:
+### Margie:
 - Healing now has a base 30 power rather than 20.
 - Meteorstrike and Rat fever do 250 damage rather than 1.
 ***
-# Gears:
+## Gears:
 
-Weltall/Weltall-2/Xenogears:
+### Weltall/Weltall-2/Xenogears:
 - Ether amp 10 to 15
 
 
-Stier:
+### Stier:
 - Attack modifier: 12 to 14
 - Agility 7 to 8
 
 Stier was given a point of agility to help differentiate it from Siebzehn. They start off with very similar builds, but Stier gets outclassed once Power Magics came into play.
 
-
-Siebzehn:
+### Siebzehn:
 - Agility 8 to 6
 
 Siebzehn more than makes up for Maria being pitifully weak on her own. The speed nerf helps balance it without getting too invasive on its damage. In return, Maria has one of her spells buffed.
 
 
-El-Renmazuo:
+### El-Renmazuo:
 - RENM-24800 24800 to 28000
 
 
-El-Stier:
+### El-Stier:
 - Attack modifier: 12 to 14
 - Agility 7 to 9
 
 
-Yggdrasil IV:
+### Yggdrasil IV:
 - Agility 8 to 10
 ***
 # Deathblow learning rates:
