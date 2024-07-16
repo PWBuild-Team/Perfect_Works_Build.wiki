@@ -302,7 +302,7 @@ Fuel for Andvari's attacks and deathblows have been reduced by 50%.
 - Holy Light: Power 10 to 8.
 - Goddess Eyes: Ether Up
 
-Goddess Eyes now raises Ether as part of the theme of reworking defensive buffs. Billy was the basis for most balance changes, as he’s arguably the most well-rounded character. Outside of low survivability, Billy makes a case for being the best gear pilot and fighter on foot. But it’s not really for anything overtuned. His gear damage is just the best in the game with nothing else going for it, and his on foot builds are very flexible at the cost of sacrificing other strengths. Raising his DPS with the doubler but lowering his support use, making all of his Ether options phenomenal but crippling his defense, pure support love for weaker offense and defense etc. Outside of quality of life changes that needed to be done simply because they weren’t working, we didn’t want to touch Billy. He’s good as is.
+Goddess Eyes now raises Ether as part of the theme of reworking defensive buffs. Billy was the basis for most balance changes, as he’s arguably the most well-rounded character. Outside of low survivability, Billy makes a case for being the best gear pilot and fighter on foot. But it’s not really for anything overtuned. His gear damage is just the best in the game with nothing else going for it, and his on foot builds are very flexible at the cost of sacrificing other strengths. Raising his DPS with the doubler but lowering his support use, making all of his Ether options phenomenal but crippling his defense, pure support love for weaker offense and defense etc. Outside of some important changes, we did out best to leave Billy alone. He’s good as is.
 
 - Wind/Earth/Fire/Water Shield: Level 55 to 40.
 - Goddess Wake: Level 60 to 45.
@@ -418,7 +418,7 @@ These stat changes should let Bart be far more useful overall, without simply am
 - Max Evasion 28 to 30
 - Max EP 70 to 75
 
-Rico is infamous as one of the worst party members in the game. His stat growth is subpar, and his moves are all single targets with little utility. This could work if his stats made up for that. Most of them are worse than Fei’s when he joins, gravely underselling his boss fight. The simple solution is to give him high speed, but that ruins the diversity of the cast. Rico would remain a suboptimal pick since Citan outclasses him in utility. We chose to double down on making him a juggernaut. His stat starts and growths are adjusted to reflect that. Also, we raised his agility a bit to match the boss fight and prevent the powerhouse conundrum, where a character has so much strength yet too slow to make good use of it. This moves him away from those who lack deathblows. The same goes for Hit rate as a boss. Rico’s absurd starting stats are offset by his poor utility (no healing, cures, AOE, limited elemental coverage, etc.) alongside slower stat growth from starting higher.
+Rico is infamous as one of the worst party members in the game. Despite being a physical tank with high damage, Citan outclasses him in both DPS and utility. His moves are all single targets with little utility. This could work if his stats made up for that. Most of them are worse than Fei’s when he joins, gravely underselling his boss fight. The simple solution is to give him high speed, but that ruins the diversity of the cast. Rico would remain a suboptimal pick since Citan still has more utility. We chose to double down on making him a juggernaut. His starting stats and growths are adjusted to reflect that. Also, we raised his agility a bit to match the boss fight and prevent the powerhouse conundrum, where a character has so much strength yet is too slow to make good use of it. This moves him away from those who lack deathblows. The same goes for Hit rate from the boss battle. Rico’s huge head-start is offset by his poor utility (no healing, cures, AOE, limited elemental coverage, etc.) alongside slower stat growth.
 
 
 ### Emeralda:
@@ -434,7 +434,7 @@ Adult:
  * Max Evasion 92 to 72
  * Max Ether Defense 112 to 110
 
-Emeralda is a rather rounded character with damage stats between Fei and Elly. Her main issue is that she struggled to stand out from all the other party members as a kid. To help with being the intended replacement for Elly, her Ether caps were buffed slightly. She also gets more speed so she can make better use of her . It is worth noting that her grown-up version is nerfed a little in return to stop her from becoming too powerful. Those caps were absurdly high, though they stay higher than the other party members.
+Emeralda is a rather rounded character with damage stats between Fei and Elly and . While not awful as a child, the main issue is that she struggled against the other party members with low damage and little utility. At least not until she grows up. Giving her more turns helps offset that without directly buffing her, though her Ether caps were raised just a bit as the intended replacement for Elly. Her grown-up version gets nerfed slightly in return to stop her from becoming too powerful. Those caps were absurdly, though they stay above the other party members.
 
 
 ### Chu-Chu:
