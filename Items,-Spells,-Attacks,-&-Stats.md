@@ -135,14 +135,14 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Rico Jr Doll: Increases attack by 32. Available to buy in the Yggdrasil III in Disc 2 for 60000.
 - Maria Jr Doll: Increases EtherDef by 40. Available to buy in the Yggdrasil III in Disc 2 for 60000.
 - Margie Jr Doll: LifeStone and +5 to Eth/Edef. Available to buy in the Yggdrasil III in Disc 2 for 60000.
-- SPD Drive: Increases Agility by 1.
-- Combo Drive: Increases deathblow learning rate by 2.
-- Omni Drive: Increases ATK/DEF/ETH/EDF by 3.
-- SpellAmp: Ether Up in a gear. Sold at Tamuz. Costs 2000. Weighs 240.
-- Ether Shield: EthDef Up in a gear. Sold at the Yggdrasil after Arc-en-ciel. Costs 1500. Weighs 240.
-- ShockSprings: EV Up in a gear. Sold at Shevat. Costs 3000. Weighs 240.
+- SPD Drive: Increases Agility by 1. Available to buy in Big Joe's shop.
+- Combo Drive: Increases deathblow learning rate by 2. Available to buy in Big Joe's shop.
+- Omni Drive: Increases ATK/DEF/ETH/EDF by 3. Available to buy in Big Joe's shop.
+- SpellAmp: Ether Up in a gear. Sold at Tamuz and Snowfield Hideout. Costs 2000. Weighs 240.
+- Ether Shield: EthDef Up in a gear. Sold at the Yggdrasil after Arc-en-ciel and Snowfield Hideout. Costs 1500. Weighs 240.
+- ShockSprings: EV Up in a gear. Sold at Shevat and Snowfield Hideout. Costs 3000. Weighs 240.
 - AutoAim Cam: ACC Up in a gear. Sold in most shops outside of Hammer's. Costs 500. Weighs 240.
-- Overclocker: PWR Up in a gear. Sold in Shevat. Costs 3000. Weighs 240.
+- Overclocker: PWR Up in a gear. Sold in Shevat and the Anima Dungeons. Costs 3000. Weighs 240.
 - AutoBooster: Automatic booster. Weighs 360. Costs 15000G. Sold at the Yggdrasil after Arc-en-ciel.
 - TurboEngine: Automatic booster which uses 25% less fuel. Weighs 420. Costs 25000G. Sold at the Anima Dungeons.
 - SubGenerator: Booster consumption lowered by 25% less fuel. Weighs 40. Costs 5000G. Sold at Kislev.
