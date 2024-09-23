@@ -95,10 +95,10 @@ Unless stated otherwise, the stat changed is HP.
 - Alpha Weltal: EthDef 100 to 800 Hit 50 to 100
 - Ophiomorphous: HP 25000 to 30000 EthDef 50 to 500
 - Id Xenogears: HP 30400 to 50000 Atk 825 to 1000 Ether 90 to 150 EthDef 100 to 200
-- Alpha Weltall (Bethlehem): HP 15000 to 22000 Atk 650 to 800 Eth 100 to 150 EthDef 100 to 700 Hit 50 to 100
+- Alpha Weltall (Bethlehem): HP 15000 to 18000 Atk 650 to 700 Eth 100 to 125 EthDef 100 to 400 Hit 50 to 75
 - Harlute: EthDef 0 to 255
 - Metatron: EthDef 0 to 200
 - Sundel: EthDef 0 to 800
 - Marlute: EthDef 0 to 300
-- Deus: HP 75000 to 150000 EthDef 0 to 700
+- Deus: HP 75000 to 100000 EthDef 0 to 700
 - Ouroboros: HP 50000 to 60000
