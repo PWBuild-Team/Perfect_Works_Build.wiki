@@ -136,8 +136,8 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Maria Jr Doll: Increases EtherDef by 40. Available to buy in the Yggdrasil III in Disc 2 for 60000.
 - Margie Jr Doll: LifeStone and +5 to Eth/Edef. Available to buy in the Yggdrasil III in Disc 2 for 60000.
 - SPD Drive: Increases Agility by 1. Available to buy in Big Joe's shop.
-- Combo Drive: Increases deathblow learning rate by 2. Available to buy in Big Joe's shop.
-- Omni Drive: Increases ATK/DEF/ETH/EDF by 3. Available to buy in Big Joe's shop.
+- Combo Drive: Increases deathblow learning rate by 2. Available to buy in Big Joe's shop. Dropped by Wiseman and Griffons.
+- Omni Drive: Increases ATK/DEF/ETH/EDF by 3. Available to buy in Big Joe's shop. Dropped by Id.
 - SpellAmp: Ether Up in a gear. Sold at Tamuz and Snowfield Hideout. Costs 2000. Weighs 240.
 - Ether Shield: EthDef Up in a gear. Sold at the Yggdrasil after Arc-en-ciel and Snowfield Hideout. Costs 1500. Weighs 240.
 - ShockSprings: EV Up in a gear. Sold at Shevat and Snowfield Hideout. Costs 3000. Weighs 240.
@@ -152,6 +152,8 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - C Circuit has been replaced with A/C DX, which boosts Agility by 4 in the desert. Sold at Bart's Lair and Av.
 - D Circuit has been replaced with O2 DX, which boosts Agility by 4 in the water. Sold at Tamuz near the end of disc 1.
 - Element Coat: Element resist up. Sold in Shevat. Costs 3000. Weighs 240.
+- Lt's Badge: Elly exclusive. Same effect as Ether Doubler. Initial equip on Elly.
+- Mariel's Ring: Bart exclusive. Agility + 1 and innate Fire Ring effect. Dropped by Shakhan.
 
 ***
 # Item changes:
@@ -226,10 +228,11 @@ Xenogears has no fuel costs attached to any of its attacks and deathblows.
 - Sting Kick: Poison.
 - All elemental deathblows use the Ether stat.
 
+- Tier 3 spells: Level 55 to 45.
 
-The mechanics behind Elly's Ether spells have been changed so that the damage reduction chance is replaced with a chance that their damage will be doubled. Her spells have been modified in order to accommodate for the change from a reduction chance to boost chance. 
-- Tier 1 spells: 
-
+The mechanics behind Elly's Ether spells have been changed so that the damage reduction chance is replaced with a chance that their damage will be doubled. Her spells have been modified in order to accommodate for the change from a reduction chance to boost chance. This applies to both Elly and Vierge.
+- Tier 1 spells: 100% to 40%
+- Tier 2 spells: 30% to 10%
 
 ## Vierge:
 - Mirror Ar is now her initial equipment over Beam Jammer.
