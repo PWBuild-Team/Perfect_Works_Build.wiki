@@ -225,7 +225,11 @@ Xenogears has no fuel costs attached to any of its attacks and deathblows.
 - Bright Spark: Eth effect up.
 - Sting Kick: Poison.
 - All elemental deathblows use the Ether stat.
-* Tier 3 spells: Level 55 to 45.
+
+
+The mechanics behind Elly's Ether spells have been changed so that the damage reduction chance is replaced with a chance that their damage will be doubled. Her spells have been modified in order to accommodate for the change from a reduction chance to boost chance. 
+- Tier 1 spells: 
+
 
 ## Vierge:
 - Mirror Ar is now her initial equipment over Beam Jammer.
