@@ -120,8 +120,8 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 ***
 # Other
 
-- English-dubbed FMV sequences are replaced with English-subtitled Japanese versions (you can choose to opt out).
-- Voice samples from battles, the card game etc are also replaced with the Japanese versions (note that the cost, as with most undubs, is that these are unsubtitled).
+- English-dubbed FMV sequences are replaced with English-subtitled Japanese versions. You can choose to opt out.
+- Voice samples from battles, the card game etc are also replaced with the Japanese versions (note that the cost, as with most undubs, is that these are unsubtitled). You can choose to opt out.
 - The various jukeboxes in the game now show the official English track titles when playing.
 - All characters with portraits are named except the Gazel.
 - El prefix has been added to the names of the Omnigears.
@@ -131,6 +131,3 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Elemental item names have been replaced with the continent names akin to the Japanese version.
 - Sufal Mass FMV now uses higher audio quality.
 ***
-# Music changes:
-
-Music changes are on hold until the game's room files can be decompressed.
