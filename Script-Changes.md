@@ -97,6 +97,8 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Eagle Blade = Egil Gunner
 - Ignas = Ignis
 - Aquvy = Aqvi
+- Rattan = Kenpen
+- Mugwort = Tenpou
 ***
 # Story changes:
 
