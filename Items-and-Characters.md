@@ -73,9 +73,9 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Frame HP50 now weighs 230.
 - Frame HP70 now weighs 255.
 - Frame HP90 now weighs 280.
-- Deathblower1 now provides a 5% attack boost. Sold at Dazil, late disc 1 Tamuz, Merkabah and Big Joe.
-- Deathblower2 now provides a 10% attack boost. Sold at late disc 1 Tamuz, Merkabah and Big Joe.
-- Deathblower3 now provides a 15% attack boost. Sold at Merkabah and Big Joe.
+- Deathblower1 now weighs 100 and provides a 5% attack boost. Sold at Dazil, late disc 1 Tamuz, Merkabah and Big Joe.
+- Deathblower2 now weighs 200 and provides a 10% attack boost. Sold at late disc 1 Tamuz, Merkabah and Big Joe.
+- Deathblower3 now weighs 300 and provides a 15% attack boost. Sold at Merkabah and Big Joe.
 - Simp Circuit now weighs 140 and boosts Resp by 15.
 - Resp Circuit now weighs 140.
 - Def Circuit now weighs 100.
@@ -117,7 +117,8 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - O2 Cylinders are now sold at Tamuz. Costs 250.
 - A Chargers are now sold at Tamuz.
 - A/C is now sold at Av and the Yggdrasil. Costs 250.
-- GNRS20 is now sold at the Anima Dungeons.
+- GNRS20 now weighs 240 and is sold at the Anima Dungeons.
+- GNRS50 now weighs 480.
 - X Chargers are now sold at the Anima Dungeons.
 - Beam Coat now weighs 80. It is sold by Hammer.
 - Magic Guard and Engine Guard cost 750. They are sold at Av, Nisan and Kislev.
