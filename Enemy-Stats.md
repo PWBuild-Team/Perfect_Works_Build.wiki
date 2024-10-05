@@ -60,6 +60,7 @@ Unless stated otherwise, the stat changed is HP.
 - Aegisknight R: EthDef 20 to 30
 - Clawknight R: EthDef 20 to 30
 - Wandknight R: EthDef 20 to 30
+- Rico: Atk 100 to 120
 - Hecht: HP 7500 to 8500 Atk 200 to 225 Def 70 to 85 Ether 25 to 35
 - Fis.6 HP 6800 to 17000 Atk 204 to 250 Def 80 to 100 EthDef 80 to 90
 - Haishao (Dominia): HP 2800 to 4000. Def 100 to 105. EthDef 40 to 70
