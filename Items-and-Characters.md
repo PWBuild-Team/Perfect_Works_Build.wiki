@@ -163,6 +163,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Speed Star now costs 2500.
 - Samson's Hair can be bought at the Tamuz (first visit) for 1000.
 - Omegasol now costs 150.
+- Survival Tent now costs 300.
 - Speed Ring now costs 3000.
 - Ether Maxer is now sold at Hammer, Tamuz, Shevat and Solaris' shops.
 - Ether Reversa is now sold at Tamuz, Shevat, Solaris and Crashed Shevat's shops. Its price has been increased to 20,000.
