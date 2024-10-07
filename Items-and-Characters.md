@@ -144,8 +144,8 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - ShockSprings: EV Up in a gear. Sold at Shevat and Snowfield Hideout. Costs 3000. Weighs 240.
 - AutoAim Cam: ACC Up in a gear. Sold in most shops outside of Hammer's. Costs 500. Weighs 240.
 - Overclocker: PWR Up in a gear. Sold in Shevat and the Anima Dungeons. Costs 3000. Weighs 240.
-- AutoBooster: Automatic booster. Weighs 360. Costs 15000G. Sold at the Yggdrasil after Arc-en-ciel.
-- TurboEngine: Automatic booster which uses 25% less fuel. Weighs 420. Costs 25000G. Sold at the Anima Dungeons.
+- AutoBooster: Automatic booster. Reduces fuel on the ground as well. Weighs 360. Costs 15000G. Sold at the Yggdrasil after Arc-en-ciel.
+- TurboEngine: Automatic booster which uses 25% less fuel. Reduces fuel on the ground as well. Weighs 420. Costs 25000G. Sold at the Anima Dungeons.
 - SubGenerator: Booster consumption lowered by 25% less fuel. Weighs 40. Costs 5000G. Sold at Kislev.
 - SuperGenerator: Booster consumption lowered by 50% less fuel. Weighs 60. Costs 10000G. Sold at Shevat.
 - HyperGenerator: Booster consumption lowered by 100% less fuel. Weighs 120. Costs 15000G. Sold at the Snowfield Hideout.
