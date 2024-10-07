@@ -190,6 +190,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Alpha Weltall at Raziel now drops a Power Crisis. The Alpha Weltall fight is great. Its rewards, not so much. You need the Trader's Card just to get it, and it’s generic armor. Not even the best for pure defense. So at base for beating the boss you’ll receive a Power Crisis. This will make the few sections left on foot at least a little more enjoyable if you miss the first one or want more.
 - Ophiomorphous drops the NisanCross.
 - Chimera drop Gild Bullions in both pools.
+- Second Wyrm variant has a 10% chance of dropping an X Charger.
 ***
 # Spell changes:
 
