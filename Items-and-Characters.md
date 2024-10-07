@@ -119,7 +119,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - A/C is now sold at Av and the Yggdrasil. Costs 250.
 - GNRS20 now weighs 240 and is sold at the Anima Dungeons.
 - GNRS50 now weighs 480.
-- X Chargers are now sold at the Anima Dungeons.
+- X Chargers are now sold at the Anima Dungeons. They also have a 10% drop chance from the second Wyrm variant.
 - Beam Coat now weighs 80. It is sold by Hammer.
 - Magic Guard and Engine Guard cost 750. They are sold at Av, Nisan and Kislev.
 - E Circuits are now called Ether Circuits.
