@@ -77,13 +77,14 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Vance = Franz 
 - Franz = Vance 
 - Amphysvena = Amphisbaena 
-- Harlute	= Harut 
-- Marlute =	Marut
+- Harlute = Harut 
+- Marlute = Marut
 - Sundel = Sandalphon
-- Schpariel	= Spirale 
+- Schpariel = Spirale 
 - Seibzehn = Siebzehn 
 - Skyghene = Skyscreech 
 - Sufal	= Sphar
+- Sufal Mass = Sphar Meld
 - Suzarn = Suzanne 
 - Krelian = Karellen
 - Stratski = Strachey
