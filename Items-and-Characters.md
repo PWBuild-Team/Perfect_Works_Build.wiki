@@ -57,6 +57,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Mermaid Ring: Provides Economether effect.
 - Ether Doubler: Can be purchased at Shevat and Yggdrasil III (Disc 2)
 - Slayer Robe: Can be purchased at Yggdrasil III (Disc 2)
+- Bart Jr Doll: Sets crit rate to 100% rather than 60%.
 
 # Gear equipment changes:
 
@@ -356,6 +357,8 @@ Fuel for El Stier's attacks and deathblows have been reduced by 50%.
 
 
 ## Chu-Chu:
+- Critical hit rate: 10% to 25%.
+
 - Forest Dance (foot): Heals all allies
 - Forest Dance (giant): Power: 50 to 70. Heals all allies.
 - Culen Prayer and Myrm Prayer have been combined into Easing Prayer.
