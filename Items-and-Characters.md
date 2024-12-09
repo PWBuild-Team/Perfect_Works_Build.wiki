@@ -129,8 +129,8 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 
 # New items:
 
-- Cross: Fei exclusive. +1 Ether/Ether Def. Same effect as Holy Pendant. Initial equip on Fei.
-- NisanCross: Fei exclusive. +10 Ether/Ether Def. Same effect as Holy Pendant. Dropped by Ophiomorphous
+- Cross: Fei exclusive. +2 Attack/Ether. Same effect as Holy Pendant. Initial equip on Fei.
+- NisanCross: Fei exclusive. +10 Attack/Ether. Same effect as Holy Pendant. Dropped by Ophiomorphous
 - CCracka GWhip: +90 Attack and Inflicts Slow on hit. Available to buy at Tammuz after Gate 2
 - Lasher GWhip: +75 Attack and Inflicts Fuel Leak on hit. Available to buy in Nisan after Gate 1
 - Citan Jr Doll: Increases speed by 2. Available to buy in the Yggdrasil III in Disc 2 for 60000.
