@@ -239,9 +239,9 @@ The mechanics behind Elly's Ether spells have been changed so that the damage re
 
 ## Vierge:
 - Mirror Ar is now her initial equipment over Beam Jammer.
-- AERODS: Power: 50 to 40. Fuel cost: 400 to 800
+- AERODS: Fuel cost: 400 to 500
 
-Elly is a peculiar character. She herself is fine, and her gear isn’t too impressive. But AERODs throws all that out the window, allowing her to one shot several of the game's bosses. While bosses are getting a buff, she hits 9999 way too early and easily because of Ether Doublers and Power Magics. So along with Power Magics in general being nerfed simply for being too beneficial for how easy they are to get; AERODs are also losing some points from its power output so that, while the classic boss slayer build will still be a thing, you must now commit more to it to get results. This should give bosses more of a presence in the first disc as Elly soundly obliterates the mid-game, and let other options shine for gears because AERODs becomes a crutch for many players. And given its... limited availability, this isn’t exactly healthy to goad players to dump all investment into Vierge only to lose it in disc 2.
+Elly is a peculiar character. She herself is fine, and her gear isn’t too impressive. But AERODs throws all that out the window, allowing her to one shot several of the game's bosses. While bosses are getting a buff, she hits 9999 way too early and easily because of Ether Doublers and Power Magics. So along with Power Magics in general being nerfed simply for being too beneficial for how easy they are to get; AERODs are also losing some points from its fuel count so that, while the classic boss slayer build will still be a thing, you will need to play more cautiously. This should give bosses more of a presence in the first disc as Elly soundly obliterates the mid-game, and let other options shine for gears because AERODs becomes a crutch for many players. And given its... limited availability, this isn’t exactly healthy to goad players to dump all investment into Vierge only to lose it in disc 2.
 
 
 ## Citan:
@@ -390,7 +390,7 @@ But Graviton Gun is way too costly in spite of this. By end-game you’ll only b
 - Max Ether 80 to 85
 - Max Ether Def 70 to 75
 
-To help offset her Aerods nerf and due to us not being fond of strictly nerfing characters without anything in return, Elly is getting buffs for on-foot that should make her more inviting of an option. Though she is a mandatory party member fairly often, this is in Gear sections a majority of the time. So this will hopefully make her a bit more flexible overall.
+Elly is getting buffs for on-foot that should make her more inviting of an option. Though she is a mandatory party member fairly often, this is in Gear sections a majority of the time. So this will hopefully make her a bit more flexible overall.
 
 
 ### Citan:
