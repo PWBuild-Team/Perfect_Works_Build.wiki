@@ -40,6 +40,8 @@ Unless stated otherwise, the stat changed is HP.
 - Neo Gimmick: 7 to 14 
 - Bloody Bros: HP 8888 Atk 75 to 125
 - Security Cubes: Def 255 to 200
+- Sufal Gear (variant 1): 1800 to 18000
+- Sufal Gear (variant 2): 4800 to 20000
 ***
 # Monster weaknesses:
 
