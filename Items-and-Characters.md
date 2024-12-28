@@ -69,11 +69,11 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Power Magic: Now called EtherGNRS. Ether Amp +10 to +7. Can be purchased at the Anima Dungeons and Merkabah (first trip).
 - Elemental Stones now have Bart's elemental mode effects.
 - Ar Guard is now called Body Guard. Can be purchased at Tamuz. Tank Guard and Ar Repairer's effects have been implemented into it. Costs 6000. Weighs 360.
-- Frame HP10 now weighs 180.
-- Frame HP30 now weighs 205.
-- Frame HP50 now weighs 230.
-- Frame HP70 now weighs 255.
-- Frame HP90 now weighs 280.
+- Frame HP10 now weighs 175.
+- Frame HP30 now weighs 200.
+- Frame HP50 now weighs 225.
+- Frame HP70 now weighs 248.
+- Frame HP90 now weighs 275.
 - Deathblower1 now weighs 100 and provides a 5% attack boost. Sold at Dazil, late disc 1 Tamuz, Merkabah and Big Joe.
 - Deathblower2 now weighs 200 and provides a 10% attack boost. Sold at late disc 1 Tamuz, Merkabah and Big Joe.
 - Deathblower3 now weighs 300 and provides a 15% attack boost. Sold at Merkabah and Big Joe.
@@ -92,10 +92,11 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Silver Ar now boosts Def by 20. Weighs 200.
 - Silver Ar1 now boosts Def by 100. Weighs 200.
 - Molecular Ar now weighs 200.
-- Stress Ar now weighs 180.
-- Stress Ar1 now weighs 205.
+- Stress Ar now weighs 175.
+- Stress Ar1 now weighs 200.
 - ShockproofAr now weighs 200.
-- Seal Ar now weighs 200.
+- Seal Ar now weighs 150.
+- Seal Ar+1 now weighs 200.
 - AngelAr now boosts Def by 100. Weighs 175.
 - AngelAr1 now boosts Def by 200. Weighs 200.
 - AngelArS now boosts Def by 150. Boosts EthDef by 80. Weighs 220.
@@ -112,7 +113,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Extra Ar5 now boosts Def by 100. Weighs 230. It is sold at Shevat.
 - Extra Ar6 now boosts Def by 200. Weighs 310. It is sold at Tamuz in late disc 1.
 - Extra Ar7 now boosts Def by 400. Weighs 400.
-- Extra Ar8 now boosts Def by 800. Weighs 500.
+- Extra Ar DX now boosts Def by 800. Weighs 500.
 - All chargers can now be purchased in Merkabah.
 - S Chargers are now sold at Tamuz in late disc 1.
 - O2 Cylinders are now sold at Tamuz. Costs 250.
