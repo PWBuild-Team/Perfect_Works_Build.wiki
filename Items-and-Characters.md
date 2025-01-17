@@ -466,6 +466,8 @@ Love her, hate her, she still deserves some attention. This helps the effectiven
 ## Gears:
 
 ### Weltall/Weltall-2/Xenogears:
+- Attack modifier: 10 to 11 (Weltall/Weltall-2)
+- Attack modifier: 12 to 13 (Xenogears)
 - Ether amp 10 to 15
 
 
