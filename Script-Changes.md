@@ -35,7 +35,8 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 ***
 # Name changes:
 
-- True Weltall = Alpha Weltall
+- Alpha Weltall = Original Weltall
+- True Weltall = Original Weltall
 - Alkanshel = Arc-en-Ciel
 - Anima Relics = Vessels of Anima
 - Anonelbe = Ahnenerbe
