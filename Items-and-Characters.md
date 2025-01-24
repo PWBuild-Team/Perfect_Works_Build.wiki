@@ -465,34 +465,61 @@ Love her, hate her, she still deserves some attention. This helps the effectiven
 ***
 ## Gears:
 
+Gears have had their attack stats doubled to accommodate for the modified damage formula.
+
 ### Weltall/Weltall-2/Xenogears:
-- Attack modifier: 10 to 11 (Weltall/Weltall-2)
-- Attack modifier: 12 to 13 (Xenogears)
+- Attack modifier: 10 to 22 (Weltall/Weltall-2)
+- Attack modifier: 12 to 26 (Xenogears)
 - Ether amp 10 to 15
 
+### Vierge:
+- Attack modifier: 7 to 14
+
+### Heimdall:
+- Attack modifier: 10 to 20
+
+### Brigandier:
+- Attack modifier: 8 to 16
+
+### Renmazuo:
+- Attack modifier: 8 to 16
 
 ### Stier:
-- Attack modifier: 12 to 14
+- Attack modifier: 12 to 28
 - Agility 7 to 8
 
 Stier was given a point of agility to help differentiate it from Siebzehn. They start off with very similar builds, but Stier gets outclassed once Power Magics came into play.
 
+### Chu-Chu:
+- Attack modifier: 8 to 16
+
 ### Siebzehn:
+- Attack modifier: 12 to 24
 - Agility 8 to 6
 
 Siebzehn more than makes up for Maria being pitifully weak on her own. The speed nerf helps balance it without getting too invasive on its damage. In return, Maria has one of her spells buffed.
 
+### Crescens:
+- Attack modifier: 10 to 20
+
+### El-Fenrir:
+- Attack modifier: 9 to 18
+
+### El-Andvari:
+- Attack modifier: 9 to 18
 
 ### El-Renmazuo:
+- Attack modifier: 8 to 16
 - RENM-24800 24800 to 28000
 
 
 ### El-Stier:
-- Attack modifier: 12 to 14
+- Attack modifier: 12 to 28
 - Agility 7 to 9
 
 
 ### Yggdrasil IV:
+- Attack modifier: 10 to 20
 - Agility 8 to 10
 ***
 # Deathblow learning rates:
