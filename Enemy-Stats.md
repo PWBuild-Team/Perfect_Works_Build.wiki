@@ -92,7 +92,7 @@ Unless stated otherwise, the stat changed is HP.
 - Cherubina: 2500 to 8500
 - Throne: HP 2500 to 10000 Eth 40 to 80
 - Seraphita: 2500 to 9700
-- G-Elements: HP 45000 to 60000 Def 600 to 300 EthDef 0 to 600 Hit 60 to 100
+- G-Elements: HP 45000 to 50000 Def 600 to 300 EthDef 0 to 400 Hit 60 to 100
 - Hammer: Hit 40 to 80
 - Original Weltall: HP 99984 to 175000 EthDef 100 to 800 Hit 50 to 100
 - Ophiomorphous: HP 25000 to 30000 EthDef 50 to 500
