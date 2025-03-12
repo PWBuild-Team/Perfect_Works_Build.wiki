@@ -200,11 +200,11 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 
 Deathblow AP has been lowered to increase the viability of Combo:
 
-- TX: 4 AP > 2 (Fei)/3 AP
+- TX: 4 AP > 2 (Fei)/3 AP (excluding Elly)  
 - TTX: 5 AP > 2 (Fei)/3 AP
-- SX: 5 AP > 3 (Fei)/4 AP
-- TTTX: 6 AP > 3 (Fei)/4 AP
-- TSX: 6 AP > 4 (Fei)/5 AP
+- SX: 5 AP > 3 (Fei)/4 AP (excluding Billy and Rico)
+- TTTX: 6 AP > 3 (Fei)/4 AP (excluding Rico)
+- TSX: 6 AP > 4 (Fei)/5 AP (excluding Bart and Billy)
 - STX: 6 AP > 5 AP
 
 ## Fei:
