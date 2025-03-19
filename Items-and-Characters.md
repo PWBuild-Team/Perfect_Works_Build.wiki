@@ -181,6 +181,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - HP Drives increase by 25.
 - EP Drives increase by 10.
 - All other drives increase by 5.
+- Elemental Ether ammo is now available at Tamuz, Yggdrasil 2, and Yggdrasil 3.
 ***
 # Removed items:
 - A Circuit
