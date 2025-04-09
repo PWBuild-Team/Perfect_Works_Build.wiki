@@ -50,10 +50,10 @@ Unless stated otherwise, the stat changed is HP.
 ***
 # Boss stats:
 
-- Swordknight: Atk 90 to 100. Def 40 to 35 
-- Aegisknight: Atk 80 to 90. Def 60 to 50 
-- Wandknight: Atk 90 to 100. Def 40 to 35
-- Clawknight: Atk 80 to 85. Def 40 to 30
+- Swordknight: Atk 90 to 100
+- Aegisknight: Atk 80 to 90
+- Wandknight: Atk 90 to 100
+- Clawknight: Atk 80 to 85
 - Schpariel: Atk 90 to 100. Def 40 to 30. Hit 20 to 80
 - Ramsus: Def 35 to 38
 - Wiseman: XP 1 to 4000
