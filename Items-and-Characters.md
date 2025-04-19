@@ -66,7 +66,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - SBlood GWhip: Add 'Camera damage'
 - Thor GWhip: +100 to +150, effect moved to CCracka GWhip
 - Magnetic Coat: Can be purchased at all gear shops outside of Hammer.
-- Power Magic: Now called E-Generator. Ether Amp +10 to +7. Can be purchased at the Anima Dungeons and Merkabah (first trip).
+- Power Magic: Now called E-Generator. Ether Amp +10 to +7. Can be purchased at the Anima Dungeons, Merkabah (first trip) and the Lighthouse.
 - Elemental Stones now have Bart's elemental mode effects.
 - Ar Guard is now called Body Guard. Can be purchased at Tamuz. Tank Guard and Ar Repairer's effects have been implemented into it. Costs 6000. Weighs 360.
 - Frame HP10 now weighs 175.
