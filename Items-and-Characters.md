@@ -392,15 +392,15 @@ But Graviton Gun is way too costly in spite of this. By end-game you’ll only b
 - Hit 7 to 10
 - Ether 15 to 20
 - Agility 8 to 9
-- Max Ether 80 to 85
-- Max Ether Def 70 to 75
+- Ether growth 80 to 85
+- Ether Def growth 70 to 75
 
 Elly is getting buffs for on-foot that should make her more inviting of an option. Though she is a mandatory party member fairly often, this is in Gear sections a majority of the time. So this will hopefully make her a bit more flexible overall.
 
 
 ### Citan:
 - Attack 18 to 16
-- Max Attack 100 to 95
+- Attack growth 100 to 95
 
 Citan is good. Really good. His high speed and strength grant him the highest DPS with little downtime on support thanks to Renki. There is usually never a reason NOT to have him in your party outside of Gear battles. He didn't need another weakness beside Heimdall, but something had to give. This change does little to hurt his overall usefulness while keeping his damage in check for majority of the game. His attack cap was tied with Rico in the base game, further denting any sort of merit for the big guy. It goes back to 100 once Citan gets his sword.
 
@@ -409,8 +409,8 @@ Citan is good. Really good. His high speed and strength grant him the highest DP
 - Defense 10 to 14
 - Ether 7 to 14
 - Evade 14 to 16
-- Max Ether 45 to 48
-- Max EP 90 to 94
+- Ether growth 45 to 48
+- EP growth 90 to 94
 
 Bart is generally one of the weakest characters in the game due to mediocrity. For most of the game, anything he can do, others can do better. Wild Smile is his biggest selling point, yet its effects can be replicated with an Evasion Ring. The goal was to rework Bart to be much more supportive and improve his jack-of-all-trades nature to be more useful for him.
 
@@ -418,8 +418,8 @@ These stat changes should let Bart be far more useful overall, without simply am
 
 
 ### Billy:
-- Max Ether 75 to 78
-- Max Ether Defense 65 to 70
+- Ether growth 75 to 78
+- Ether Defense growth 65 to 70
 
 
 ### Rico:
@@ -428,10 +428,10 @@ These stat changes should let Bart be far more useful overall, without simply am
 - Defense 23 to 38
 - Hit 10 to 18
 - Agility 7 to 8
-- Max Attack 100 to 120
-- Max Hit 30 to 34
-- Max Evasion 28 to 30
-- Max EP 70 to 75
+- Attack growth 100 to 120
+- Hit growth 30 to 34
+- Evasion growth 28 to 30
+- EP growth 70 to 75
 
 Rico is infamous as one of the worst party members in the game. Despite being a physical tank with high damage, Citan outclasses him in both DPS and utility. His moves are all single targets with little utility. This could work if his stats made up for that. Most of them are worse than Fei’s when he joins, gravely underselling his boss fight. The simple solution is to give him high speed, but that ruins the diversity of the cast. Rico would remain a suboptimal pick since Citan still has more utility. We chose to double down on making him a juggernaut. His starting stats and growths are adjusted to reflect that. Also, we raised his agility a bit to match the boss fight and prevent the powerhouse conundrum, where a character has so much strength yet is too slow to make good use of it. This moves him away from those who lack deathblows. The same goes for Hit rate from the boss battle. Rico’s huge head-start is offset by his poor utility (no healing, cures, AOE, limited elemental coverage, etc.) alongside slower stat growth.
 
@@ -439,23 +439,23 @@ Rico is infamous as one of the worst party members in the game. Despite being a 
 ### Emeralda:
 Child:
  * Agility: 12 to 14
- * Max Ether 70 to 75
- * Max Ether Defense 62 to 65
+ * Ether growth 70 to 75
+ * Ether Defense growth 62 to 65
 
 Adult:
- * Max Attack 135 to 130
- * Max Defense 120 to 115
- * Max Hit 88 to 68
- * Max Evasion 92 to 72
- * Max Ether Defense 112 to 110
+ * Attack growth 135 to 130
+ * Defense growth 120 to 115
+ * Hit growth 88 to 68
+ * Evasion growth 92 to 72
+ * Ether Defense growth 112 to 110
 
 Emeralda is a rather rounded character with damage stats between Fei and Elly, and excels in accuracy and evasion. While not awful as a kid, she struggled to stand out against others with low damage and little utility. Not until she grows up at least and becomes overpowered. Giving her more turns helps offset that without directly buffing her, though her Ether caps were raised just a bit as the intended replacement for Elly. Her grown-up version gets nerfed slightly in return to stop her from becoming too powerful. Those caps were absurd, though they stay above the other party members.
 
 
 ### Chu-Chu:
 - Ether 12 to 25
-- Max Ether 42 to 45
-- Max EP 88 to 90
+- Ether growth 42 to 45
+- EP growth 88 to 90
 
 Love her, hate her, she still deserves some attention. This helps the effectiveness of her spells, especially healing.
 
