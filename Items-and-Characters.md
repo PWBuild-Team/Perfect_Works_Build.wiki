@@ -66,7 +66,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - SBlood GWhip: Add 'Camera damage'
 - Thor GWhip: +100 to +150, effect moved to CCracka GWhip
 - Magnetic Coat: Can be purchased at all gear shops outside of Hammer.
-- Power Magic: Now called E-Generator. Ether Amp +10 to +7. Can be purchased at the Anima Dungeons and Merkabah (first trip).
+- Power Magic: Now called E-Generator. Ether Amp +10 to +7. Can be purchased at the Anima Dungeons and Merkabah.
 - Elemental Stones now have Bart's elemental mode effects.
 - Ar Guard is now called Body Guard. Can be purchased at Tamuz. Tank Guard and Ar Repairer's effects have been implemented into it. Costs 6000. Weighs 360.
 - Frame HP10 now weighs 175.
@@ -258,15 +258,17 @@ Elly is a peculiar character. She herself is fine, and her gear isn’t too impr
 - Ougi/Myogetsu: Resist Up.
 - Tsunami Ice/Crystal Water: Add Water.
 
+- ~~Renki~~ Kaisei: Revives with 10% Max HP. 3 EP.
+
 Citan was interesting to make DB effects for. With everything else he already has, it was decided that his Deathblows would solely benefit himself. A peculiar note is that his sword elementals had 4 less power than the unarmed versions. It was likely done to offset the extra power from his sword. We chose to nerf the rest of his DBs in a similar manner for the same reason.
 
 ## Heimdall/Fenrir:
 - Sazanami: Heals a single gear
-- ~~Renki~~ Kataku: Restores Gear Def
+- ~~Renki~~ Kaisei: Restores Gear Def
 
 Fuel for Fenrir's attacks and deathblows have been reduced by 50%.
 
-Heimdall and Fenrir both gain the ability to heal in place of Renki, given the move's lack of usefulness in Gear with the limited options it has. Heimdall stays bad at fighting, but he has more merit in support before Chu-Chu joins. Fenrir just gets even better.
+Heimdall and Fenrir both gain the ability to heal in place of Renki, given the move has been replaced on the ground. Heimdall stays bad at fighting, but he has more merit in support before Chu-Chu joins. Fenrir just gets even better.
 
 
 ## Bart:
@@ -279,7 +281,9 @@ Heimdall and Fenrir both gain the ability to heal in place of Renki, given the m
 - Justice: Power 50 to 54.
 - Elemental deathblows apply weaknesses to the element Bart is using.
 
-* ~~White Cologne~~ Divvy Up: Next Ether affects all. Costs 3 EP rather than 6. Learns at level 40 rather than 50.
+- Wild Smile: Affects all targets. 
+- White Lure: Affects all targets.
+- ~~White Cologne~~ Divvy Up: Next Ether affects all. Costs 3 EP rather than 6. Learns at level 40 rather than 50.
 
 Allows Bart to have useful party-wide buffs in exchange for no healing.
 
@@ -365,6 +369,7 @@ Fuel for El Stier's attacks and deathblows have been reduced by 50%.
 - Forest Dance (giant): Power: 50 to 70. Heals all allies.
 - Culen Prayer and Myrm Prayer have been combined into Easing Prayer.
 - Nature Rhumba: New spell. Inflicts slow.
+- Maiden Kiss: 8 EP to 5 EP
 
 Chu-Chu’s healing is the selling point of the character outside abusing Drives, but in reality its output is pitiful. Especially considering how you don’t want to drag out gear fights, and you’re sacrificing damage for survivability. Healing is now adjusted to better support your attackers and make her a real viable pick.
 
@@ -400,9 +405,10 @@ Elly is getting buffs for on-foot that should make her more inviting of an optio
 
 ### Citan:
 - Attack 18 to 16
-- Attack growth 100 to 95
+- Attack growth 100 to 85 (fist)
+- Attack growth 100 to 95 (sword) 
 
-Citan is good. Really good. His high speed and strength grant him the highest DPS with little downtime on support thanks to Renki. There is usually never a reason NOT to have him in your party outside of Gear battles. He didn't need another weakness beside Heimdall, but something had to give. This change does little to hurt his overall usefulness while keeping his damage in check for majority of the game. His attack cap was tied with Rico in the base game, further denting any sort of merit for the big guy. It goes back to 100 once Citan gets his sword.
+Citan is good. Really good. His high speed and strength grant him the highest DPS with little downtime on support thanks to Renki. There is usually never a reason NOT to have him in your party outside of Gear battles. He didn't need another weakness beside Heimdall, but something had to give. This change does little to hurt his overall usefulness while keeping his damage in check for majority of the game. His attack cap was tied with Rico in the base game, further denting any sort of merit for the big guy. It goes up to 95 once Citan gets his sword.
 
 ### Bart:
 
