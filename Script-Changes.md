@@ -89,7 +89,7 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Suzarn = Suzanne 
 - Krelian = Karellen
 - Stratski = Strachey
-- Reapers = Wels
+- Reapers = Verus
 - Arbot = Araboth
 - Miang's Gear = Type-1 Vierge
 - Neo Etone (Boss) = Arch Etone
@@ -101,6 +101,7 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Aquvy = Aqvi
 - Rattan = Kenpen
 - Mugwort = Tenpou
+- Wels = Verus
 ***
 # Story changes:
 
@@ -117,7 +118,7 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Recapture Aveh > Recapture Av
 - Escape Ignas > Escape Ignis
 - Friends Again > Reunion
-- Reapers' Ship > Wels' Ship
+- Reapers' Ship > Verus' Ship
 - Gate 1 Margie > Gate 1 Nisan
 - Krelian's Lab > Karellen's Lab
 - Merkava Calls > Merkabah Calls
@@ -134,4 +135,5 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Name changes between the game, the arena selection screen and the arena portraits are harmonised.
 - Elemental item names have been replaced with the continent names akin to the Japanese version.
 - Sufal Mass FMV now uses higher audio quality.
+- All instances of Neo in a name have a hyphen suffix.
 ***
