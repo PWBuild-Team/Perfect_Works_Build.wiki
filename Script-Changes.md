@@ -6,6 +6,8 @@ It uses the original English localisation by Richard Honeywood as its basis, and
 
 Some official details from Perfect Works have been added to deepen the in-game lore. Where the original game script (even in Japanese) is contradicted by information in Perfect Works, dialogue has been changed to reflect Perfect Works.
 
+Terms which went on to appear in later Xeno games with an updated 'official' localisation have been changed to match (Vessels of Anima being one example).
+
 There were also a handful of bugs where characters' lines were missing or cut short due to quirks in the code - these have also been fixed.
 ***
 # Screenshots:
@@ -74,7 +76,6 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Earth Mode = Seismic Mode
 - Fire Mode = Inferno Mode
 - Water Mode = Torrent Mode
-- Bart Missiles = Bart Bombs 
 - Vance = Franz 
 - Franz = Vance 
 - Amphysvena = Amphisbaena 
@@ -89,7 +90,6 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Suzarn = Suzanne 
 - Krelian = Karellen
 - Stratski = Strachey
-- Reapers = Verus
 - Arbot = Araboth
 - Miang's Gear = Type-1 Vierge
 - Neo Etone (Boss) = Arch Etone
@@ -101,7 +101,7 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Aquvy = Aqvi
 - Rattan = Kenpen
 - Mugwort = Tenpou
-- Wels = Verus
+- Reapers/Wels = Verus
 ***
 # Story changes:
 
@@ -135,5 +135,5 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Name changes between the game, the arena selection screen and the arena portraits are harmonised.
 - Elemental item names have been replaced with the continent names akin to the Japanese version.
 - Sufal Mass FMV now uses higher audio quality.
-- All instances of Neo in a name have a hyphen suffix.
+- All instances of Neo in a name are hyphenated.
 ***
