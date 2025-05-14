@@ -58,7 +58,7 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Helmholz = Helmholtz - Named after Hermann von Helmholtz. Corrected the misspelling of the original name.
 - Kahran = Carlin (and Kahr to Carl) - Possibly named after Carl Jung. Corrected the misspelling of the original name.
 - Kelvena = Cherubina - Derived from Cherubim, the second highest angelic order to Seraphim in Christianity. Corrected the misspelling of the original name.
-- Mahanon = Machanon
+- Mahanon = Machanon - Possibly derived from Machen, the fourth heaven where the Garden of Eden is located. Used a spelling that is closer to 'Machen'.
 - Merkava = Merkabah - Hebrew for 'chariot'. Either term is acceptable, though the Japanese version is used. 
 - Miang = Myyah - Romanization of the name used in Perfect Works. Changed to use the Perfect Works name.
 - Nikolai = Nikola - Possibly derived from Nikola Tesla, who created the radio remote control. Corrected the misspelling of the original name.
@@ -82,26 +82,26 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Harlute = Harut - Angel paired with Marut in the Quran. Corrected the misspelling of the original name.
 - Marlute = Marut - Angel paired with Harut in the Quran. Corrected the misspelling of the original name.
 - Sundel = Sandalphon - Jewish and Christian archangel. Corrected the misspelling of the original name.
-- Schpariel = Spirale - To be written.
+- Schpariel = Spirale - German for 'spiral'. Corrected the misspelling of the original name.
 - Seibzehn = Siebzehn - German for 'seventeen'. Corrected the misspelling of the original name.
-- Skyghene = Skyscreech - To be written.
-- Sufal	= Sphar - To be written.
-- Sufal Mass = Sphar Meld - To be written.
-- Suzarn = Suzanne - To be written.
-- Krelian = Karellen - To be written.
-- Stratski = Strachey - To be written.
+- Skyghene = Skyscreech - The Japanese name used an onomatopoeia which was translated as 'ghene'. Changed to use a more appropriate localisation.
+- Sufal	= Sphar - Used by the Italian translation of Perfect Works. Sanskrit term meaning 'to spread'. The original script likely used the term 'Sephardi', though referring to the game's mutants as 'Jews from Spain' had unfortunate connotations.
+- Sufal Mass = Sphar Meld - Chosen as it conveyed the meaning of the Japanese term better.
+- Suzarn = Suzanne - Corrected the misspelling of the original name.
+- Krelian = Karellen - Reference to Karellen from Childhood's End, whose methods and goals align with his Xenogears counterpart. Corrected the misspelling of the original name.
+- Stratski = Strachey - Reference to James Strachey. Corrected the misspelling of the original name.
 - Arbot = Araboth - The seventh heaven, housing the throne. Corrected the misspelling of the original name.
-- Miang's Gear = Type-1 Vierge - To be written.
-- Neo Etone (Boss) = Arch Etone - To be written.
-- Edin = Edain - To be written.
-- Eagle Armor = Egil Armor - To be written.
-- Eagle Blade = Egil Blade - To be written.
-- Eagle Blade = Egil Gunner - To be written.
-- Ignas = Ignis - To be written.
-- Aquvy = Aqvi - To be written.
-- Rattan = Kenpen - To be written.
-- Mugwort = Tenpou - To be written.
-- Reapers/Wels = Verus - To be written.
+- Miang's Gear = Type-1 Vierge - Changed to use the Perfect Works name.
+- Neo Etone (Boss) = Arch Etone - Used to differentiate the boss and enemy Etones.
+- Edin = Edain - Reference to an Irish myth. Corrected the misspelling of the original name.
+- Eagle Armor = Egil Armor - Reference to an Icelandic saga. Corrected the misspelling of the original name.
+- Eagle Blade = Egil Blade - See above.
+- Eagle Gunner = Egil Gunner - See above.
+- Ignas = Ignis - Latin term for 'fire'. Corrected the misspelling of the original name.
+- Aquvy = Aqvi - Written as 'Acvi' in Perfect Works. Spelt as 'Aqvi' as a similar term is used officially in Final Fantasy Type-0.
+- Rattan = Kenpen - Reference to Sha Wujing's original title in Journey to the West. Corrected the mistranslation of the original name.
+- Mugwort = Tenpou - Reference to Zhu Bajie's original title in Journey to the West. Corrected the mistranslation of the original name.
+- Reapers/Wels = Verus - Possible reference to the Latin term for 'truth'. Corrected the mistranslation of the original name.
 ***
 # Story changes:
 
