@@ -11,6 +11,7 @@ Xenogears is, frankly, terribly balanced. Not exactly its fault in particular, s
 - Weaken: 10% loss of both offenses.
 - Eth Def Down.
 - Def down.
+- Pierce: Allows an attack to ignore enemy defense completely.
 
 # Field equipment changes:
 
