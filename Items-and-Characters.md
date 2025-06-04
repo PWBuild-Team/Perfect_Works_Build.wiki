@@ -325,6 +325,10 @@ Goddess Eyes now raises Ether as part of the theme of reworking defensive buffs.
 - Wind/Earth/Fire/Water Shield: Level 55 to 40.
 - Goddess Wake: Level 60 to 45.
 
+## Renmazuo:
+
+- TurboEngine is now his initial equipment over B Circuit.
+
 ## El Renmazuo:
 
 - Jessie Cannon: Fuel cost: 500 to 400
