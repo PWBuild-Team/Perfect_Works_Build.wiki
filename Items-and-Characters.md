@@ -183,6 +183,8 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - EP Drives increase by 10.
 - All other drives increase by 5.
 - Elemental Ether ammo is now available at Tamuz, Yggdrasil 2, and Yggdrasil 3.
+- Hob-meat now heals for 300 HP over 100 HP, as stated by its description. 
+- Hob-jerky now heals for 500 HP over 150 HP, as stated by its description. 
 ***
 # Removed items:
 - A Circuit
@@ -210,13 +212,13 @@ Deathblow AP has been lowered to increase the viability of Combo:
 - STX: 6 AP > 5 AP
 
 ## Fei:
-- Raijin: ACC Up.
-- Senretsu: Weaken.
-- Hagan: Confuse.
-- Hoten: Slow.
-- Tenbu: Add Wind.
-- Ryujin: Add Water.
-- Koho: Stop.
+- Raijin: 100% ACC Up.
+- Senretsu: 90% Weaken.
+- Hagan: 80% Confuse.
+- Hoten: 80% Slow.
+- Tenbu: 100% Add Wind.
+- Ryujin: 100% Add Water.
+- Koho: 75% Stop.
 - Guided Shot: 20 to 40.
 - Radiance: 60 to 80.
 - Big Bang: 80 to 120.
@@ -227,12 +229,12 @@ Xenogears has no fuel costs attached to any of its attacks and deathblows.
 
 ## Elly:
 - Screamer: Uses the Ether stat.
-- Cyclone Kick: Haste.
-- Breakthrough: EthDef down.
-- Double Shock: Resist Up.
-- Sky Attack: Add Wind.
-- Bright Spark: Eth effect up.
-- Sting Kick: Poison.
+- Cyclone Kick: 100% Haste.
+- Breakthrough: 90% EthDef down.
+- Double Shock: 100% Resist Up.
+- Sky Attack: 100% Add Wind.
+- Bright Spark: 100% Eth effect up.
+- Sting Kick: 90% Poison.
 - All elemental deathblows use the Ether stat.
 
 - Tier 3 spells: Level 55 to 45.
@@ -242,6 +244,7 @@ The mechanics behind Elly's Ether spells have been changed so that the damage re
 - Tier 2 spells: 30% to 10%
 
 ## Vierge:
+- Starting from is now VIER-03300 over VIER-01500.
 - Mirror Ar is now her initial equipment over Beam Jammer.
 - AERODS: Fuel cost: 400 to 500
 
@@ -258,6 +261,8 @@ Elly is a peculiar character. She herself is fine, and her gear isn’t too impr
 - Hakai/Zanretsu: EVA Up. Now Water elemental.
 - Ougi/Myogetsu: Resist Up.
 - Tsunami Ice/Crystal Water: Add Water.
+
+All of Citan's deathblow effects are guaranteed to work.
 
 - ~~Renki~~ Kaisei: Revives with 10% Max HP. 3 EP.
 
@@ -282,6 +287,8 @@ Heimdall and Fenrir both gain the ability to heal in place of Renki, given the m
 - Justice: Power 50 to 54.
 - Elemental deathblows apply weaknesses to the element Bart is using.
 
+All of Bart's deathblow effects are guaranteed to work.
+
 - Wild Smile: Affects all targets. 
 - White Lure: Affects all targets.
 - ~~White Cologne~~ Divvy Up: Next Ether affects all. Costs 3 EP rather than 6. Learns at level 40 rather than 50.
@@ -304,14 +311,14 @@ Fuel for Andvari's attacks and deathblows have been reduced by 50%.
 
 
 ## Billy:
-- Adam's Apple: Can't use Ether.
+- Adam's Apple: 80% Can't use Ether.
 - Gunholic: Pierce. Power 30 to 5.
 - Hell Blast: Uses Ether.
-- Nut Crack: ACC and EVA Up.
+- Nut Crack: 100% ACC and EVA Up.
 - Sky Walker: Pierce. Power 42 to 10.
-- Devil Blast: Stop.
+- Devil Blast: 75% Stop.
 - Banfrau: Pierce. Power 50 to 20.
-- True Dream: Ether Def Down.
+- True Dream: 90% Ether Def Down.
 - Holy Gate: Uses Ether.
 - Dear Friend: Pierce. Power 68 to 30.
 
@@ -339,10 +346,10 @@ Fuel for El Renmazuo's attacks and deathblows have been reduced by 50%.
 - Rico Rocket: Power 26 to 30.
 - Death Drive: Power 30 to 34.
 - Banderas: Pierce. Power 34 to 20.
-- Dragon Fist: A++/D--. Uses Ether. Power 38 to 40.
-- Fire Bomb: Weaken. Power 42 to 44.
-- Pile Crasher: Wither. Power 46 to 48.
-- Spin Strike: Confuse. Power 50 to 52.
+- Dragon Fist: 100% A++/D--. Uses Ether. Power 38 to 40.
+- Fire Bomb: 90% Weaken. Power 42 to 44.
+- Pile Crasher: 90% Wither. Power 46 to 48.
+- Spin Strike: 80% Confuse. Power 50 to 52.
 - Death Roll: Pierce. Power 54 to 40.
 
 * ~~Steel Spirit~~ Steel Charge: Haste, self-only. Learns at level 40 rather than 50.
@@ -356,15 +363,15 @@ Rico’s spirit moves have been changed to help him out more; Steel Spirit was e
 Fuel for El Stier's attacks and deathblows have been reduced by 50%.
 
 ## Emeralda:
-- Leg Cutter: Self A++/D--.
-- Wave Cutter: Eth Def Down.
-- Leg Spin: Def Down.
-- Hammerhead: ACC Down.
-- Grand Arm: Earth elemental.
-- Divider: EVA Up.
-- Flying Arm: Eth Up.
+- Leg Cutter: 100% Self A++/D--.
+- Wave Cutter: 90% Eth Def Down.
+- Leg Spin: 80% Def Down.
+- Hammerhead: 90% ACC Down.
+- Grand Arm: 100% Earth elemental.
+- Divider: 100% EVA Up.
+- Flying Arm: 100% Eth effect up.
 - Reycount: Uses Ether.
-- Dark Beast: Low% death.
+- Dark Beast: 30% death.
 
 
 ## Chu-Chu:
