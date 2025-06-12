@@ -14,16 +14,14 @@ As a way of compensating for lower encounter rates, money and experience have be
 
 Old_script is for versions of the ROM where the script patch hasn't been applied. New_script is for versions of the ROM where the script patch has been applied. Both versions contain modified versions of specific scenes where the text scrolls too quickly.
 
-Scenes with which had the potential to crash the game with FFMaster's version of the patch if you mashed through them have had delay codes added to avoid this from happening.
+Scenes with which had the potential to crash the game with FFMaster's version of the patch if you mashed through them have been worked around through modifying the text speed so that it is not fast enough to crash the game even when button mashing.
 
 ## Changed scenes:
 
 - Elly crash landing in Lahan.
-- Ramsus' introduction.
 - Shakhan's speech before the tournament.
 - Vanderkaum scenes in the desert.
 - The UFO story in the Orphanage.
 - The Ethos data banks.
 - Revelation about Bishop Stone.
 - Bart's monologue about Ft Jasper when it is first used.
-- Wave Existence scene.
