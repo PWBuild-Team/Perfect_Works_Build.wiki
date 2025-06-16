@@ -21,6 +21,7 @@ Scenes with which had the potential to crash the game with FFMaster's version of
 - Elly crash landing in Lahan.
 - Shakhan's speech before the tournament.
 - Vanderkaum scenes in the desert.
+- Maison scolding Bart about shooting the Goliath.
 - The UFO story in the Orphanage.
 - The Ethos data banks.
 - Revelation about Bishop Stone.
