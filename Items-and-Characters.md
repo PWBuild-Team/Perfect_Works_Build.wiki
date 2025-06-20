@@ -3,6 +3,11 @@ Xenogears is, frankly, terribly balanced. Not exactly its fault in particular, s
 # General:
 - The damage formula has been reworked slightly. On-foot multipliers is lowered from 5/4x to 4/3.5x and Gear went to 4/3.75x, it adds the attack's power to the offensive stat before that multiplier, and deathblows calculations were adjusted differently for both types, although they are meant to be around the same otherwise with the new changes in place.
 
+# Icons:
+To work around limited text space and a lack of descriptions for Deathblows, icons have been added to the game's font which indicate effects for abilities. An explanation for what each icon means is available here:
+
+<img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/Icons_Ver_2.png" height="1845" width="425">
+
 # New effects:
 - Inflict weakness to each element without blocking the opposite element. (Bart only)
 - Resist Up.
