@@ -364,7 +364,7 @@ Rico’s spirit moves have been changed to help him out more; Steel Spirit was e
 - Steel Mettle: Level 60 to 55.
 
 ## El Stier:
-- Starting from is now STIE-20000 over STIE-25000.
+- Starting from is now STIE-25000 over STIE-20000.
 
 Fuel for El Stier's attacks and deathblows have been reduced by 50%.
 
