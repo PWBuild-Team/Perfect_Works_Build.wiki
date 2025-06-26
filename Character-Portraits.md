@@ -1,3 +1,5 @@
+# What does this do?
+
 When the original Xenogears ROM runs at its native aspect ratio, the character portraits used for the main cast dialogue display as perfect 64x64 pixel squares, but for some reason the artwork within the squares is stretched along the x-axis, resulting in slightly squashed-looking characters. In contrast, with the same display settings the portraits in the game menu have the correct proportions.
 
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/portraits_unpatched.png" height="537" width="263"></a><br/>
@@ -10,6 +12,15 @@ In any case, this option in the patch will correct all character portraits when 
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/portraits_patched.png" height="537" width="263"></a><br/>
 _Dialogue portraits vs menu portraits, with patch_
 
-NOTE: If your emulator or scaler is already applying some kind of correction to the game's overall aspect ratio, there is probably no need to apply this fix on top of that - see what looks the most natural on your setup - but be aware that in this case the menu portraits look slightly off (stretched vertically). It also doesn't need to be applied if you are running the Perfect ART Works pack as that corrects the portraits already.
+__NOTE:__ If your emulator or scaler is already applying some kind of correction to the game's overall aspect ratio, there is probably no need to apply this fix on top of that - see what looks the most natural on your setup - but be aware that in this case the menu portraits look slightly off (stretched vertically). It also doesn't need to be applied if you are running the Perfect ART Works pack as that corrects the portraits already.
 
 This patch also fixes minor transparency issues in some portraits (the most well known being adult Emeralda's eyebrow), and replaces Roni Fatima's "recoloured Sigurd" portrait with his unique design from Perfect Works.
+
+# How do I know if I'm playing the game at its native aspect ratio?
+
+To check the aspect ratio of the game, trigger a battle while in the Gears. When your Gear gets a turn, check the shape of the command ring and the semi-transparent moving reticle. To play at native aspect ratio, adjust your graphics settings until these elements appear as perfect circles and not ovals. 
+
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/battle_43.jpg" align="centre" height="197" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/battle_SAR.jpg" align="centre" height="197" width="290"></a>
+
+The portraits patch exists to complement this aspect ratio, which is approximately 3:2. ePSXe will show the game with these proportions by default when you use its core GPU. Other emulators will vary.
