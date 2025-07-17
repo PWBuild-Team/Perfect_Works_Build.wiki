@@ -1,6 +1,6 @@
 # What does this do?
 
-Xenogears was released at a time when aspect ratio was not partularly well understood in games development, so there are some inconsistencies in the game's presentation. One such inconsistency is that when the original ROM runs at its native (or storage) aspect ratio, the character portraits used for the main cast's dialogue display as perfect 64x64 pixel squares but the artwork within the squares is stretched along the x-axis, resulting in slightly squashed-looking characters. In contrast, with the same display settings the portraits in the game menu have the correct proportions.
+Xenogears was released at a time when aspect ratio was not particularly well understood in games development, so there are some inconsistencies in the game's presentation. One such inconsistency is that when the original ROM runs at its native (or storage) aspect ratio, the character portraits used for the main cast's dialogue display as perfect 64x64 pixel squares but the artwork within the squares is stretched along the x-axis, resulting in slightly squashed-looking characters. In contrast, with the same display settings the portraits in the game menu have the correct proportions.
 
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/portraits_unpatched.png" height="537" width="263"></a><br/>
 _Dialogue portraits vs menu portraits, without patch_
@@ -23,4 +23,4 @@ To check the aspect ratio of the game, trigger a battle while in the Gears. When
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/battle_43.jpg" align="centre" height="197" width="263"></a>
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/battle_SAR.jpg" align="centre" height="197" width="290"></a>
 
-The portraits patch exists to complement this aspect ratio, which is approximately 3:2. ePSXe will show the game with these proportions by default when you use its core GPU. Other emulators will vary. 
+The portraits patch exists to complement this aspect ratio, which is approximately 3:2. ePSXe will show the game with these proportions by default when you use its "ePSXe core GPU". Other emulators will vary. 
