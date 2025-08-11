@@ -130,7 +130,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - X Chargers are now sold at the Anima Dungeons. They also have a 10% drop chance from the second Wyrm variant.
 - Beam Coat now weighs 80. It is sold by Hammer.
 - Magic Guard and Engine Guard cost 750. They are sold at Av, Nisan and Kislev.
-- E Circuits are now called Ether Circuits.
+- E Circuits are now called Eth Circuits.
 - Beam Jammer are now dropped by Swordsmen.
 - B Circuit is now called GHeater. It is sold at the Snowfield Hideout. Costs 250.
 
@@ -207,6 +207,8 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 
 ## All characters:
 
+### Ground:
+
 Deathblow AP has been lowered to increase the viability of Combo:
 
 - TX: 4 AP > 2 (Fei)/3 AP (excluding Elly)  
@@ -215,6 +217,20 @@ Deathblow AP has been lowered to increase the viability of Combo:
 - TTTX: 6 AP > 3 (Fei)/4 AP (excluding Rico)
 - TSX: 6 AP > 4 (Fei)/5 AP (excluding Bart and Billy)
 - STX: 6 AP > 5 AP
+
+### Gear:
+
+The power modifiers of Gear Deathblows have been increased to encourage usage of level 2 and 3 Deathblows:
+
+- ST: 34 to 40
+- SS: 38 to 44
+- SX: 42 to 48
+- XT: 42 to 60
+- XS: 46 to 64
+- XX: 50 to 68
+- InfT: 50 to 70 (55 to 75 Fei)
+- InfS: 55 to 75 (60 to 80 Fei)
+- InfX: 60 to 80 (65 to 85 Fei)
 
 ## Fei:
 - Raijin: 100% ACC Up.
@@ -231,6 +247,9 @@ Deathblow AP has been lowered to increase the viability of Combo:
 Fei’s generally pretty great when balanced against the cast. But against himself, his Ether attacks tend to be very overshadowed and down right wasteful to use. All options should have merit. Even if it’s situational, a situational merit is better than consistently being eclipsed by basic attacks. They’re viable with Power Magic abuse, but even Steel Mettle is with that. These changes will give players better incentive to use these moves throughout the game. It also helps Weltall a fair bit. It tends to fall off hard by disc 1’s end. Between Renmazuo, Vierge, Siebzhen, Crescens (by technicality) and the addition of Andvari to your squad, Fei really struggles to carry his weight. This will let him be better at contributing. Big Bang is admittedly a very reliable spell even without its new buffs. But it’s only learned before the final dungeon typically, so this will help it see a little more prominence in disc 2.
 
 Xenogears has no fuel costs attached to any of its attacks and deathblows.
+
+## Weltall/Weltall 2/Xenogears:
+- 
 
 ## Elly:
 - Screamer: Uses the Ether stat.
@@ -274,7 +293,7 @@ All of Citan's deathblow effects are guaranteed to work.
 Citan was interesting to make DB effects for. With everything else he already has, it was decided that his Deathblows would solely benefit himself. A peculiar note is that his sword elementals had 4 less power than the unarmed versions. It was likely done to offset the extra power from his sword. We chose to nerf the rest of his DBs in a similar manner for the same reason.
 
 ## Heimdall/Fenrir:
-- Sazanami: Heals a single gear
+- Sazanami: Heals a single gear. Power: 30
 - ~~Renki~~ Kaisei: Restores Gear Def
 
 Fuel for Fenrir's attacks and deathblows have been reduced by 50%.
