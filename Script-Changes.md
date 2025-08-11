@@ -102,6 +102,8 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Rattan = Kenpen - Reference to Sha Wujing's original title in Journey to the West. Corrected the mistranslation of the original name.
 - Mugwort = Tenpou - Reference to Zhu Bajie's original title in Journey to the West. Corrected the mistranslation of the original name.
 - Reapers/Wels = Verus - Possible reference to the Latin term for 'truth'. Corrected the mistranslation of the original name.
+- Maison = Mason - Written as 'Mason' in Perfect Works.
+- Jessie = Jesse - Possible reference to Jesse James. Written as 'Jesse' in Perfect Works. 
 ***
 # Story changes:
 
