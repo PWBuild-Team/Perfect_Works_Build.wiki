@@ -94,7 +94,7 @@ Unless stated otherwise, the stat changed is HP.
 - Seraphita: 2500 to 9700
 - G-Elements: HP 45000 to 50000 Def 600 to 300 EthDef 0 to 400 Hit 60 to 100
 - Hammer: Hit 40 to 80
-- Original Weltall: HP 99984 to 175000 EthDef 100 to 800 Hit 50 to 100
+- Original Weltall: HP 99984 to 150000 EthDef 100 to 700 Hit 50 to 80
 - Ophiomorphous: HP 25000 to 30000 EthDef 50 to 500
 - Id Xenogears: HP 30400 to 50000 Atk 825 to 1000 Ether 90 to 150 EthDef 100 to 200
 - Original Weltall (Bethlehem): HP 15000 to 18000 Atk 650 to 700 Eth 100 to 125 EthDef 100 to 400 Hit 50 to 75
