@@ -465,11 +465,11 @@ Chu-Chu’s healing is the selling point of the character outside abusing Drives
 ## Maria:
 - Graviton Gun: 30 EP to 15 EP
 
-On foot; Maria is actually pretty good and fairly underrated, as novice players are often turned off by her low speed and no deathblows. Due to her insanely high damaging spells that run off Siebzhen’s Ether stats including Power Magics, Maria can be a fairly strong on foot character with a good understanding of the game's mechanics.
+On foot; Maria is actually pretty good and fairly underrated, as novice players are often turned off by her low speed and no deathblows. Due to her insanely high damaging spells that run off Siebzehn:’s Ether stats including Power Magics, Maria can be a fairly strong on foot character with a good understanding of the game's mechanics.
 
 But Graviton Gun is way too costly in spite of this. By end-game you’ll only be able to use it twice and with the doubler equipped without the Economether, you're only capable of using it once. Maria isn’t even available for many on foot sections, so this should encourage players to use her and experiment more with an ability they would normally never see.
 
-## Siebzhen:
+## Siebzehn:
 - Mega Fight: 80% Camera damage
 - Gravity Fist: 85% Camera damage
 - Dyna Rush/GravityPress: Use the Ether stat
