@@ -54,25 +54,24 @@ Use title case for the speakers of dialogue boxes, location names, items, in-gam
 - Ether Doubler
 - The Adventures of Big Joe
 
-Capitalise where a title could be swapped out for the person's name without making the phrase grammatically incorrect, otherwise not. Examples:
+Always capitalise titles and ranks if it's a reference to a specific person, otherwise not. Examples:
 - Yes, Commander.
-- Go ask the commander.
+- Go ask the Commander.
+- It's not easy being commander.
 - You're the doc, Doc.
 - Will you be joining us, good Doctor?
 - Young Master, how could you?
-- Where is the young master?
-
-Exceptions are:
-- For royalty. Capitalise if it's a reference to a specific person of royalty, otherwise not:
-    - This is Queen Zephyr?
-    - Protect the Queen.
-    - They say the Prince was lost.
-	- I'm not sure if I can become king.
-- For capital cities. Capitalise if it's a reference to a specific city, otherwise not:
-    - Let's return to the Capital.
-    - This is the Imperial Capital of Kislev.
-    - We're so proud of our nation's capital! (Grey area?)
-    - Does every nation have a capital?
+- Where is the Young Master?
+- This is Queen Zephyr?
+- Protect the Queen.
+- They say the Prince was lost.
+- I'm not sure if I can become king.
+	
+Likewise, for capital cities:
+- Let's return to the Capital.
+- This is the Imperial Capital of Kislev.
+- We're so proud of our nation's capital! (Grey area?)
+- Does every nation have a capital?
 
 ### Control schemes/save operations
 In terms of casing, follow the PlayStation TRC wherever possible:
