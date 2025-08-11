@@ -249,7 +249,12 @@ Fei’s generally pretty great when balanced against the cast. But against himse
 Xenogears has no fuel costs attached to any of its attacks and deathblows.
 
 ## Weltall/Weltall 2/Xenogears:
-- 
+- Raigeki: 80% Power loss
+- Raigo: 90% Power loss
+- Hazen: 90% Slow
+- Juji: 95% Stop
+- Raibu/Shinrai: 100% Stop
+- Kosho X: 100% Camera damage
 
 ## Elly:
 - Screamer: Uses the Ether stat.
@@ -268,6 +273,13 @@ The mechanics behind Elly's Ether spells have been changed so that the damage re
 - Tier 2 spells: 30% to 10%
 
 ## Vierge:
+- DoubleImpact/Beat Storm: Uses the Ether stat
+- Sonic Drive: 90% Resist down
+- Mega Impact: 95% Resist down
+- Flash Drive/Blaze Dance: 100% Ether Machine Shutdown
+- Dark Diva: 100% Slow
+- All Hyper Mode Deathblows use the Ether stat
+
 - Starting from is now VIER-03300 over VIER-01500.
 - Mirror Ar is now her initial equipment over Beam Jammer.
 - AERODS: Fuel cost: 400 to 500
@@ -293,6 +305,15 @@ All of Citan's deathblow effects are guaranteed to work.
 Citan was interesting to make DB effects for. With everything else he already has, it was decided that his Deathblows would solely benefit himself. A peculiar note is that his sword elementals had 4 less power than the unarmed versions. It was likely done to offset the extra power from his sword. We chose to nerf the rest of his DBs in a similar manner for the same reason.
 
 ## Heimdall/Fenrir:
+- Kentsui: 80% Wither
+- Ryuei: 85% Wither
+- Shinrai: 90% Resist down
+- Ryuga: 90% Resist down
+- Hakai/Tensho: 100% Camera damage
+- Ochiba is Wind elemental for Heimdall as well as Fenrir
+- Enken is Fire elemental for Heimdall as well as Fenrir
+- Zanretsu: Water elemental
+
 - Sazanami: Heals a single gear. Power: 30
 - ~~Renki~~ Kaisei: Restores Gear Def
 
@@ -324,12 +345,19 @@ Allows Bart to have useful party-wide buffs in exchange for no healing.
 - Blue Cologne: Level 42 to 36.
 - Wind/Earth/Fire/Water Mode: Level 56 to 45.
 
-* Land Break: TTSX to TSTX.
-* Prominence: TSTX to STTX.
-* Tornado: STTX to TTSX.
+- Land Break: TTSX to TSTX.
+- Prominence: TSTX to STTX.
+- Tornado: STTX to TTSX.
 
-## Andvari:
-- Ygg D.Charge: Fuel cost: 600 to 480
+## Brigandier/Andvari:
+- Chain Whip/Spark Wave: Uses the Ether stat
+- Blood Snake: 90% Wither
+- Dead Cannon: 95% Wither
+- Dance Wave/Sky Drive: 100% Weaken
+- Dead Dance: 100% Resist down
+- Soul End: 100% Ether power halved 
+
+- Ygg D.Charge: Fuel cost: 600 to 480 (Andvari)
 
 Fuel for Andvari's attacks and deathblows have been reduced by 50%.
 
@@ -356,13 +384,17 @@ Goddess Eyes now raises Ether as part of the theme of reworking defensive buffs.
 - Wind/Earth/Fire/Water Shield: Level 55 to 40.
 - Goddess Wake: Level 60 to 45.
 
-## Renmazuo:
+## Renmazuo/El Renmazuo:
+- Double Snap: 80% Ether Machine Shutdown
+- Hard Gun: 85% Ether Machine Shutdown
+- Gun Blaze/Holy Fist: Uses the Ether stat
+- Blaze Shot/Sky Gatling: 100% Stop
+- Thousand: 100% Wither
+- Holy Climb: Uses the Ether stat
+- Holy Soul: 100% Armor loss
 
 - TurboEngine is now his initial equipment over B Circuit.
-
-## El Renmazuo:
-
-- Jessie Cannon: Fuel cost: 500 to 400
+- Jessie Cannon: Fuel cost: 500 to 400 (El Renmazuo)
 
 Fuel for El Renmazuo's attacks and deathblows have been reduced by 50%.
 
@@ -382,8 +414,16 @@ Rico’s spirit moves have been changed to help him out more; Steel Spirit was e
 
 - Steel Mettle: Level 60 to 55.
 
-## El Stier:
-- Starting frame is now STIE-25000 over STIE-20000.
+## Stier/El Stier:
+- Drill War: 80% Dispel
+- Drill Drive: 85% Dispel
+- Grand Slam: 90% Power loss
+- Hammer G: 95% Power loss
+- Mega Body/Scrap: 100% Armor loss
+- Drive Kaiser: 100% Slow
+- Iron Kaiser: 100% Ether power halved
+
+- Starting frame for El Stier is now STIE-25000 over STIE-20000.
 
 Fuel for El Stier's attacks and deathblows have been reduced by 50%.
 
@@ -398,6 +438,13 @@ Fuel for El Stier's attacks and deathblows have been reduced by 50%.
 - Reycount: Uses Ether.
 - Dark Beast: 30% death.
 
+## Crescens:
+- Arm Bash/Dance Bash: Use the Ether stat
+- Devil Hand: 90% Camera damage
+- Devil Bird: 95% Camera damage
+- Dead Spin/Dead Melody: 100% Resist down
+- Dark Wave: 100% Wither. No longer Dark elemental
+- Dark Force: 100% Armor loss. No longer Dark elemental
 
 ## Chu-Chu:
 - Critical hit rate: 10% to 25%.
@@ -421,6 +468,13 @@ Chu-Chu’s healing is the selling point of the character outside abusing Drives
 On foot; Maria is actually pretty good and fairly underrated, as novice players are often turned off by her low speed and no deathblows. Due to her insanely high damaging spells that run off Siebzhen’s Ether stats including Power Magics, Maria can be a fairly strong on foot character with a good understanding of the game's mechanics.
 
 But Graviton Gun is way too costly in spite of this. By end-game you’ll only be able to use it twice and with the doubler equipped without the Economether, you're only capable of using it once. Maria isn’t even available for many on foot sections, so this should encourage players to use her and experiment more with an ability they would normally never see.
+
+## Siebzhen:
+- Mega Fight: 80% Camera damage
+- Gravity Fist: 85% Camera damage
+- Dyna Rush/GravityPress: Use the Ether stat
+- Meteor Press/Iron Storm: 100% Slow
+- Maria Beat: 100% Weaken
 
 # Mechanical changes:
 - Defend now boosts AP.
