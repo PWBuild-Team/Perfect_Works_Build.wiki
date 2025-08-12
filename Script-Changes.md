@@ -114,6 +114,7 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 ***
 # Chapter names:
 
+- Girl in Forest > Encounter
 - Path to Aveh > Path to Av
 - Operation Aveh > Operation Av
 - Road to Nisan > Route to Nisan
@@ -121,8 +122,12 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Escape Ignas > Escape Ignis
 - Friends Again > Reunion
 - Reapers' Ship > Verus' Ship
+- Ocean Floor > Seafloor Ruins
 - Gate 1 Margie > Gate 1 Nisan
+- Escape Solaris > On the Run
 - Krelian's Lab > Karellen's Lab
+- Above Mahanon > Machanon Rises!
+- Promised Land > Forsaken Land
 - Merkava Calls > Merkabah Calls
 ***
 # Other
