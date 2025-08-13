@@ -2,7 +2,7 @@ For those who want to test a certain section in the game. They use the mcd forma
 
 # Pre-0.1:
 
-The pre-0.1 saves are available [here.] (https://github.com/NoharOSP/Perfect_Works_Build/tree/main/saves/Pre-0.1)
+The pre-0.1 saves are available [here.](https://github.com/NoharOSP/Perfect_Works_Build/tree/main/saves/Pre-0.1)
 
 - xenomem1: Mountain Path - Operation Av
 - xenomem2: The Tournament - Brave Battlers
@@ -16,7 +16,7 @@ The pre-0.1 saves are available [here.] (https://github.com/NoharOSP/Perfect_Wor
 
 # 0.4+:
 
-The pre-0.4 saves are available [here.] (https://github.com/NoharOSP/Perfect_Works_Build/tree/main/saves/0.4)
+The pre-0.4 saves are available [here.](https://github.com/NoharOSP/Perfect_Works_Build/tree/main/saves/0.4)
 
 - xenomem_4_1: Mountain Path - Pirate's Lair
 - xenomem_4_2: Operation Av - Brave Battlers
