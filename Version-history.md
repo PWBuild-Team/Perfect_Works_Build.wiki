@@ -1,3 +1,5 @@
+This page contains notes for the previous builds before the current minor release.
+
 # Version 0.6
 
 ## Version 0.6.3:
