@@ -56,6 +56,7 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 - Kadomony = Kadamoni - Reference to Adam Kadmon, the first human. Changed to use the Japanese name.
 - Heimdal = Heimdall - Son of Odin who watches for invaders. Corrected the misspelling of the original name.
 - Helmholz = Helmholtz - Named after Hermann von Helmholtz. Corrected the misspelling of the original name.
+- Kahal = Qahal - Reference to a theocratic organization in ancient Israel. Changed to the more common transliteration.
 - Kahran = Carlin (and Kahr to Carl) - Possibly named after Carl Jung. Corrected the misspelling of the original name.
 - Kelvena = Cherubina - Derived from Cherubim, the second highest angelic order to Seraphim in Christianity. Corrected the misspelling of the original name.
 - Mahanon = Machanon - Possibly derived from Machen, the fourth heaven where the Garden of Eden is located. Used a spelling that is closer to 'Machen'.
