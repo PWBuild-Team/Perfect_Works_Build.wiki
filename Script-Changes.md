@@ -10,7 +10,7 @@ Terms which went on to appear in later Xeno games with an updated 'official' loc
 
 There were also a handful of bugs where characters' lines were missing or cut short due to quirks in the code - these have also been fixed.
 
-__Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in the save file from then on. So if you're using a save from the vanilla release or an earlier revision of PWB, you may not see all corrections to these names.
+__Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in the save file from then on. So if you're using a save from the vanilla release or an earlier revision of PWB, you may not see all corrections to these names even after patching.
 ***
 # Screenshots:
 
