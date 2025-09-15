@@ -94,7 +94,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Krelian = Karellen - Reference to Karellen from Childhood's End, whose methods and goals align with his Xenogears counterpart. Corrected the misspelling of the original name.
 - Stratski = Strachey - Possible reference to James Strachey. Although the transliteration is off, it fits with the psychoanalysts naming convention among Geburah members.
 - Arbot = Araboth - The seventh heaven, housing the throne. Corrected the misspelling of the original name.
-- Miang's Gear = Type 1 Vierge - Changed to use the Perfect Works name.
+- Miang's Gear = C1 Vierge - Changed to use the Perfect Works name.
 - Edin = Edain - Reference to an Irish myth. Corrected the misspelling of the original name.
 - Eagle Armor = Egil Armor - Reference to an Icelandic saga. Corrected the misspelling of the original name.
 - Eagle Blade = Egil Blade - See above.
