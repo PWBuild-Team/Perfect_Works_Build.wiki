@@ -1,4 +1,4 @@
-# Introduction:
+# Introduction
 
 While not a complete retranslation, the aim of the script patch is a story that's as faithful as possible to the Japanese version of the game, and to raise the dialogue's presentation to a more modern standard of consistency by sticking to a [[style guide|Game-Script-Style-Guide]].
 
@@ -12,7 +12,7 @@ There were also a handful of bugs where characters' lines were missing or cut sh
 
 __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in the save file from then on. So if you're using a save from the vanilla release or an earlier revision of PWB, you may not see all corrections to these names even after patching.
 ***
-# Screenshots:
+# Screenshots
 
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot01.png" align="centre" height="194" width="263"></a>
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot02.png" align="centre" height="194" width="263"></a>
@@ -37,84 +37,107 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot15.png" align="centre" height="194" width="263"></a>
 ***
-# Name changes:
+# Name changes
 
-- Alpha Weltall = OR Weltall - Grahf's gear. Changed to use the Japanese name. The term is used in both fights.
-- True Weltall = OR Weltall - Same as above.
-- Alkanshel = Arc-en-Ciel - French for 'rainbow'. Corrected the misspelling of the original name.
-- Anima Relics = Vessels of Anima - Artifacts that align with gears. Changed to use more accurate translation, as per Xenosaga.
-- Anonelbe = Ahnenerbe - German for 'Ancestral Heritage'. Corrected the misspelling of the original name.
-- Aveh = Av - Fifth month of the Hebrew calendar. Corrected the misspelling of the original name (still has a slight 'e' sound at the end when spoken).
-- Bledavik = Breidablik - Home of Baldr in Norse mythology. Corrected the misspelling of the original name.
-- Broyer = Breuer - Possibly named after Josef Breuer. Corrected the misspelling of the original name.
-- Day of Destruction = Day of Collapse - Event where Grahf destroyed most of the population. Changed to use the same name more consistently.
-- Elhaym = Elehayym - Heroine of Xenogears. Changed to use the Japanese name, preserving the intended effect when read backwards.
-- Elru = Elul - Sixth month of the Hebrew calendar. Corrected the misspelling of the original name.
-- Ethos = The Church/Church of the Ethos - In the Japanese script, the Ethos was simply referred to as 'the Church'. A combination of the two has been used to respect the original term whilst using a name that is appropriate for an organisation. 
-- Etrenank = Etemenanki - Ziggurat dedicated to Marduk. Corrected the misspelling of the original name.
-- Gaetia Key = Key of Goetia - Reference to The Goetia, a book of The Lesser Key of Solomon. Corrected the misspelling of the original name.
-- Gebler = Geburah - The fifth Sephirot of the kabbalistic Tree of Life. Corrected the misspelling of the original name.
-- Golgoda = Golgotha - Site where Jesus was crucified. Corrected the misspelling of the original name.
-- Kadomony = Kadamoni - Reference to Adam Kadmon, the first human. Changed to use the Japanese name.
-- Heimdal = Heimdall - Son of Odin who watches for invaders. Corrected the misspelling of the original name.
-- Helmholz = Helmholtz - Named after Hermann von Helmholtz. Corrected the misspelling of the original name.
-- Kahal = Qahal - Reference to a theocratic organization in ancient Israel. Changed to the more common transliteration.
-- Kahran = Carlin (and Kahr to Carl) - Possibly named after Carl Jung. Corrected the misspelling of the original name.
-- Kelvena = Cherubina - Derived from Cherubim, the second highest angelic order to Seraphim in Christianity. Corrected the misspelling of the original name.
-- Mahanon = Machanon - Possibly derived from Machen, the fourth heaven where the Garden of Eden is located. Used a spelling that is closer to 'Machen'.
-- Merkava = Merkabah - Hebrew for 'chariot'. Either term is acceptable, but the Xenosaga version is used. 
-- Miang = Myyah - Romanization of the name used in Perfect Works. Changed to use the Perfect Works name, preserving the intended effect when read backwards.
-- Nikolai = Nikola - Possibly derived from Nikola Tesla, who created the radio remote control. Corrected the misspelling of the original name.
-- Nortune = Noatun - Home of Njörðr in Norse mythology. Corrected the misspelling of the original name.
-- Opiomorph = Ophiomorphous - Serpent in Gnostic lore according to a A Dictionary of Angels. Corrected the misspelling of the original name.
-- Razael = Raziel - Angel in Jewish mysticism, who gave Adam secrets about the universe. Corrected the misspelling of the original name.
-- Renk = Rank - Possibly referring to Otto Rank. Corrected the misspelling of the original name.
-- Ricdeau = Rikudou - Japanese term, possibly referring to the Buddhist idea of Six Paths. Corrected the misspelling of the original name.
-- Taura = Torah - First five books of the Hebrew bible. Corrected the misspelling of the original name.
-- Thames = Tamuz - Fourth month of the Hebrew calendar. Corrected the misspelling of the original name.
-- Tolone = Throne - Derived from Thrones, the third highest angelic order to Seraphim and Cherubim in Christianity. Corrected the misspelling of the original name.
-- Urobolus = Ouroboros - Greek term for tail-eating snake. Corrected the misspelling of the original name.
-- Yabeh = Deus - Reference to the name considered for Deus early in development. Changed to Deus for consistency.
-- Wind Mode = Zephyr Mode - Chosen to give Bart's ability names a more dramatic flair.
-- Earth Mode = Seismic Mode - Chosen to give Bart's ability names a more dramatic flair.
-- Fire Mode = Inferno Mode - Chosen to give Bart's ability names a more dramatic flair.
-- Water Mode = Torrent Mode - Chosen to give Bart's ability names a more dramatic flair.
-- Vance = Franz - Reversed the name swap done with Vance and Franz.
-- Franz = Vance - Reversed the name swap done with Vance and Franz.
-- Amphysvena = Amphisbaena - Serpent with a head at each end. Corrected the misspelling of the original name.
-- Harlute = Harut - Angel paired with Marut in the Quran. Corrected the misspelling of the original name.
-- Marlute = Marut - Angel paired with Harut in the Quran. Corrected the misspelling of the original name.
-- Sundel = Sandalphon - Jewish and Christian archangel. Corrected the misspelling of the original name.
-- Schpariel = Spirale - German for 'spiral'. Corrected the misspelling of the original name.
-- Seibzehn = Siebzehn - German for 'seventeen'. Corrected the misspelling of the original name.
-- Skyghene = Skyscreech - The Japanese name used an onomatopoeia which was translated as 'ghene'. Changed to use a more appropriate localisation.
-- Sufal	= Sphar - Used by the Italian translation of Perfect Works. Sanskrit term meaning 'to spread'. The original script likely used the term 'Sephardi', though referring to the game's mutants as 'Jews from Spain' had unfortunate connotations.
-- Sufal Mass = Sphar-Meld - Chosen as it conveyed the meaning of the Japanese term better.
-- Suzarn = Suzanne - Corrected the misspelling of the original name.
-- Krelian = Karellen - Reference to Karellen from Childhood's End, whose methods and goals align with his Xenogears counterpart. Corrected the misspelling of the original name.
-- Stratski = Strachey - Possible reference to James Strachey. Although the transliteration is off, it fits with the psychoanalysts naming convention among Geburah members.
-- Arbot = Araboth - The seventh heaven, housing the throne. Corrected the misspelling of the original name.
-- Miang's Gear = C1 Vierge - Changed to use the Perfect Works name.
+## Characters
+- Broyer > Breuer - Possibly named after Josef Breuer. Corrected the misspelling of the original name.
+- Elhaym > Elehayym - Heroine of Xenogears. Changed to use the Japanese name, preserving the intended effect when read backwards.
+- Franz > Vance - Reversed the name swap done with Vance and Franz.
+- Helmholz > Helmholtz - Named after Hermann von Helmholtz. Corrected the misspelling of the original name.
+- Jessie > Jesse - Likely reference to Jesse James. Written as 'Jesse' in Perfect Works. 
+- Kahran > Carlin (and Kahr to Carl) - Possibly named after Carl Jung. Corrected the misspelling of the original name.
+- Kelvena > Cherubina - Derived from Cherubim, the second highest angelic order to Seraphim in Christianity. Corrected the misspelling of the original name.
+- Krelian > Karellen - Reference to Karellen from Childhood's End, whose methods and goals align with his Xenogears counterpart. Corrected the misspelling of the original name.
+- Maison > Mason - Written as 'Mason' in Perfect Works. Changed to be a more common transliteration of the Japanese.
+- Martle > Myrtle - The dog from the Yggdrasil's engine room. Corrected the transliteration.
+- Miang > Myyah - Romanization of the name used in Perfect Works. Changed to use the Perfect Works name, preserving the intended effect when read backwards.
+- Moulten > Morten - a Lahan resident who Fei meets in Breidablik. Changed to a more likely transliteration.
+- Mugwort > Tenpou - Reference to Zhu Bajie's original title in Journey to the West. Corrected the mistranslation of the original name.
+- Nikolai > Nikola - Possibly derived from Nikola Tesla, who created the radio remote control. Corrected the misspelling of the original name.
+- Rattan > Kenren - Reference to Sha Wujing's original title in Journey to the West. Corrected the mistranslation of the original name.
+- Renk > Rank - Possibly referring to Otto Rank. Corrected the misspelling of the original name.
+- Ricdeau > Rikudou - Japanese term, possibly referring to the Buddhist idea of Six Paths. Corrected the misspelling of the original name.
+- Stratski > Strachey - Possible reference to James Strachey. Although the transliteration is off, it fits with the psychoanalysts naming convention among Geburah members.
+- Suzarn > Suzanne - Corrected the misspelling of the original name.
+- Taura > Torah - First five books of the Hebrew bible. Corrected the misspelling of the original name.
+- Tolone > Throne - Derived from Thrones, the third highest angelic order to Seraphim and Cherubim in Christianity. Corrected the misspelling of the original name.
+- Vance > Franz - Reversed the name swap done with Vance and Franz.
+
+## Player Gears
+- Heimdal > Heimdall - Son of Odin who watches for invaders. Corrected the misspelling of the original name.
+- Seibzehn > Siebzehn - German for 'seventeen'. Corrected the misspelling of the original name.
+
+## Enemies
+- Alkanshel > Arc-en-Ciel - French for 'rainbow'. Corrected the misspelling of the original name.
+- Alpha Weltall/True Weltall > OR Weltall - Grahf's gear. Changed to use the Japanese name. The term is used in both fights.
+- Amphysvena > Amphisbaena - Serpent with a head at each end. Corrected the misspelling of the original name.
+- Eagle Armor > Egil Armor - Reference to an Icelandic saga. Corrected the misspelling of the original name.
+- Eagle Blade > Egil Blade - See above.
+- Eagle Gunner > Egil Gunner - See above.
 - Edin = Edain - Reference to an Irish myth. Corrected the misspelling of the original name.
-- Eagle Armor = Egil Armor - Reference to an Icelandic saga. Corrected the misspelling of the original name.
-- Eagle Blade = Egil Blade - See above.
-- Eagle Gunner = Egil Gunner - See above.
-- Ignas = Ignis - Latin term for 'fire'. Corrected the misspelling of the original name.
-- Aquvy = Aqvi - Written as 'Acvi' in Perfect Works. Spelt as 'Aqvi' as an identical term is used officially in Final Fantasy Type-0.
-- Rattan = Kenpen - Reference to Sha Wujing's original title in Journey to the West. Corrected the mistranslation of the original name.
-- Mugwort = Tenpou - Reference to Zhu Bajie's original title in Journey to the West. Corrected the mistranslation of the original name.
-- Reapers/Wels = Verus - Possible reference to the Latin term for 'truth'. Corrected the mistranslation of the original name, as per official localisation of the same term in Xenoblade Chronicles X.
-- Maison = Mason - Written as 'Mason' in Perfect Works. Changed to be a more common transliteration of the Japanese.
-- Jessie = Jesse - Likely reference to Jesse James. Written as 'Jesse' in Perfect Works. 
+- Harlute > Harut - Angel paired with Marut in the Quran. Corrected the misspelling of the original name.
+- Marlute > Marut - Angel paired with Harut in the Quran. Corrected the misspelling of the original name.
+- Miang's Gear > C1 Vierge - Changed to use the Perfect Works name.
+- Opiomorph > Ophiomorphous - Serpent in Gnostic lore according to a A Dictionary of Angels. Corrected the misspelling of the original name.
+- Schpariel > Spirale - German for 'spiral'. Corrected the misspelling of the original name.
+- Skyghene > Skyscreech - The Japanese name used an onomatopoeia which was translated as 'ghene'. Changed to use a more appropriate localisation.
+- Sufal	> Sphar - Used by the Italian translation of Perfect Works. Sanskrit term meaning 'to spread'. The original script likely used the term 'Sephardi', though referring to the game's mutants as 'Jews from Spain' had unfortunate connotations.
+- Sufal Mass > Sphar-Meld - Chosen as it conveyed the meaning of the Japanese term better.
+- Sundel > Sandalphon - Jewish and Christian archangel. Corrected the misspelling of the original name.
+
+## Places
+- Aquvy > Aqvi - Written as 'Acvi' in Perfect Works. Spelt as 'Aqvi' as an identical term is used officially in Final Fantasy Type-0.
+- Arbot/Arebato > Araboth - The seventh heaven, housing the throne. Restored reference and made consistent.
+- Aveh > Av - Fifth month of the Hebrew calendar. Corrected the misspelling of the original name (still has a slight 'e' sound at the end when spoken).
+- Bledavik > Breidablik - Home of Baldr in Norse mythology. Corrected the misspelling of the original name.
+- Elru > Elul - Sixth month of the Hebrew calendar. Corrected the misspelling of the original name.
+- Etrenank > Etemenanki - Ziggurat dedicated to Marduk. Corrected the misspelling of the original name.
+- Golgoda > Golgotha - Site where Jesus was crucified. Corrected the misspelling of the original name.
+- Ignas > Ignis - Latin term for 'fire'. Corrected the misspelling of the original name.
+- Mahanon > Machanon - Possibly derived from Machen, the fourth heaven where the Garden of Eden is located. Used a spelling that is closer to 'Machen'.
+- Merkava > Merkabah - Hebrew for 'chariot'. Either term is acceptable, but the Xenosaga version is used.
+- Nortune > Noatun - Home of Njörðr in Norse mythology. Corrected the misspelling of the original name.
+- Thames > Tamuz - Fourth month of the Hebrew calendar. Corrected the misspelling of the original name.
+
+## Terms
+- Anima Relics > Vessels of Anima - Artifacts that align with gears. Changed to use more accurate translation, as per Xenosaga.
+- Anonelbe > Ahnenerbe - German for 'Ancestral Heritage'. Corrected the misspelling of the original name.
+- Day of Destruction > Day of Collapse - Event where Grahf destroyed most of the population. Changed to use the same name more consistently.
+- Ethos > The Church/Church of the Ethos - In the Japanese script, the Ethos was simply referred to as 'the Church'. A combination of the two has been used to respect the original term whilst using a name that is appropriate for an organisation.
+- Gaetia Key > Key of Goetia - Reference to The Goetia, a book of The Lesser Key of Solomon. Corrected the misspelling of the original name.
+- Gebler > Geburah - The fifth Sephirot of the kabbalistic Tree of Life. Corrected the misspelling of the original name.
+- Kadomony > Kadmoni - 'People of Kadmon'. Reference to Adam Kadmon, the first human. Corrected the misspelling of the original name.
+- Kahal > Qahal - Reference to a theocratic organization in ancient Israel. Changed to the more common transliteration.
+- M Plan > M Project. Updated to be consistent across the script.
+- Razael > Raziel - Angel in Jewish mysticism, who gave Adam secrets about the universe. Corrected the misspelling of the original name.
+- Reapers/Wels > Verus - Possible reference to the Latin term for 'truth'. Corrected the mistranslation of the original name, as per official localisation of the same term in Xenoblade Chronicles X.
+- Urobolus > Ouroboros - Greek term for tail-eating snake, and symbol of infinity. Corrected the misspelling of the original name.
+- Yabeh > Deus - Reference to the name considered for Deus early in development. Changed to Deus for consistency.
+
+## Battle
+- Earth Mode > Seismic Mode - Chosen to give Bart's ability names a more dramatic flair.
+- Fire Mode > Inferno Mode - Chosen to give Bart's ability names a more dramatic flair.
+- Water Mode > Torrent Mode - Chosen to give Bart's ability names a more dramatic flair.
+- Wind Mode > Zephyr Mode - Chosen to give Bart's ability names a more dramatic flair.
+
+## Misc
+- Belta > Bertha - Yggdrasil gun turret. Reference to standard artillery codenames (Anton, Bertha, etc). Corrected original misspelling.
+- Duermod > Diarmuid - Sand-pirate Gears. Reference to Irish myth 'Diarmuid Ua Duibhne'. Corrected original misspelling.
+- Gungany > Gungnir - AKA Bart Missile. Reference to Odin's lance in Norse mythology. Corrected original misspelling.
+- Iltus > Iltis - Av destroyer. Reference to a German gunboat class. Corrected original misspelling.
+- Kief > Keh - Class of Geburah explosive. Possible reference to 'red storm' in the Mayan calendar. Corrected original misspelling.
+- Luveh > Löwe - Av destroyer. Reference to a real-world Norwegian destroyer commandeered by Germany in WWII. Corrected original misspelling.
+- N/A > Bofars - Small gun of the Kefeinzel. Parody of the Swedish weapons manufacturer Bofors. Missing in the original translation.
+- N/A > Meluru - Small gun of the Kefeinzel. Parody of the Italian weapons manufacturer Melara. Missing in the original translation.
 ***
-# Story changes:
+# Story changes
 
 - Liquid Sky is referred to by Jessie and Sigurd in the gunroom and by Maison after Shakhan.
 - The names of the Gazel Ministry are referenced by Karellen in their final scene.
 - All references to Chu-Chu are now pointers, which means that anything in the script with the name "Chu-Chu" will now load the nickname the player gave her.
 - The deaths of Bart's parents and Margie's parents has been changed from execution to suicide akin to Perfect Works.
 ***
-# Chapter names:
+# Chapter names
 
 - Girl in Forest > Encounter
 - Path to Aveh > Path to Av
@@ -145,4 +168,3 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Elemental item names have been replaced with the continent names akin to the Japanese version.
 - Sphar-Meld FMV now uses higher audio quality.
 - All instances of the Neo prefix in a name are hyphenated.
-***
