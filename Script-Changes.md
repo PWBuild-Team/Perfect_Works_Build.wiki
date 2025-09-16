@@ -51,7 +51,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Maison > Mason - Written as 'Mason' in Perfect Works. Changed to be a more common transliteration of the Japanese.
 - Martle > Myrtle - The dog from the Yggdrasil's engine room. Corrected the transliteration.
 - Miang > Myyah - Romanization of the name used in Perfect Works. Changed to use the Perfect Works name, preserving the intended effect when read backwards.
-- Moulten > Morten - a Lahan resident who Fei meets in Breidablik. Changed to a more likely transliteration.
+- Moulten > Morten - A Lahan resident who Fei meets in Breidablik. Changed to a more likely transliteration.
 - Mugwort > Tenpou - Reference to Zhu Bajie's original title in Journey to the West. Corrected the mistranslation of the original name.
 - Nikolai > Nikola - Possibly derived from Nikola Tesla, who created the radio remote control. Corrected the misspelling of the original name.
 - Rattan > Kenren - Reference to Sha Wujing's original title in Journey to the West. Corrected the mistranslation of the original name.
@@ -108,10 +108,10 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Gebler > Geburah - The fifth Sephirot of the kabbalistic Tree of Life. Corrected the misspelling of the original name.
 - Kadomony > Kadmoni - 'People of Kadmon'. Reference to Adam Kadmon, the first human. Corrected the misspelling of the original name.
 - Kahal > Qahal - Reference to a theocratic organization in ancient Israel. Changed to the more common transliteration.
-- M Plan > M Project. Updated to be consistent across the script.
+- M Plan > M Project - Updated to be consistent across the script.
 - Razael > Raziel - Angel in Jewish mysticism, who gave Adam secrets about the universe. Corrected the misspelling of the original name.
 - Reapers/Wels > Verus - Possible reference to the Latin term for 'truth'. Corrected the mistranslation of the original name, as per official localisation of the same term in Xenoblade Chronicles X.
-- Urobolus > Ouroboros - Greek term for tail-eating snake, and symbol of infinity. Corrected the misspelling of the original name.
+- Urobolus > Ouroboros - Greek term for tail-eating snake, a symbol of infinity. Corrected the misspelling of the original name.
 - Yabeh > Deus - Reference to the name considered for Deus early in development. Changed to Deus for consistency.
 
 ## Battle
