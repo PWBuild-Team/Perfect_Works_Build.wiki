@@ -74,7 +74,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Eagle Armor > Egil Armor - Reference to an Icelandic saga. Corrected the misspelling of the original name.
 - Eagle Blade > Egil Blade - See above.
 - Eagle Gunner > Egil Gunner - See above.
-- Edin = Edain - Reference to an Irish myth. Corrected the misspelling of the original name.
+- Edin > Edain - Reference to an Irish myth. Corrected the misspelling of the original name.
 - Harlute > Harut - Angel paired with Marut in the Quran. Corrected the misspelling of the original name.
 - Marlute > Marut - Angel paired with Harut in the Quran. Corrected the misspelling of the original name.
 - Miang's Gear > C1 Vierge - Changed to use the Perfect Works name.
