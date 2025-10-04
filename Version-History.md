@@ -1,5 +1,64 @@
 This page contains notes for the previous builds before the current minor release.
 
+# Version 0.7
+
+## Version 0.7.2:
+
+09/15/2025
+
+- The term Deathblows replaces Skills in the menu.
+- Weaken no longer lowers the user's attack.
+- New Game is now spaced with all patches.
+- Normal mode is now the default option for the Battle Arena in the patcher.
+- Miang's Gear is now called C1 Vierge.
+- Outdated files when merging the script and items/character rebalance patches have been modified.
+- The patcher now ensures that gameplay and arena changes cannot be ticked alongside story mode.
+- Story mode and script merge no longer uses unmerged script files.
+- Yggdrasil medical bay have now been updated in disc 2.
+
+## Version 0.7.1:
+
+08/31/2025
+
+- Ground Deathblow bug where damage to gears is ignored has been fixed.
+- Wither underflow bug has been fixed.
+- Freeze that occurs when a character buffed by Koga is targetted has been fixed.
+- All tools and their associated files have been moved to a separate directory.
+- Minor corrections have been made to the opening movie subtitles.
+- Exp and gold patches no longer overwrite monster changes.
+- Script changes up to Raziel's Tree have been completed.
+
+
+## Version 0.7.0:
+
+08/17/2025
+
+- Gear Deathblows have been buffed and granted effects. Details are in the wiki.
+- Softsubs are now supported.
+- E Circuits have been named Eth Circuits.
+- Shakhan's speech has been reverted back to using <New> tags so the player can advance at their own will.
+- Weaken and Wither Deathblows now function correctly.
+- Sky Attack now adds Wind to attacks as intended as opposed to inflicting an Earth weakness.
+- Ukigumo and Amaoto now boost attack as intended.
+- HP Drives no longer boost EP and increase HP by 25 rather than 4.
+- Deathblow effects are now more likely to trigger.
+- Heimdall's Sazanami has been nerfed. Details are in the wiki.
+- The fight against Alpha Weltall at Raziel's Tree has been nerfed. Details are in the wiki.
+- Booster now works as intended.
+- Weltall 2 and Type 1 Vierge no longer have hyphens.
+- Everything up to entering Mahanon has been updated.
+- Escape Ignis' chapter name has been fixed.
+- It is clearer in specific battles who the speaker is.
+- 1.5x experience and 1.5x gold are now separate features.
+- The name "Aerods" has been changed to "AERODs".
+- Throne and Seraphita's dialogue in battle no longer identifies them as the enemy text box already specifies who is speaking.
+- Deathscythe is now one word.
+- Elly's damage drop text has been changed to sound less misleading.
+- Deathblow names have been restored through a fake VWF.
+- Billy's guns have been reformatted in the menu to match the script.
+- Jessie has been renamed to Jesse.
+- Maison has been renamed to Mason.
+
 # Version 0.6
 
 ## Version 0.6.3:
