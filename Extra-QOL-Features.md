@@ -6,9 +6,7 @@ Throughout the game, encounter rates have been lowered. For many players, this h
 ***
 # Exp/gold:
 
-- All exp/gold rates have been increased by 50%.
-
-As a way of compensating for lower encounter rates, money and experience have been increased by 50% in this patch to keep the game from spiking in difficulty.
+As a way of compensating for lower encounter rates, money and experience can be increased to keep the game from spiking in difficulty. Rates can be increased by either 50% or 100%. If the half encounter rate patch is used, 2x experience and gold is recommended to avoid grind.
 ***
 # Fast text:
 
