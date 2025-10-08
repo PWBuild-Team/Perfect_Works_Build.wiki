@@ -120,6 +120,9 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Water Mode > Torrent Mode - Chosen to give Bart's ability names a more dramatic flair.
 - Wind Mode > Zephyr Mode - Chosen to give Bart's ability names a more dramatic flair.
 
+## Weapons
+- Yamoto Sword > Yamato Sword - Japanese term for "great" and "harmony". Corrected the misspelling of the original name.
+
 ## Misc
 - Belta > Bertha - Yggdrasil gun turret. Reference to standard artillery codenames (Anton, Bertha, etc). Corrected original misspelling.
 - Duermod > Diarmuid - Sand-pirate Gears. Reference to Irish myth 'Diarmuid Ua Duibhne'. Corrected original misspelling.
