@@ -7,14 +7,14 @@ _Dialogue portraits vs menu portraits, without patch_
 
 It's possible that the developers noted the variation from the native aspect ratio when the game was displayed on TVs, and tried to find a compromise that would look best on the majority of home equipment of the time.
 
-This option in the patch will correct all character portraits when running the game at its native aspect ratio, and bring them into line with the proportions seen in the menu.
+The "Resized portraits" option in the patch will correct all character portraits when running the game at its native aspect ratio, and bring them into line with the proportions seen in the menu.
 
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/portraits_patched.png" height="537" width="263"></a><br/>
 _Dialogue portraits vs menu portraits, with patch_
 
 __NOTE:__ If your emulator or scaler is stretching the game's overall aspect ratio to 4:3, there is probably no need to apply this fix on top of that - see what looks the most natural on your setup - but be aware that in 4:3 the menu portraits look slightly off (stretched vertically), and so will many other visual elements throughout the game. If you are running the Perfect ART Works pack or other texture replacement that already improves the portraits, do not select this option.
 
-This patch also fixes minor transparency issues in some portraits (the most well known being adult Emeralda's eyebrow), and replaces Roni Fatima's "recoloured Sigurd" portrait with his unique design from Perfect Works.
+This patch includes fixes for the minor transparency issues in some portraits (the most well known being adult Emeralda's eyebrow).
 
 # How do I know if I'm playing the game at its native aspect ratio?
 
@@ -23,4 +23,8 @@ To check the aspect ratio of the game, trigger a battle while in the Gears. When
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/battle_43.jpg" align="centre" height="197" width="263"></a>
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/battle_SAR.jpg" align="centre" height="197" width="290"></a>
 
-The portraits patch exists to complement this aspect ratio, which is approximately 3:2. ePSXe will show the game with these proportions by default when you use its "ePSXe core GPU". Other emulators will vary. 
+The portraits patch exists to complement this aspect ratio, which is approximately 3:2. ePSXe will show the game with these proportions by default when you use its "ePSXe core GPU". Other emulators will vary.
+
+# PW Roni option
+
+Selecting this option will replace Roni Fatima's "recoloured Sigurd" portrait with his more unique design from Perfect Works. The portrait will be sized according to whether the "Resized portraits" option is also selected or not.
