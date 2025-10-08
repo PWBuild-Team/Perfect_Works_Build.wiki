@@ -2,6 +2,20 @@ This page contains an archive of links for previous builds and patchers for the 
 
 # Builds:
 
+## Version 0.7:
+
+### Version 0.7.2:
+
+- https://github.com/NoharOSP/Perfect_Works_Build/releases/tag/0.7.2
+
+### Version 0.7.1:
+
+- https://github.com/NoharOSP/Perfect_Works_Build/releases/tag/0.7.1
+
+### Version 0.7.0:
+
+- https://github.com/NoharOSP/Perfect_Works_Build/releases/tag/0.7.0
+
 ## Version 0.6:
 
 ### Version 0.6.3:
