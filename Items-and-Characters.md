@@ -477,6 +477,8 @@ But Graviton Gun is way too costly in spite of this. By end-game you’ll only b
 - Meteor Press/Iron Storm: 100% Slow
 - Maria Beat: 100% Weaken
 
+- Grav. Cannon: Power 40 to 80
+
 # Mechanical changes:
 - Defend now boosts AP.
 - Wither effect has been added which lowers defence by 10.
