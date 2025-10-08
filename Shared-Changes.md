@@ -7,3 +7,4 @@ This page highlights changes the patcher makes to the ROM regardless of what pat
 * Myyah-Elly now has her portrait when explaining the Deus system, as was the case in the Japanese version.
 * Rue Coen's grunts now use regular dialogue windows.
 * New Game is no longer one word in the title screen.
+* Skills are now referred to as Deathblows in the menu.
