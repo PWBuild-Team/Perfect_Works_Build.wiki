@@ -10,7 +10,7 @@ As a way of compensating for lower encounter rates, money and experience can be 
 ***
 # Fast text:
 
-Old_script is for versions of the ROM where the script patch hasn't been applied. New_script is for versions of the ROM where the script patch has been applied. Both versions contain modified versions of specific scenes where the text scrolls too quickly.
+Select this option to make all character dialogues etc render at a dramatically faster rate. Specific scenes where the text would scroll too quickly with this setting have also been modified to compensate. __NOTE:__ There are many lines of dialogue that are automatically closed by the game's script, and this option leaves very little time to read them, so it's generally not recommended if your aim is to enjoy every detail of the story.
 
 Scenes with which had the potential to crash the game with FFMaster's version of the patch if you mashed through them have been worked around through modifying the text speed so that it is not fast enough to crash the game even when button mashing.
 
