@@ -191,6 +191,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Elemental Ether ammo is now available at Tamuz, Yggdrasil 2, and Yggdrasil 3.
 - Hob-meat now heals for 300 HP over 100 HP, as stated by its description. 
 - Hob-jerky now heals for 500 HP over 150 HP, as stated by its description. 
+- Zetasols are not available Av, Kislev and Nisan shops, but can now be purchased at Lahan, Stalactite Cave, Av-Kislev Mountains, Merkabah and Deus.
 ***
 # Removed items:
 - A Circuit
