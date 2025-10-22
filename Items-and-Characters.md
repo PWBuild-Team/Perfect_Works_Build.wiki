@@ -179,7 +179,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - V18-2000 is now V18-2500.
 - V15-2000 is now V15-3000.
 - All of Elly's elemental rods cost 2600.
-- Maison now sells Tragedienne and Comedienne.
+- Maison, Tamuz and the Anima Dungeons now sell Tragedienne and Comedienne.
 - Big Joe now sells Panalphasols.
 - Solaris now sells Zetasol DX.
 - Johnny now sells Sigmasols and all DX items.
