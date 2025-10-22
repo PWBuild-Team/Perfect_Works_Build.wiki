@@ -182,9 +182,8 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Maison, Tamuz and the Anima Dungeons now sell Tragedienne and Comedienne.
 - Big Joe now sells Panalphasols.
 - Solaris now sells Zetasol DX.
-- Johnny now sells Sigmasols and all DX items.
+- Anima Dungeons now sell Sigmasols and all DX items.
 - Nisan now sells Nisan Bizfruit.
-- Hammer now sells Elemental Star items.
 - HP Drives increase by 25.
 - EP Drives increase by 10.
 - All other drives increase by 5.
