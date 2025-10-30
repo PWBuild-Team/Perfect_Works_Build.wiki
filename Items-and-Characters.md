@@ -133,7 +133,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Magic Guard and Engine Guard cost 750. They are sold at Av, Nisan and Kislev.
 - E Circuits are now called Eth Circuits.
 - Beam Jammer are now dropped by Swordsmen.
-- B Circuit is now called GHeater. It is sold at the Snowfield Hideout. Costs 250.
+- B Circuit is now called GHeater, which replaces the unused Ballast. It is sold at the Snowfield Hideout. Costs 250.
 
 # New items:
 
@@ -148,20 +148,20 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - SPD Drive: Increases Agility by 1. Available to buy in Big Joe's shop.
 - Combo Drive: Increases deathblow learning rate by 2. Available to buy in Big Joe's shop. Dropped by Wiseman and Griffons.
 - Omni Drive: Increases ATK/DEF/ETH/EDF by 3. Available to buy in Big Joe's shop. Dropped by Id.
-- SpellAmp: Ether Up in a gear. Sold at Tamuz and Snowfield Hideout. Costs 2000. Weighs 240.
-- Ether Shield: EthDef Up in a gear. Sold at the Yggdrasil after Arc-en-ciel and Snowfield Hideout. Costs 1500. Weighs 240.
-- ShockSprings: EV Up in a gear. Sold at Shevat and Snowfield Hideout. Costs 3000. Weighs 240.
+- The unused G Circuit has been replaced with SpellAmp, which performs Ether Up in a gear. Sold at Tamuz and Snowfield Hideout. Costs 2000. Weighs 240.
+- The unused A Circuit+1 has been replaced with Ether Shield, which performs EthDef Up in a gear. Sold at the Yggdrasil after Arc-en-ciel and Snowfield Hideout. Costs 1500. Weighs 240.
+- The unused B Circuit+1 has been replaced with ShockSprings, which performs EV Up in a gear. Sold at Shevat and Snowfield Hideout. Costs 3000. Weighs 240.
 - AutoAim Cam: ACC Up in a gear. Sold in most shops outside of Hammer's. Costs 500. Weighs 240.
-- Overclocker: PWR Up in a gear. Sold in Shevat and the Anima Dungeons. Costs 3000. Weighs 240.
-- AutoBooster: Automatic booster. Reduces fuel on the ground as well. Weighs 360. Costs 15000G. Sold at the Yggdrasil after Arc-en-ciel.
-- TurboEngine: Automatic booster which uses 25% less fuel. Reduces fuel on the ground as well. Weighs 420. Costs 25000G. Sold at the Anima Dungeons.
-- SubGenerator: Booster consumption lowered by 25% less fuel. Weighs 40. Costs 5000G. Sold at Kislev.
-- SuperGenerator: Booster consumption lowered by 50% less fuel. Weighs 60. Costs 10000G. Sold at Shevat.
-- HyperGenerator: Booster consumption lowered by 100% less fuel. Weighs 120. Costs 15000G. Sold at the Snowfield Hideout.
+- The unused G Circuit+1 has been replaced with Overclocker, which performs PWR Up in a gear. Sold in Shevat and the Anima Dungeons. Costs 3000. Weighs 240.
+- A Circuit has been replaced with AutoBooster, an automatic booster. Reduces fuel on the ground as well. Weighs 360. Costs 15000G. Sold at the Yggdrasil after Arc-en-ciel.
+- B Circuit has been replaced with TurboEngine, an automatic booster which uses 25% less fuel. Reduces fuel on the ground as well. Weighs 420. Costs 25000G. Sold at the Anima Dungeons.
+- C Circuit +1 has been replaced by SubGenerator, which reduces booster consumption by 25% less fuel. Weighs 40. Costs 5000G. Sold at Kislev.
+- The unused F Circuit has been replaced by SuperGenerator, which reduces booster consumption by 50% less fuel. Weighs 60. Costs 10000G. Sold at Shevat.
+- The unused E Circuit+1 has been replaced by HyperGenerator, which reduces booster consumption lowered by 100% less fuel. Weighs 120. Costs 15000G. Sold at the Snowfield Hideout.
 - Deathblower X: Allows all X Deathblows to be used. Sold at Big Joe's shop. Costs 40000G
 - C Circuit has been replaced with A/C DX, which boosts Agility by 4 in the desert. Sold at Bart's Lair and Av.
 - D Circuit has been replaced with O2 DX, which boosts Agility by 4 in the water. Sold at Tamuz near the end of disc 1.
-- Element Coat: Element resist up. Sold in Shevat. Costs 3000. Weighs 240.
+- The unused D Circuit +1 has been replaced with Element Coat, which performs element resist up. Sold in Shevat. Costs 3000. Weighs 240.
 - Lt's Badge: Elly exclusive. Same effect as Ether Doubler. Initial equip on Elly.
 - Mariel's Ring: Bart exclusive. Agility + 1 and innate Fire Ring effect. Dropped by Shakhan.
 
