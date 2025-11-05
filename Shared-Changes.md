@@ -5,6 +5,7 @@ This page highlights changes the patcher makes to the ROM regardless of what pat
 * Dan's portrait is no longer missing in a text box during his final scene.
 * Text boxes in the Ethos data bank sequence no longer overlap.
 * Myyah-Elly now has her portrait when explaining the Deus system, as was the case in the Japanese version.
-* Rue Coen's grunts now use regular dialogue windows.
+* Rue Cohen and her grunts now have regular dialogue windows at the end of Fei's battling sign-up scene.
 * New Game is no longer one word in the title screen.
 * Skills are now referred to as Deathblows in the menu.
+* Maria's portrait now appears when talking to her outside Zephyr's throne room.
