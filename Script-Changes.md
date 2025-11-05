@@ -62,6 +62,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Taura > Torah - First five books of the Hebrew bible. Corrected the misspelling of the original name.
 - Tolone > Throne - Derived from Thrones, the third highest angelic order to Seraphim and Cherubim in Christianity. Corrected the misspelling of the original name.
 - Vance > Franz - Reversed the name swap done with Vance and Franz.
+- Vanderkaum > Vanderkam - Corrected the misspelling of the original name.
 
 ## Player Gears
 - Heimdal > Heimdall - Son of Odin who watches for invaders. Corrected the misspelling of the original name.
@@ -80,6 +81,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Miang's Gear > C1 Vierge - Changed to use the Perfect Works name.
 - Opiomorph > Ophiomorphous - Serpent in Gnostic lore according to a A Dictionary of Angels. Corrected the misspelling of the original name.
 - Schpariel > Spirale - German for 'spiral'. Corrected the misspelling of the original name.
+- Seraph > Aeon - Gnostic emanations of God. Changed to use the original reference.
 - Skyghene > Skyscreech - The Japanese name used an onomatopoeia which was translated as 'ghene'. Changed to use a more appropriate localisation.
 - Sufal	> Sphar - Used by the Italian translation of Perfect Works. Sanskrit term meaning 'to spread'. The original script likely used the term 'Sephardi', though referring to the game's mutants as 'Jews from Spain' had unfortunate connotations.
 - Sufal Mass > Sphar-Meld - Chosen as it conveyed the meaning of the Japanese term better.
