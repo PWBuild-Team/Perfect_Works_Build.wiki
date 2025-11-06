@@ -9,3 +9,4 @@ This page highlights changes the patcher makes to the ROM regardless of what pat
 * New Game is no longer one word in the title screen.
 * Skills are now referred to as Deathblows in the menu.
 * Maria's portrait now appears when talking to her outside Zephyr's throne room.
+* A camera glitch during the fade-in of the Roni/Lacan campfire scene has been fixed.
