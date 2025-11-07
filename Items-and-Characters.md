@@ -34,9 +34,9 @@ To work around limited text space and a lack of descriptions for Deathblows, ico
 - Queen's Rod: +18 to +24. Now inflicts resist down.
 - Dynamite Rod: +20 to +32.
 - Dark Rod: +22 to +34.
-- Chaos Rod: +24 to +31.
+- Chaos Rod: +24 to +31. Now available in stores.
 - Psycho Rod: +28 to +36.
-- Skull Rod: +38 to +40.
+- Skull Rod: +38 to +40. Now available in stores.
 
 ## Bart:
 - WhippaSnappa: +6 to +8.
@@ -65,6 +65,8 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Ether Doubler: Can be purchased at Shevat and Yggdrasil III (Disc 2)
 - Slayer Robe: Can be purchased at Yggdrasil III (Disc 2)
 - Bart Jr Doll: Sets crit rate to 100% rather than 60%.
+- Elemental Rings: Cost 2000 over 2500.
+- Holy Pendant: Cost 5000 over 8000.
 
 # Gear equipment changes:
 
@@ -134,13 +136,14 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - E Circuits are now called Eth Circuits.
 - Beam Jammer are now dropped by Swordsmen.
 - B Circuit is now called GHeater, which replaces the unused Ballast. It is sold at the Snowfield Hideout. Costs 250.
+- Elemental stones can now be purchased. Cost 500 over 6000.
 
 # New items:
 
 - Cross: Fei exclusive. +2 Attack/Ether. Same effect as Holy Pendant. Initial equip on Fei.
-- NisanCross: Fei exclusive. +10 Attack/Ether. Same effect as Holy Pendant. Dropped by Ophiomorphous
-- CCracka GWhip: +90 Attack and Inflicts Slow on hit. Available to buy at Tammuz after Gate 2
-- Lasher GWhip: +75 Attack and Inflicts Fuel Leak on hit. Available to buy in Nisan after Gate 1
+- NisanCross: Fei exclusive. +10 Attack/Ether. Same effect as Holy Pendant. Dropped by Ophiomorphous.
+- CCracka GWhip: +40 Attack and Inflicts Slow on hit. Available to buy at Tammuz.
+- DAdder GWhip: +175 Attack and Inflicts Stop on hit. Available to buy in Big Joe's shop.
 - Citan Jr Doll: Increases speed by 2. Available to buy in the Yggdrasil III in Disc 2 for 60000.
 - Rico Jr Doll: Increases attack by 32. Available to buy in the Yggdrasil III in Disc 2 for 60000.
 - Maria Jr Doll: Increases EtherDef by 40. Available to buy in the Yggdrasil III in Disc 2 for 60000.
@@ -153,8 +156,8 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - The unused B Circuit+1 has been replaced with ShockSprings, which performs EV Up in a gear. Sold at Shevat and Snowfield Hideout. Costs 3000. Weighs 240.
 - AutoAim Cam: ACC Up in a gear. Sold in most shops outside of Hammer's. Costs 500. Weighs 240.
 - The unused G Circuit+1 has been replaced with Overclocker, which performs PWR Up in a gear. Sold in Shevat and the Anima Dungeons. Costs 3000. Weighs 240.
-- A Circuit has been replaced with AutoBooster, an automatic booster. Reduces fuel on the ground as well. Weighs 360. Costs 15000G. Sold at the Yggdrasil after Arc-en-ciel.
-- B Circuit has been replaced with TurboEngine, an automatic booster which uses 25% less fuel. Reduces fuel on the ground as well. Weighs 420. Costs 25000G. Sold at the Anima Dungeons.
+- A Circuit has been replaced with AutoBooster, an automatic booster. Reduces fuel on the ground as well. Weighs 360. Costs 15000G. Temporarily unavailable until the fuel bug has been resolved.
+- B Circuit has been replaced with TurboEngine, an automatic booster which uses 25% less fuel. Reduces fuel on the ground as well. Weighs 420. Costs 25000G. Temporarily unavailable until the fuel bug has been resolved.
 - C Circuit +1 has been replaced by SubGenerator, which reduces booster consumption by 25% less fuel. Weighs 40. Costs 5000G. Sold at Kislev.
 - The unused F Circuit has been replaced by SuperGenerator, which reduces booster consumption by 50% less fuel. Weighs 60. Costs 10000G. Sold at Shevat.
 - The unused E Circuit+1 has been replaced by HyperGenerator, which reduces booster consumption lowered by 100% less fuel. Weighs 120. Costs 15000G. Sold at the Snowfield Hideout.
@@ -195,6 +198,433 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 # Removed items:
 - A Circuit
 - C Circuit+
+***
+# Shop changes:
+## Lahan, Stalactite Cave
+### Items
+- Added Zetasol
+
+## Dazil
+### Items
+- Added Omegasol
+
+### Gear
+- Removed C Circuit
+- Added Deathblower1
+
+## Yggdrasil/Maison
+### Items
+- Added Tragedine
+- Added Comedine
+
+### Gear
+- Removed C Circuit
+- Added A/C
+- Added Magic Guard
+
+## Bart's Lair
+### Items
+- Added Tragedine
+- Added Comedine
+
+### Gear
+- Added Magic Guard
+- Added A/C
+
+## Av
+### Items
+- Added Aquasol S
+- Removed Zetasol
+
+### Armour
+- Added Stamina Ring
+- Added Guardian Ring
+
+### Gear
+- Added Magic Guard
+- Added A/C
+
+## Nisan
+### Items
+- Added Nisan Bizfruit
+- Removed Zetasol
+
+### Gear
+- Removed C Circuit
+- Added A/C
+- Added Magic Guard
+
+## Av-Kislev Mountains 
+### Items
+- Added Zetasol
+
+### Gear
+- Removed C Circuit
+- Added A/C
+- Added Magic Guard
+
+## Kislev
+### Items
+- Added Zetasol
+
+### Armour
+- Added Power Ring
+- Added Stamina Ring
+- Added Speed Ring
+
+## Kislev (after Hecht)
+### Items
+- Added Rosesol S
+
+### Armour
+- Added Holy Pendant
+- Added Life Stone
+- Added Ether Doubler
+
+## Kislev Gear Dock, Goliath Factory
+### Gear
+- Added Magic Guard
+- Added Engine Guard
+- Added SubGenerator
+- Added Magnetic Coat
+- Added Ar Repairer
+- Added Wind Stone
+- Added Earth Stone
+- Added Fire Stone
+- Added Water Stone
+
+
+## Tamuz
+### Items
+- Added Tragedine
+- Added Comedine
+- Added ElementAero
+- Added ElementTerra
+- Added ElementPyro
+- Added ElementHydro
+
+### Weapons
+- Added EthWind Ammo
+- Added EthEarth Ammo
+- Added EthFire Ammo
+- Added EthWater Ammo
+
+### Armour
+- Added Ether Reversa
+- Added Holy Pendant
+- Added Life Stone
+- Added Ether Doubler
+
+### Gear
+- Removed A Circuit
+- Removed D Circuit
+- Added CCracka GWhip
+- Added Body Guard
+- Added O2
+- Added A Charger
+- Added SubGenerator
+- Added Magnetic Coat
+- Added Wind Stone
+- Added Earth Stone
+- Added Fire Stone
+- Added Water Stone
+
+## Yggdrasil 2/Maison
+### Items
+- Added Tragedine
+- Added Comedine
+
+### Weapons
+- Added EthWind Ammo
+- Added EthEarth Ammo
+- Added EthFire Ammo
+- Added EthWater Ammo
+
+### Armour
+- Added Ether Reversa
+- Added Holy Pendant
+- Added Life Stone
+- Added Ether Doubler
+
+### Gear
+- Removed A Circuit
+- Removed D Circuit
+- Added Body Guard
+- Added A Charger
+- Added Extra Ar +4
+- Added Lite Ar +1
+- Added SubGenerator
+
+
+## Shevat/Chu-chu, Nisan 2
+### Items
+- Removed Alphasol
+- Removed Sigmasol
+- Removed Rosesol
+- Added Tragedine
+- Added Comedine
+- Added Igissol
+- Added Aegissol
+- Added Samson's Hair
+
+### Weapons
+- Added B&J M10S Ammo
+- Added B&J M686A Ammo
+- Added B&J M686S Ammo
+- Added Shot G60 Ammo
+
+### Armour
+- Added Ether Maxer
+- Added Ether Reversa
+- Added Ether Doubler
+- Added Life Stone
+- Added Wind Ring
+- Added Earth Ring
+- Added Fire Ring
+- Added Water Ring
+
+### Gear
+- Removed Pilot Shield
+- Added G-M10A Ammo
+- Added G-M10S Ammo
+- Added G-M686A Ammo
+- Added G-M686S Ammo
+- Added G-GG040 Ammo
+- Added G-GG060 Ammo
+- Added ShockSprings
+- Added Element Coat
+- Added Extra Ar +5
+- Added Ether Shield
+- Added A Charger
+- Added- Added Wind Stone
+- Added Earth Stone
+- Added Fire Stone
+- Added Water Stone
+
+
+## Yggdrasil 3/Maison
+### Items
+- Added Tragedine
+- Added Comedine
+
+### Weapons
+- Added EthWind Ammo
+- Added EthEarth Ammo
+- Added EthFire Ammo
+- Added EthWater Ammo
+
+## Tamuz Loading Bay (after gate 2)
+### Gear
+- Replaced Chaos RodG with Smoke RodG
+- Removed Tank Guard
+- Removed Ar Repairer
+- Removed Lens Cover
+- Removed Engine Guard
+- Removed Motion Guard
+- Added O2 DX
+- Added Deathblower1
+- Added Deathblower2
+- Added Extra Ar +6
+- Added S Charger
+- Added Spell Amp
+- Added Element Coat
+- Added SuperGenerator
+- Added Overclocker
+- Added ShockSprings
+- Added Veil Doubler
+- Added Lite Ar+2
+- Added Frame HP70
+
+
+## Solaris 2nd Class, Solaris 3rd Class (Hammer)
+### Items
+- Removed Aquasol S
+- Removed Rosesol
+- Removed Rosesol 
+- Added Zetasol DX
+- Added Tragedine
+- Added Comedine
+- Added Igissol
+- Added Aegissol
+
+### Weapons
+- Added Chaos Rod
+- Added EthWind Ammo
+- Added EthEarth Ammo
+- Added EthFire Ammo
+- Added EthWater Ammo
+
+### Armour
+- Added Ether Maxer
+- Added Ether Reversa
+- Added Ether Stone
+- Added AntiEthStone
+- Added Ether Doubler
+- Added Life Stone
+- Added Power Ring
+- Added Stamina Ring
+- Added Speed Ring
+- Added Guardian Ring
+- Added Body Mind
+- Added Mind Guard
+
+
+## Anima Dungeon 1 & 2
+### Items
+- Removed Aquasol
+- Removed Aquasol S
+- Removed Rosesol 
+- Removed Rosesol S
+- Added Sigmasol
+- Added Zetasol DX
+- Added Tragedine
+- Added Comedine
+- Added Alphasol
+- Added Physimentsol
+- Added ElementAero
+- Added ElementTerra
+- Added ElementPyro
+- Added ElementHydro
+
+### Weapons
+- Removed Godson Ammo
+- Added Skull Rod
+- Added Matchlock
+- Added EthWind Ammo
+- Added EthEarth Ammo
+- Added EthFire Ammo
+- Added EthWater Ammo
+
+### Armour
+- Added EtherStoneLg
+- Added AntiEtherRockL
+- Added Ether Doubler
+- Added Life Stone
+- Added Wind Ring
+- Added Earth Ring
+- Added Fire Ring
+- Added Water Ring
+- Added Ether Maxer
+- Added Ether Reversa
+- Added Black Leather
+- Added Black Helmet
+- Added Starlight
+- Added King’s Helmet
+
+### Gear
+- Replaced Lite Ar+3 with Lite Ar+2
+- Removed A Charger
+- Added Chaos RodG
+- Added Power Magic
+- Added GNRS20
+- Added X Charger
+- Added Overclocker
+- Added Element Coat
+- Added Veil Doubler
+- Added Gold Plate
+
+
+## Merkabah
+### Items
+- Added Zetasol
+
+### Gear
+- Replaced Extra Ar DX with Extra Ar+7
+- Replaced WELT 21200 with 25400
+- Replaced HEIM 19000 with 23000
+- Replaced STIE 16500 with 25000
+- Replaced STIE 20000 with 30000
+- Replaced RX Metal 60 with RX Metal 80
+- Added Power Magic
+- Added Deathblower1
+- Added Deathblower2
+- Added Deathblower3
+- Added S Charger
+- Added X Charger
+- Added Z Charger
+- Added GNRS20
+- Added Overclocker
+
+## Snowfield Hideout
+### Items
+- Removed Aquasol S
+- Removed Rosesol
+- Removed Rosesol 
+- Added Zetasol DX
+- Added Tragedine
+- Added Comedine
+- Added Igissol
+- Added Aegissol
+
+### Weapons
+- Added EthWind Ammo
+- Added EthEarth Ammo
+- Added EthFire Ammo
+- Added EthWater Ammo
+
+### Armour
+- Added Ether Doubler
+- Added Slayer Robe
+- Added Citan Jr Doll
+- Added Rico Jr Doll
+- Added Maria Jr Doll
+- Added Margie Jr Doll
+- Added Life Stone
+- Added Holy Pendant
+- Added Wind Ring
+- Added Earth Ring
+- Added Fire Ring
+- Added Water Ring
+- Added Ether Maxer
+- Added Golden Vest
+- Added Golden Hood
+
+### Gear
+- Replaced Extra Ar+7 with Extra Ar DX
+- Replaced RX Metal 70 with RX Metal 90
+- Removed S Charger
+- Added Spell Amp
+- Added Ether Shield
+- Added ShockSprings
+- Added HyperGenerator
+- Added RX Metal 80
+- Added Overclocker
+- Added Element Coat
+- Added Veil Doubler
+- Added Angel Ar
+
+
+## Lighthouse
+### Items
+- Added SPD Drive
+- Added Combo Drive
+- Added Omni Drive
+- Added Panalphasol
+
+### Gear
+- Added DAdder GWhip
+- Added Deathblower1
+- Added Deathblower2
+- Added Deathblower3
+- Added Dreathblower X
+- Added Angel Ar+1
+
+## Deus
+### Items
+- Added Zetasol
+
+### Gear
+- Replaced Y60 with V80
+- Replaced X70 with Z90
+- Replaced RX Metal 70 with RX Metal 90
+- Removed B Circuit
+- Added Z Charger
+- Added Spell Amp
+- Added Overclocker
+- Added Pilot Shield
+- Added Tank Guard
+- Added Body Guard
+
 ***
 # Monster drops:
 
@@ -394,7 +824,7 @@ Goddess Eyes now raises Ether as part of the theme of reworking defensive buffs.
 - Holy Climb: Uses the Ether stat
 - Holy Soul: 100% Armor loss
 
-- TurboEngine is now his initial equipment over B Circuit.
+- Eth Circuit is now his initial equipment over B Circuit.
 - Jessie Cannon: Fuel cost: 500 to 400 (El Renmazuo)
 
 Fuel for El Renmazuo's attacks and deathblows have been reduced by 50%.
