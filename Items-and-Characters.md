@@ -83,9 +83,9 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Frame HP50 now weighs 225.
 - Frame HP70 now weighs 248.
 - Frame HP90 now weighs 275.
-- Deathblower1 now weighs 100 and provides a 5% attack boost. Sold at Dazil, late disc 1 Tamuz, Merkabah and Big Joe.
-- Deathblower2 now weighs 200 and provides a 10% attack boost. Sold at late disc 1 Tamuz, Merkabah and Big Joe.
-- Deathblower3 now weighs 300 and provides a 15% attack boost. Sold at Merkabah and Big Joe.
+- Deathblower1 now weighs 100 and provides a 5% attack boost.
+- Deathblower2 now weighs 200 and provides a 10% attack boost.
+- Deathblower3 now weighs 300 and provides a 15% attack boost.
 - Simp Circuit now weighs 140 and boosts Resp by 15.
 - Resp Circuit now weighs 140.
 - Def Circuit now weighs 100.
@@ -119,52 +119,50 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Extra Ar2 now boosts Def by 35. Weighs 50.
 - Extra Ar3 now boosts Def by 50. Weighs 100.
 - Extra Ar4 now boosts Def by 75. Weighs 160.
-- Extra Ar5 now boosts Def by 100. Weighs 230. It is sold at Shevat.
-- Extra Ar6 now boosts Def by 200. Weighs 310. It is sold at Tamuz in late disc 1.
+- Extra Ar5 now boosts Def by 100. Weighs 230.
+- Extra Ar6 now boosts Def by 200. Weighs 310.
 - Extra Ar7 now boosts Def by 400. Weighs 400.
 - Extra Ar DX now boosts Def by 800. Weighs 500.
 - All chargers can now be purchased in Merkabah.
-- S Chargers are now sold at Tamuz in late disc 1.
-- O2 Cylinders are now sold at Tamuz. Costs 250.
-- A Chargers are now sold at Tamuz.
-- A/C is now sold at Av and the Yggdrasil. Costs 250.
-- GNRS20 now weighs 240 and is sold at the Anima Dungeons.
+- O2 Cylinders now cost 250.
+- A/C now cost 250.
+- GNRS20 now weighs 240.
 - GNRS50 now weighs 480.
-- X Chargers are now sold at the Anima Dungeons. They also have a 10% drop chance from the second Wyrm variant.
-- Beam Coat now weighs 80. It is sold by Hammer.
-- Magic Guard and Engine Guard cost 750. They are sold at Av, Nisan and Kislev.
+- X Chargers have a 10% drop chance from the second Wyrm variant.
+- Beam Coat now weighs 80.
+- Magic Guard and Engine Guard cost 750.
 - E Circuits are now called Eth Circuits.
 - Beam Jammer are now dropped by Swordsmen.
-- B Circuit is now called GHeater, which replaces the unused Ballast. It is sold at the Snowfield Hideout. Costs 250.
+- B Circuit is now called GHeater, which replaces the unused Ballast. Costs 250.
 - Elemental stones can now be purchased. Cost 500 over 6000.
 
 # New items:
 
 - Cross: Fei exclusive. +2 Attack/Ether. Same effect as Holy Pendant. Initial equip on Fei.
 - NisanCross: Fei exclusive. +10 Attack/Ether. Same effect as Holy Pendant. Dropped by Ophiomorphous.
-- CCracka GWhip: +40 Attack and Inflicts Slow on hit. Available to buy at Tammuz.
-- DAdder GWhip: +175 Attack and Inflicts Stop on hit. Available to buy in Big Joe's shop.
-- Citan Jr Doll: Increases speed by 2. Available to buy in the Yggdrasil III in Disc 2 for 60000.
-- Rico Jr Doll: Increases attack by 32. Available to buy in the Yggdrasil III in Disc 2 for 60000.
-- Maria Jr Doll: Increases EtherDef by 40. Available to buy in the Yggdrasil III in Disc 2 for 60000.
-- Margie Jr Doll: LifeStone and +5 to Eth/Edef. Available to buy in the Yggdrasil III in Disc 2 for 60000.
-- SPD Drive: Increases Agility by 1. Available to buy in Big Joe's shop.
-- Combo Drive: Increases deathblow learning rate by 2. Available to buy in Big Joe's shop. Dropped by Wiseman and Griffons.
-- Omni Drive: Increases ATK/DEF/ETH/EDF by 3. Available to buy in Big Joe's shop. Dropped by Id.
-- The unused G Circuit has been replaced with SpellAmp, which performs Ether Up in a gear. Sold at Tamuz and Snowfield Hideout. Costs 2000. Weighs 240.
-- The unused A Circuit+1 has been replaced with Ether Shield, which performs EthDef Up in a gear. Sold at the Yggdrasil after Arc-en-ciel and Snowfield Hideout. Costs 1500. Weighs 240.
-- The unused B Circuit+1 has been replaced with ShockSprings, which performs EV Up in a gear. Sold at Shevat and Snowfield Hideout. Costs 3000. Weighs 240.
-- AutoAim Cam: ACC Up in a gear. Sold in most shops outside of Hammer's. Costs 500. Weighs 240.
-- The unused G Circuit+1 has been replaced with Overclocker, which performs PWR Up in a gear. Sold in Shevat and the Anima Dungeons. Costs 3000. Weighs 240.
+- CCracka GWhip: +40 Attack and Inflicts Slow on hit. 
+- DAdder GWhip: +175 Attack and Inflicts Stop on hit. 
+- Citan Jr Doll: Increases speed by 2. Costs 60000.
+- Rico Jr Doll: Increases attack by 32. Costs 60000.
+- Maria Jr Doll: Increases EtherDef by 40. Costs 60000.
+- Margie Jr Doll: LifeStone and +5 to Eth/Edef. Costs 60000.
+- SPD Drive: Increases Agility by 1. 
+- Combo Drive: Increases deathblow learning rate by 2. Dropped by Wiseman and Griffons.
+- Omni Drive: Increases ATK/DEF/ETH/EDF by 3. Dropped by Id.
+- The unused G Circuit has been replaced with SpellAmp, which performs Ether Up in a gear.
+- The unused A Circuit+1 has been replaced with Ether Shield, which performs EthDef Up in a gear. Costs 1500. Weighs 240.
+- The unused B Circuit+1 has been replaced with ShockSprings, which performs EV Up in a gear. Costs 3000. Weighs 240.
+- AutoAim Cam: ACC Up in a gear. Costs 500. Weighs 240.
+- The unused G Circuit+1 has been replaced with Overclocker, which performs PWR Up in a gear. Costs 3000. Weighs 240.
 - A Circuit has been replaced with AutoBooster, an automatic booster. Reduces fuel on the ground as well. Weighs 360. Costs 15000G. Temporarily unavailable until the fuel bug has been resolved.
 - B Circuit has been replaced with TurboEngine, an automatic booster which uses 25% less fuel. Reduces fuel on the ground as well. Weighs 420. Costs 25000G. Temporarily unavailable until the fuel bug has been resolved.
-- C Circuit +1 has been replaced by SubGenerator, which reduces booster consumption by 25% less fuel. Weighs 40. Costs 5000G. Sold at Kislev.
-- The unused F Circuit has been replaced by SuperGenerator, which reduces booster consumption by 50% less fuel. Weighs 60. Costs 10000G. Sold at Shevat.
-- The unused E Circuit+1 has been replaced by HyperGenerator, which reduces booster consumption lowered by 100% less fuel. Weighs 120. Costs 15000G. Sold at the Snowfield Hideout.
-- Deathblower X: Allows all X Deathblows to be used. Sold at Big Joe's shop. Costs 40000G
-- C Circuit has been replaced with A/C DX, which boosts Agility by 4 in the desert. Sold at Bart's Lair and Av.
-- D Circuit has been replaced with O2 DX, which boosts Agility by 4 in the water. Sold at Tamuz near the end of disc 1.
-- The unused D Circuit +1 has been replaced with Element Coat, which performs element resist up. Sold in Shevat. Costs 3000. Weighs 240.
+- C Circuit +1 has been replaced by SubGenerator, which reduces booster consumption by 25% less fuel. Weighs 40. Costs 5000G. 
+- The unused F Circuit has been replaced by SuperGenerator, which reduces booster consumption by 50% less fuel. Weighs 60. Costs 10000G. 
+- The unused E Circuit+1 has been replaced by HyperGenerator, which reduces booster consumption lowered by 100% less fuel. Weighs 120. Costs 15000G. 
+- Deathblower X: Allows all X Deathblows to be used. Costs 40000G
+- C Circuit has been replaced with A/C DX, which boosts Agility by 4 in the desert. 
+- D Circuit has been replaced with O2 DX, which boosts Agility by 4 in the water. 
+- The unused D Circuit +1 has been replaced with Element Coat, which performs element resist up. Costs 3000. Weighs 240.
 - Lt's Badge: Elly exclusive. Same effect as Ether Doubler. Initial equip on Elly.
 - Mariel's Ring: Bart exclusive. Agility + 1 and innate Fire Ring effect. Dropped by Shakhan.
 
@@ -177,8 +175,8 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Omegasol now costs 150.
 - Survival Tent now costs 300.
 - Speed Ring now costs 3000.
-- Ether Maxer is now sold at Hammer, Tamuz, Shevat and Solaris' shops.
-- Ether Reversa is now sold at Tamuz, Shevat, Solaris and Crashed Shevat's shops. Its price has been increased to 20,000.
+- Ether Maxer is now available.
+- Ether Reversa is now available. Its price has been increased to 20,000.
 - V18-2000 is now V18-2500.
 - V15-2000 is now V15-3000.
 - All of Elly's elemental rods cost 2600.
@@ -190,10 +188,8 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - HP Drives increase by 25.
 - EP Drives increase by 10.
 - All other drives increase by 5.
-- Elemental Ether ammo is now available at Tamuz, Yggdrasil 2, and Yggdrasil 3.
 - Hob-meat now heals for 300 HP over 100 HP, as stated by its description. 
 - Hob-jerky now heals for 500 HP over 150 HP, as stated by its description. 
-- Zetasols are not available Av, Kislev and Nisan shops, but can now be purchased at Lahan, Stalactite Cave, Av-Kislev Mountains, Merkabah and Deus.
 ***
 # Removed items:
 - A Circuit
