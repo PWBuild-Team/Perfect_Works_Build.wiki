@@ -1,5 +1,29 @@
 This page contains notes for the previous builds before the current minor release.
 
+# Version 0.8
+
+## Version 0.8.0:
+
+10/12/2025
+
+- Script changes up to Golgotha have been applied.
+- The patcher now allows users to choose between 1.5x or 2x experience and gold.
+- Roni's portrait can now be chosen. Either the Perfect Works design or release version can be used.
+- Siebzehn's Grav. Cannon has been buffed from 40 to 80 power.
+- Yamoto Sword is now Yamato Sword
+- An Add Water icon has been added to Crystal Water's name.
+- Dan's portrait is no longer missing in a text box during his final scene.
+- Text boxes in the Ethos data bank sequence no longer overlap.
+- Rue Coen grunts now use proper dialogue windows.
+- Mumyo Sword no longer has an extra space between words.
+- Confusion status now functions correctly.
+- The patcher now applies text speed to the game's executable by itself.
+- The patcher now applies battle flash removal by itself.
+- Myyah-Elly now has her portrait when explaining the Deus system, as was the case in the Japanese version.
+- Deus battle messages have been tidied.
+- The shop placements of Zetasols have been reshuffled. Details are in the wiki.
+- The patcher now properly detects if a ROM is missing a disc number.
+
 # Version 0.7
 
 ## Version 0.7.2:
