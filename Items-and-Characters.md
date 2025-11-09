@@ -7,7 +7,7 @@ Xenogears is, frankly, terribly balanced. Not exactly its fault in particular, s
 # Icons:
 To work around limited text space and a lack of descriptions for Deathblows, icons have been added to the game's font which indicate effects for abilities. An explanation for what each icon means is available here:
 
-<img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/Icons_Ver_2.png" height="1845" width="425">
+<img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/Icons_Ver_2.png" height="1845" width="425">
 
 # New effects:
 - Inflict weakness to each element without blocking the opposite element. (Bart only)
