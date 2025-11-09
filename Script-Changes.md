@@ -14,28 +14,28 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 ***
 # Screenshots
 
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot01.png" align="centre" height="194" width="263"></a>
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot02.png" align="centre" height="194" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/images/main/screenshots/screenshot01.png" align="centre" height="194" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot02.png" align="centre" height="194" width="263"></a>
 
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot05.png" align="centre" height="198" width="263"></a>
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot06.png" align="centre" height="198" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot05.png" align="centre" height="198" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot06.png" align="centre" height="198" width="263"></a>
 
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot03.png" align="centre" height="194" width="263"></a>
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot04.png" align="centre" height="194" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot03.png" align="centre" height="194" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot04.png" align="centre" height="194" width="263"></a>
 
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot11.png" align="centre" height="194" width="263"></a>
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot12.png" align="centre" height="194" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot11.png" align="centre" height="194" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot12.png" align="centre" height="194" width="263"></a>
 
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot09.png" align="centre" height="148" width="263"></a>
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot08.png" align="centre" height="148" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot09.png" align="centre" height="148" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot08.png" align="centre" height="148" width="263"></a>
 
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot07.png" align="centre" height="194" width="263"></a>
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot10.png" align="centre" height="194" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot07.png" align="centre" height="194" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot10.png" align="centre" height="194" width="263"></a>
 
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot13.png" align="centre" height="194" width="263"></a>
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot14.png" align="centre" height="194" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot13.png" align="centre" height="194" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot14.png" align="centre" height="194" width="263"></a>
 
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/screenshot15.png" align="centre" height="194" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot15.png" align="centre" height="194" width="263"></a>
 ***
 # Name changes
 
