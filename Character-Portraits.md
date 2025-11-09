@@ -2,7 +2,7 @@
 
 Xenogears was released at a time when aspect ratio was not particularly well understood in games development, so there are some inconsistencies in the game's presentation. One such inconsistency is that when the original ROM runs at its native (or storage) aspect ratio, the character portraits used for the main cast's dialogue display as perfect 64x64 pixel squares but the artwork within the squares is stretched along the x-axis, resulting in slightly squashed-looking characters. In contrast, with the same display settings the portraits in the game menu have the correct proportions.
 
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/screenshots/portraits_unpatched.png" height="537" width="263"></a><br/>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/portraits_unpatched.png" height="537" width="263"></a><br/>
 _Dialogue portraits vs menu portraits, without patch_
 
 It's possible that the developers noted the variation from the native aspect ratio when the game was displayed on TVs, and tried to find a compromise that would look best on the majority of home equipment of the time.
