@@ -14,7 +14,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 ***
 # Screenshots
 
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/images/main/screenshots/screenshot01.png" align="centre" height="194" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot01.png" align="centre" height="194" width="263"></a>
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot02.png" align="centre" height="194" width="263"></a>
 
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot05.png" align="centre" height="198" width="263"></a>
