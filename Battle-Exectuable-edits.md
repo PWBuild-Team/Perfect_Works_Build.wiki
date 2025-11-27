@@ -1,0 +1,1 @@
+This page covers differences made to the battle executable (0038) between the original game and the Perfect Works. It will act both as a reference for players to know what was changed, and for developers to know where they are located.
