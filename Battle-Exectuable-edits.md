@@ -1,8 +1,9 @@
 This page covers differences made to the battle executable (0038) between the original game and the Perfect Works. It will act both as a reference for players to know what was changed, and for developers to know where they are located.
 
-|Offset|Original|PW|Information|
-|------|--------|--|-----------|
-|0x0002CB20|3C03AAAA|3C030000|Increase Deathblow Hyper Mode points|
-|0x0002CB28|3463AAAB|34630002|Increase Deathblow Hyper Mode points|
-|0x0002CB40|00001010|00001012|Increase Deathblow Hyper Mode points|
-|0x0002CB44|00021042|00000000|Increase Deathblow Hyper Mode points|
+|Offset|Original instruction|PW instruction|Information|Version modified|
+|------|--------------------|--------------|-----------|----------------|
+|0x00025818|A4620080 (SH $v0 0x0080 $v1)|00001021 (ADDU $v0 $zero $zero)|Fix Confusion bug (was ANDI $v0 $v0 0x4040)|0.8.0|
+|0x0002CB20|3C03AAAA (LUI $v1 0xAAAA)|3C030000 (LUI $v1 0x0000)|Increase Deathblow Hyper Mode points|0.8.2|
+|0x0002CB28|3463AAAB (ORI $v1 $v1 0xAAAB)|34630002 (ORI $v1 $v1 0x0002)|Increase Deathblow Hyper Mode points|0.8.2|
+|0x0002CB40|00001010 (MFHI $v0)|00001012 (MFLO $v0)|Increase Deathblow Hyper Mode points|0.8.2|
+|0x0002CB44|00021042 (SRL $v0 $v0 0x01)|00000000 (nop)|Increase Deathblow Hyper Mode points|0.8.2|
