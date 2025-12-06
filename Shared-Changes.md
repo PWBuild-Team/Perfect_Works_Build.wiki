@@ -10,3 +10,7 @@ This page highlights changes the patcher makes to the ROM regardless of what pat
 * Skills are now referred to as Deathblows in the menu.
 * Maria's portrait now appears when talking to her outside Zephyr's throne room.
 * A camera glitch during the fade-in of the Roni/Lacan campfire scene has been fixed.
+* When encountering Amphisbaena in Merkabah, the sound effect when it beats its fists now stays in sync.
+* A redundant animation of Ramsus falling to his knees in Merbakah has been removed.
+* For continuity, Deus' eyes now remain closed during the Ophiomorphous battle.
+* The overlap of dialogue windows when Rico jumps the three guards in Noatun A Block has been minimised. A bug that made Rico vanish for ten frames in this scene has also been fixed.
