@@ -175,3 +175,4 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - All instances of the Neo prefix in a name are hyphenated.
 - An additional line from Fei has been restored when Elly is waking up by the campfire in Blackmoon Forest.
 - Additional lines from Elly's Jugend flashback have been restored.
+- Additional lines from the slum kids of Noatun D Block have been restored.
