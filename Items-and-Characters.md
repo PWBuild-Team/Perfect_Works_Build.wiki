@@ -1080,3 +1080,16 @@ SSX:
 
 XTX:
 - T1: 440 to 390
+
+# Deathblow Hyper Mode point distribution:
+To make Hyper Mode easier to achieve, the points given by each Deathblow upon use has been increased.
+
+- TT: 1 to 6
+- TS: 1 to 8
+- TX: 2 to 11
+- ST: 2 to 12
+- SS: 2 to 14
+- SX: 4 to 18
+- XT: 3 to 18
+- XS: 3 to 20
+- XX: 6 to 25
