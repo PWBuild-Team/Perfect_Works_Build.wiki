@@ -36,7 +36,7 @@ To work around limited text space and a lack of descriptions for Deathblows, ico
 - Dark Rod: +22 to +34.
 - Chaos Rod: +24 to +31. Now available in stores.
 - Psycho Rod: +28 to +36.
-- Skull Rod: +38 to +40. Now available in stores.
+- Skull Rod: +38 to +40. Now available in stores. Costs 15000.
 
 ## Bart:
 - WhippaSnappa: +6 to +8.
