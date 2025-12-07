@@ -4,6 +4,9 @@ This page contains an archive of links for previous builds and patchers for the 
 
 ## Version 0.8:
 
+### Version 0.8.1:
+- https://github.com/NoharOSP/Perfect_Works_Build/releases/tag/0.8.1
+
 ### Version 0.8.0:
 
 - https://github.com/NoharOSP/Perfect_Works_Build/releases/tag/0.8.0
