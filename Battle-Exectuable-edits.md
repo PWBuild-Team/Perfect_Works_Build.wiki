@@ -1,4 +1,4 @@
-This page covers differences made to the battle executable (0038) between the original game and the Perfect Works. It will act both as a reference for players to know what was changed, and for developers to know where they are located.
+This page covers differences made to the battle executable (0038) between the original game and the Perfect Works build's item/party patch. It will act both as a reference for players to know what was changed, and for developers to know where they are located.
 
 |Offset|Original instruction|PW instruction|Information|Version modified|
 |------|--------------------|--------------|-----------|----------------|
