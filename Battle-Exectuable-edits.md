@@ -2,6 +2,10 @@ This page covers differences made to the battle executable (0038) between the or
 
 |Offset|Original instruction|PW instruction|Information|Version modified|
 |------|--------------------|--------------|-----------|----------------|
+|0x00001C80|9422CD6C (LHU $v0 0xCD6C $at)|9422CE0E (LHU $v0 0xCE0E $at)|Booster now works as intended|0.7.0|
+|0x00024A30|1040000A (BEQ $v0 $zero 0x000A)|00000000 (nop)|Booster now works as intended (was ADDU $v0 $v0 $v1)|0.7.0|
+|0x00024A34|00000000 (nop)|00431021 (ADDU $v0 $v0 $v1)|Booster now works as intended (was LBU $v0 0x5FA0 $v0)|0.7.0|
+|0x00024A38|3C02800C (LUI $v0 0x800C)|90425FA0 (LBU $v0 0x5FA0 $v0)|Booster now works as intended (was BEQ $s1 $s4 0x0001)|0.7.0|
 |0x00025810|00000000 (nop)|94820080 (LHU $v0 0x0080 $a0)|Fix Koga freeze (was LHU $v0 0x0080 $a1)|0.7.1|
 |0x00025818|A4620080 (SH $v0 0x0080 $v1)|00001021 (ADDU $v0 $zero $zero)|Fix Confusion bug (was ANDI $v0 $v0 0x4040)|0.8.0|
 |0x0002586C|00000000 (nop)|00431823 (SUBU $v1 $v0 $v1)|Fix Wither underflow (was SUBU $v1 $v1 $v0)|0.7.1|
