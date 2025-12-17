@@ -6,6 +6,7 @@ This page covers differences made to the battle executable (0038) between the or
 |0x00024A30|1040000A (BEQ $v0 $zero 0x000A)|00000000 (nop)|Booster now works as intended (was ADDU $v0 $v0 $v1)|0.7.0|
 |0x00024A34|00000000 (nop)|00431021 (ADDU $v0 $v0 $v1)|Booster now works as intended (was LBU $v0 0x5FA0 $v0)|0.7.0|
 |0x00024A38|3C02800C (LUI $v0 0x800C)|90425FA0 (LBU $v0 0x5FA0 $v0)|Booster now works as intended (was BEQ $s1 $s4 0x0001)|0.7.0|
+|0x00024A3C|00000000 (nop)|02808820 (ADD $s1 $s4 $zero)|Status heal fix|0.5.4|
 |0x00025810|00000000 (nop)|94820080 (LHU $v0 0x0080 $a0)|Fix Koga freeze (was LHU $v0 0x0080 $a1)|0.7.1|
 |0x00025818|A4620080 (SH $v0 0x0080 $v1)|00001021 (ADDU $v0 $zero $zero)|Fix Confusion bug (was ANDI $v0 $v0 0x4040)|0.8.0|
 |0x0002586C|00000000 (nop)|00431823 (SUBU $v1 $v0 $v1)|Fix Wither underflow (was SUBU $v1 $v1 $v0)|0.7.1|
@@ -14,3 +15,4 @@ This page covers differences made to the battle executable (0038) between the or
 |0x0002CB28|3463AAAB (ORI $v1 $v1 0xAAAB)|34630002 (ORI $v1 $v1 0x0002)|Increase Deathblow Hyper Mode points|0.8.2|
 |0x0002CB40|00001010 (MFHI $v0)|00001012 (MFLO $v0)|Increase Deathblow Hyper Mode points|0.8.2|
 |0x0002CB44|00021042 (SRL $v0 $v0 0x01)|00000000 (nop)|Increase Deathblow Hyper Mode points|0.8.2|
+|0x000539B0|80095BAC (LB $t1 0x5BAC $zero)|80095AE4 (LB $t1 0x5AE4 $zero)|Status heal fix (was LB $t1 0x59B0 $zero)|0.5.4|
