@@ -167,7 +167,6 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - DeathBlow has been changed to Deathblow.
 - Name changes between the game, the arena selection screen and the arena portraits are harmonised.
 - Elemental item names have been replaced with the continent names akin to the Japanese version.
-- Sphar-Meld FMV now uses higher audio quality.
 - All instances of the Neo prefix in a name are hyphenated.
 - An additional line from Fei has been restored when Elly is waking up by the campfire in Blackmoon Forest.
 - Additional lines from Elly's Jugend flashback have been restored.
