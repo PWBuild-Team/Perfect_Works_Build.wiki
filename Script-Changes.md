@@ -29,13 +29,11 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot09.png" align="centre" height="148" width="263"></a>
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot08.png" align="centre" height="148" width="263"></a>
 
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot07.png" align="centre" height="194" width="263"></a>
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot10.png" align="centre" height="194" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot15.png" align="centre" height="194" width="263"></a>
 
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot13.png" align="centre" height="194" width="263"></a>
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot14.png" align="centre" height="194" width="263"></a>
-
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot15.png" align="centre" height="194" width="263"></a>
 ***
 # Name changes
 
@@ -161,8 +159,6 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Merkava Calls > Merkabah Calls
 ***
 # Other
-
-- English-dubbed FMV sequences are replaced with English-subtitled Japanese versions. You can choose to opt out.
 - Voice samples from battles, the card game etc are also replaced with the Japanese versions (note that the cost, as with most undubs, is that these are unsubtitled). You can choose to opt out.
 - The various jukeboxes in the game now show the official English track titles when playing.
 - All characters with portraits are named except the Gazel.
