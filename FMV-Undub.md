@@ -6,4 +6,4 @@ When this option is selected, the English-dubbed FMV sequences are replaced with
 - Sphar-Meld FMV now uses higher audio quality.
 
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot07.png" align="centre" height="194" width="263"></a>
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot07.png" align="centre" height="194" width="263"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot16.png" align="centre" height="194" width="263"></a>
