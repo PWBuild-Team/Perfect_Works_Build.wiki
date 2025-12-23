@@ -1,0 +1,3 @@
+When this option is selected, the English-dubbed FMV sequences are replaced with English-subtitled Japanese versions. The subtitles have been retranslated so that they are more faithful to the Japanese script. One notable exception is the use of "Lost Jerusalem" over "the main planet", which has been chosen to line up with Perfect Works' explanation of the original line's intended meaning. You can choose to opt out.
+
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot07.png" align="centre" height="194" width="263"></a>
