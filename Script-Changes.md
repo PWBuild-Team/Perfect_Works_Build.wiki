@@ -159,7 +159,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Merkava Calls > Merkabah Calls
 ***
 # Other
-- Voice samples from battles, the card game etc are also replaced with the Japanese versions (note that the cost, as with most undubs, is that these are unsubtitled). You can choose to opt out.
+- Voice samples from battles, the card game etc are also replaced with the Japanese versions (note that the cost, as with most undubs, is that these are unsubtitled). This is a separate option from the script edits and you can choose to opt out of it.
 - The various jukeboxes in the game now show the official English track titles when playing.
 - All characters with portraits are named except the Gazel.
 - El prefix in Hebrew has been added to the names of the Omnigears.
