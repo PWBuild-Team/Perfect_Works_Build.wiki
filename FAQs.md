@@ -38,7 +38,7 @@ A) No. You can pick what patches you wish to apply via the patcher.
 
 Q) Where should I download the Xenogears: Perfect Works Build?
 
-A) Use the MEGA and Google Drive uploads provided at the top of the README.
+A) See the link at the top of the README for the latest release.
 
 Q) The patcher displays an error stating that a directory cannot be found.
 
