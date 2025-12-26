@@ -203,8 +203,6 @@ This page contains notes for the previous builds before the current minor releas
 
 - ECCRegen is no longer required.
 - Aerods has had its power restored and its fuel cost lowered to 500.
-- Chu-Chu's crit rate has been increased to 25%.
-- The Bart Jr Doll now sets her crit rate to 100% rather than 60%.
 - Cross and NisanCross have been modified. Details are in the wiki.
 - Portrait bug when talking to Big Joe in Kislev has been fixed.
 - Bug where Dan drops a Combo Drive instead of a WeddingDress has been fixed.
@@ -226,6 +224,8 @@ This page contains notes for the previous builds before the current minor releas
 - The patcher now works around ROM file paths with spaces by copying it into the patcher's directory with a new name. 
 - Andvari and Siebzehn's final frames have been corrected to match their frame names and descriptions.
 - Graphical fix tooltip has been made clearer.
+- Chu-Chu's crit rate has been increased to 25%.
+- The Bart Jr Doll now sets her crit rate to 100% rather than 60%.
 
 ## Version 0.5.0:
 
