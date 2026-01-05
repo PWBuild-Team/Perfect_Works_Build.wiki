@@ -3,6 +3,7 @@ This page covers differences made to the battle executable (0038) between the or
 |Offset|Original instruction|PW instruction|Information|Version modified|
 |------|--------------------|--------------|-----------|----------------|
 |0x00001C80|9422CD6C (LHU $v0 0xCD6C $at)|9422CE0E (LHU $v0 0xCE0E $at)|Booster now works as intended|0.7.0|
+|0x00011A48|0C026A91 (JAL 0x0026A91)|0C026CEB (JAL 0x0026CEB)|Billy Ether ammo bug fix (was JAL 0x0026CE9)|0.4.5|
 |0x00024A30|1040000A (BEQ $v0 $zero 0x000A)|00000000 (nop)|Booster now works as intended (was ADDU $v0 $v0 $v1)|0.7.0|
 |0x00024A34|00000000 (nop)|00431021 (ADDU $v0 $v0 $v1)|Booster now works as intended (was LBU $v0 0x5FA0 $v0)|0.7.0|
 |0x00024A38|3C02800C (LUI $v0 0x800C)|90425FA0 (LBU $v0 0x5FA0 $v0)|Booster now works as intended (was BEQ $s1 $s4 0x0001)|0.7.0|
@@ -19,7 +20,7 @@ This page covers differences made to the battle executable (0038) between the or
 |0x000281A8|02221025 (OR $v0 $s1 $v0)|00000000 (nop)|Fix ground Weaken bug|0.7.2|
 |0x00028F98|3402000A (ORI $v0 $zero 0x000A)|34020014 (ORI $v0 $zero 0x0014)|Weltall's attack is no longer halved|0.5.2|
 |0x0002B3C4|94820124 (LHU $v0 0x0124 $a0)|94820126 (LHU $v0 0x0126 $a0)|Booster will still reduce fuel in a gear (was J 0x0026E77)|0.5.0|
-|0x0002B888|94820124 (LHU SH $a3 0xEDB4 $at)|00000000 (nop)|Billy Ether ammo fix/Pierce Deathblows properly zeroes defense instead of attack (needs confirmation) (instructions are pushed forward starting from ADDU $at $at $v0)|0.4.5|
+|0x0002B888|94820124 (LHU SH $a3 0xEDB4 $at)|00000000 (nop)|Pierce Deathblows properly zeroes defense instead of attack (instructions are pushed forward starting from ADDU $at $at $v0)|0.4.5|
 |0x0002BAC0|3410000A (ORI $s0 $zero 0x000A)|34100019 (ORI $s0 $zero 0x0019)|Increase Chu-Chu's crit rate to 25%|0.5.1|
 |0x0002BB14|3410003C (ORI $s0 $zero 0x003C)|34100064 (ORI $s0 $zero 0x0064)|Bart Jr Doll sets Chu-Chu's crit rate to 100%|0.5.1|
 |0x0002BEEC - 0X0002BF3F|34020100 - 10A20007 (ORI $v0 $zero 0x0100 - BEQ $a1 $v0 0x0007)|00000000 (nop)|Booster will still reduce fuel in a gear (was LUI $a3 0x800C - J 0x0026BAF)|0.5.0|
