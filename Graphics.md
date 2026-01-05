@@ -12,7 +12,7 @@ The "Resized portraits" option in the patch will correct all character portraits
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/portraits_patched.png" height="537" width="263"></a><br/>
 _Dialogue portraits vs menu portraits, with patch_
 
-__NOTE:__ If your emulator or scaler is stretching the game's overall aspect ratio to 4:3, there is probably no need to apply this fix on top of that - see what looks the most natural on your setup - but be aware that in 4:3 the menu portraits look slightly off (stretched vertically), and so will many other visual elements throughout the game. If you are running the Perfect ART Works pack or other texture replacement that already improves the portraits, do not select this option.
+__NOTE:__ If your emulator or scaler is stretching the game's overall aspect ratio to 4:3, there is probably no need to apply this fix on top of that - see what looks the most natural on your setup - but be aware that in 4:3 the menu portraits look slightly off (stretched vertically), and so will many other visual elements throughout the game. If you are running the Perfect ART Works pack or other texture replacement that already improves the portraits, __do not__ select this option.
 
 This patch includes the same fixes for the minor transparency issues in some portraits mentioned below.
 
@@ -29,7 +29,7 @@ The portraits patch exists to complement this aspect ratio, which is approximate
 
 This option fixes graphical bugs that occur with the game's default portraits, interfaces and more.
 
-Regardless of whether the portrait resize mod has been selected, character facesets that previous suffered from rogue pixels have been fixed. The edited portraits are listed along with the filenames necessary to update them with emulators that support texture replacement:
+Rogue pixels in some of the default character portraits have been fixed. The edited portraits are listed below. __NOTE:__ If you select this option and are also using texture replacement with RetroArch (Beetle PSX HW core), you'll need to rename the replacement images as indicated.
 
 Fei's Sad Portrait - it was missing black pixels on the back of his neck where his hair is. From c44361bb-b2e81840 to f7511ac9-339f07ab.png
 
@@ -76,7 +76,7 @@ Breur - removed 1 pixel off edge of cheek. From dae75350-8a549e0c to 7e152c99-3d
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/portraits/original_portraits/0554.png" align="centre"></a>
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/portraits/fixed_portraits/554.png" align="centre"></a>
 
-Stratski - had a hole in shoulder pad I colored in. From a46f7111-904bb173 to 9e6b9961-cdd20b0b.png
+Stratski - colored in missing pixels on shoulder pad. From a46f7111-904bb173 to 9e6b9961-cdd20b0b.png
 
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/portraits/original_portraits/0555.png" align="centre"></a>
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/portraits/fixed_portraits/555.png" align="centre"></a>
@@ -113,7 +113,7 @@ Timothy - missing 1 black pixel on left eye. From ae68acff-afcd026a to 95d151a0-
 
 # PW Roni
 
-Selecting this option will replace Roni Fatima's "recoloured Sigurd" portrait with his more unique design from Perfect Works. The portrait will be sized according to whether the "Resized portraits" option is also selected or not.
+Selecting this option will replace Roni Fatima's "recoloured Sigurd" portrait with his more unique design from Perfect Works. The portrait will be sized according to whether the "Resized portraits" option is also selected or not. Again, if you are running the Perfect ART Works pack or other texture replacement that affects portraits, __do not__ select this option.
 
 # Emeralda cafe fix
 
