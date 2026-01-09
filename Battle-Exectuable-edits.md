@@ -2,12 +2,28 @@ This page covers differences made to the battle executable (0038) between the or
 
 |Offset|Information|Version modified|
 |------|-----------|----------------|
-|0x00011A48|Billy Ether ammo bug fix|0.4.5|
+|0x0000AD64|Add Def Up effect|0.4.0|
+|0x00011A48|Add Def Up effect/Billy Ether ammo bug fix|0.4.0/0.4.5|
+|0x00013664-0x0001367B|Add Def Up effect|0.4.0|
+|0x00013680-0x00013687|Add Def Up effect|0.4.0|
+|0x00025564|Add Def Up effect|0.4.0|
+|0x000255C0-0x000255D7|Add Def Up effect|0.4.0|
+|0x000255DC-0x00025617|Add Def Up effect|0.4.0|
+|0x0002561C-0x0002568F|Add Def Up effect|0.4.0|
+|0x00025694|Add Def Up effect|0.4.0|
+|0x0002569C-0x000256C7|Add Def Up effect|0.4.0|
+|0x000256CC-0x000256D3|Add Def Up effect|0.4.0|
+|0x000256D8-0x00025746|Add Def Up effect|0.4.0|
+|0x0002574C-0x00025752|Add Def Up effect|0.4.0|
+|0x00025759-0x000257C7|Add Def Up effect|0.4.0|
+|0x000257CC-0x0002582D|Add Def Up effect|0.4.0|
+|0x00025834-0x0002583F|Add Def Up effect|0.4.0|
 |0x000258AC|Gear damage calculation fix with X attacks|0.4.5|
 |0x00025920|Gear damage calculation fix with X attacks|0.4.5|
 |0x00025B38|Overhaul Elly's Ether mechanics|0.5.0|
 |0x00025B3C|Overhaul Elly's Ether mechanics|0.5.0|
 |0x00025B48|Overhaul Elly's Ether mechanics|0.5.0|
+|0x00027B70|Add Def Up effect|0.4.0|
 |0x0002846C|Apply new Drives to battle stats|0.4.0|
 |0x0002847C|Apply new Drives to battle stats|0.4.0|
 |0x00028484-0x000284DF|Apply new Drives to battle stats|0.4.0|
@@ -16,6 +32,11 @@ This page covers differences made to the battle executable (0038) between the or
 |0x00028534-0x0002853B|Apply new Drives to battle stats|0.4.0|
 |0x00028540-0x0002854F|Apply new Drives to battle stats|0.4.0|
 |0x00028F98|Weltall's attack is no longer halved|0.5.2|
+|0x0002B0C0|Add Def Up effect|0.4.0|
+|0x0002B0C8-0x0002B0D2|Add Def Up effect|0.4.0|
+|0x0002B0D9-0x0002B112|Add Def Up effect|0.4.0|
+|0x0002B1F8-0x0002B24B|Add Def Up effect|0.4.0|
+|0x0002B250-0x0002B25B|Add Def Up effect|0.4.0|
 |0x0002BAC0|Increase Chu-Chu's crit rate to 25%|0.5.1|
 |0x0002BB14|Bart Jr Doll sets Chu-Chu's crit rate to 100%|0.5.1|
 |0x0002CB20|Increase Deathblow Hyper Mode points|0.8.2|
