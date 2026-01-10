@@ -139,6 +139,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - The names of the Gazel Ministry are referenced by Karellen in their final scene.
 - All references to Chu-Chu are now pointers, which means that anything in the script with the name "Chu-Chu" will now load the nickname the player gave her.
 - The deaths of Bart's parents and Margie's parents has been changed from execution to suicide akin to Perfect Works.
+- In Merkabah, Karellen makes an additional comment on Ramsus' origins.
 ***
 # Chapter names
 
@@ -161,11 +162,11 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 # Other
 - Voice samples from battles, the card game etc are also replaced with the Japanese versions (note that the cost, as with most undubs, is that these are unsubtitled). This is a separate option from the script edits and you can choose to opt out of it.
 - The various jukeboxes in the game now show the official English track titles when playing.
-- All characters with portraits are named except the Gazel.
+- All characters with portraits are named when speaking, except the Gazel Ministry.
 - El prefix in Hebrew has been added to the names of the Omnigears.
 - On the rename screen, Accept/Cancel have been changed to Enter/Delete.
 - DeathBlow has been changed to Deathblow.
-- Name changes between the game, the arena selection screen and the arena portraits are harmonised.
+- Enemy names are consistent between the main game, arena selection screen and arena portraits.
 - Elemental item names have been replaced with the continent names akin to the Japanese version.
 - All instances of the Neo prefix in a name are hyphenated.
 - An additional line from Fei has been restored when Elly is waking up by the campfire in Blackmoon Forest.
