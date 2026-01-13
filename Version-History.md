@@ -2,7 +2,24 @@ This page contains notes for the previous builds before the current minor releas
 
 # Version 0.8
 
-## Version 0.8.1:
+## Version 0.8.2
+
+12/07/2025
+
+- An option is now available to have Emeralda use a sitting sprite in a diner over her nanoreactor one.
+- eboot themes are now available for players emulating the build via PSP.
+- Deathblows have had their Hyper Mode point distribution increased. Details are in the wiki.
+- Dialogue variations with kids in the D Block slums have been restored.
+- Prison guard messages will close automatically when out of range.
+- Border has been added to the message when inspecting the sleeping dog at D Block.
+- Portrait has been added to Fei when falling off the train in the tunnel.
+- Skull Rod can now only be used by Elly and has actual data assigned to it. Details are in the wiki.
+- Aerods has had its description updated so "Active" replaces "Animum".
+- Ramsus kneeling animation in Merkabah has been fixed.
+- Overlapping windows when Rico defeats the Kislev guards has been fixed.
+- Deus' eyes are now closed before it is awakened.
+
+## Version 0.8.1
 
 11/07/2025
 
@@ -23,7 +40,7 @@ This page contains notes for the previous builds before the current minor releas
 - Scrapped dialogue during Fei and Elly's campfire in Blackmoon Forest has been restored.
 - Camera bug at the start of the campfire scene with Lacan has been fixed.
 
-## Version 0.8.0:
+## Version 0.8.0
 
 10/12/2025
 
@@ -47,7 +64,7 @@ This page contains notes for the previous builds before the current minor releas
 
 # Version 0.7
 
-## Version 0.7.2:
+## Version 0.7.2
 
 09/15/2025
 
@@ -61,7 +78,7 @@ This page contains notes for the previous builds before the current minor releas
 - Story mode and script merge no longer uses unmerged script files.
 - Yggdrasil medical bay have now been updated in disc 2.
 
-## Version 0.7.1:
+## Version 0.7.1
 
 08/31/2025
 
@@ -74,7 +91,7 @@ This page contains notes for the previous builds before the current minor releas
 - Script changes up to Raziel's Tree have been completed.
 
 
-## Version 0.7.0:
+## Version 0.7.0
 
 08/17/2025
 
@@ -106,7 +123,7 @@ This page contains notes for the previous builds before the current minor releas
 
 # Version 0.6
 
-## Version 0.6.3:
+## Version 0.6.3
 
 06/16/2025
 
@@ -114,7 +131,7 @@ This page contains notes for the previous builds before the current minor releas
 - Shakhan's speech now flows as intended with fast text whilst remaining readable.
 - Deathblow icons no long crash the game outside of Duckstation.
 
-## Version 0.6.2:
+## Version 0.6.2
 
 06/08/2025
 
@@ -127,14 +144,14 @@ This page contains notes for the previous builds before the current minor releas
 - Improved Vierge's starting frame. Details are in the wiki.
 - Patcher has been updated to catch errors with xenoiso.
 
-## Version 0.6.1:
+## Version 0.6.1
 
 05/17/2025
 
 - Fixed a line break issue with the story mode tooltip.
 - Fixed a rebalanced items/party game freeze that occurs when opening the Gear menu on more accurate emulators and official hardware.
 
-## Version 0.6.0:
+## Version 0.6.0
 
 05/09/2025
 
@@ -157,7 +174,7 @@ This page contains notes for the previous builds before the current minor releas
 
 # Version 0.5
 
-## Version 0.5.6:
+## Version 0.5.6
 
 03/12/2025
 
@@ -170,7 +187,7 @@ This page contains notes for the previous builds before the current minor releas
 - Patcher no longer uses a cmd file to call xenoiso.
 - Bug has been fixed when the 'Patch' button can be pressed before an option has been ticked.
 
-## Version 0.5.5:
+## Version 0.5.5
 
 02/05/2025
 
@@ -178,7 +195,7 @@ This page contains notes for the previous builds before the current minor releas
 - Fix bug with Sufal Mass when the exp/gold patch is used where it provides an abnormally large experience yield.
 - Weltall 2's frame descriptions no longer have dashes.
 
-## Version 0.5.4:
+## Version 0.5.4
 
 01/24/2025
 
@@ -197,7 +214,7 @@ This page contains notes for the previous builds before the current minor releas
 - The patcher can now only accept un-patched files.
 - Yggdrasil's attack modifier has doubled along with the other gears.
 
-## Version 0.5.3:
+## Version 0.5.3
 
 12/09/2024
 
@@ -207,7 +224,7 @@ This page contains notes for the previous builds before the current minor releas
 - Portrait bug when talking to Big Joe in Kislev has been fixed.
 - Bug where Dan drops a Combo Drive instead of a WeddingDress has been fixed.
 
-## Version 0.5.2:
+## Version 0.5.2
 
 11/11/2024
 
@@ -216,7 +233,7 @@ This page contains notes for the previous builds before the current minor releas
 - Script changes have been implemented up to the Soylent Systems in disc 2.
 - Sufal Mass has been renamed Sphar Meld.
 
-## Version 0.5.1:
+## Version 0.5.1
 
 11/05/2024
 
@@ -227,7 +244,7 @@ This page contains notes for the previous builds before the current minor releas
 - Chu-Chu's crit rate has been increased to 25%.
 - The Bart Jr Doll now sets her crit rate to 100% rather than 60%.
 
-## Version 0.5.0:
+## Version 0.5.0
 
 10/20/2024
 
@@ -263,7 +280,7 @@ This page contains notes for the previous builds before the current minor releas
 
 # Version 0.4
 
-## Version 0.4.7:
+## Version 0.4.7
 
 08/12/2024
 
@@ -275,7 +292,7 @@ This page contains notes for the previous builds before the current minor releas
 - New gear accessories are available outside of disc 1. Details are in the wiki.
 - Deus glitch fix no longer interferes with Ft Hurricane updates.
 
-## Version 0.4.6:
+## Version 0.4.6
 
 07/14/2024
 
@@ -284,7 +301,7 @@ This page contains notes for the previous builds before the current minor releas
 - Rogue pixels on facesets have been fixed outside of the portrait mod.
 - Changes to the script in the Battle Arena are shared between patches.
 
-## Version 0.4.5:
+## Version 0.4.5
 
 07/01/2024
 
@@ -307,7 +324,7 @@ This page contains notes for the previous builds before the current minor releas
 - Translation up to the Mass Driver has been polished.
 - Fixed a bug with Blackmoon Forest when fast text is used without the old script.
 
-## Version 0.4.4:
+## Version 0.4.4
 
 06/03/2024
 
@@ -315,7 +332,7 @@ This page contains notes for the previous builds before the current minor releas
 - Forest Dance now heals all party members in a gear.
 - Add Earth no longer drains EP.
 
-## Version 0.4.3:
+## Version 0.4.3
 
 05/27/2024
 
@@ -332,7 +349,7 @@ This page contains notes for the previous builds before the current minor releas
 - Chu-Chu's spell descriptions have been updated.
 - Crimson Knights now plays when Shakhan invades Ft Jasper so that Fuse will play when Margie uses Andvari.
 
-## Version 0.4.2:
+## Version 0.4.2
 
 05/04/2024
 
@@ -343,7 +360,7 @@ This page contains notes for the previous builds before the current minor releas
 - Lite Ar has been rebalanced. Details are in the wiki.
 - Fixed a bug which caused Ether to heal gears.
 
-## Version 0.4.1:
+## Version 0.4.1
 
 04/28/2024
 
@@ -355,7 +372,7 @@ This page contains notes for the previous builds before the current minor releas
 - Fixed underflow glitch with Fei, Elly and Citan's Deathblows.
 - Fixed fatal bug that occurs when fighting Vierge.
 
-## Version 0.4.0:
+## Version 0.4.0
 
 04/23/2024
 
@@ -423,14 +440,14 @@ This page contains notes for the previous builds before the current minor releas
 
 # Version 0.3
 
-## Version 0.3.7:
+## Version 0.3.7
 
 12/16/2023
 
 - Sufal Mass FMV now plays in disc 2 instead of the "you're a coward" one.
 - Alpha Weltall now drops a Power Crisis when defeated in Machanon.
 
-## Version 0.3.6:
+## Version 0.3.6
 
 12/11/2023
 
@@ -461,7 +478,7 @@ This page contains notes for the previous builds before the current minor releas
 - Additional Arena tweaks for: Vierge, Heimdall, Renmazuo, Stier, Crescens, Xenogears, El-Regulus, El-Fenrir, El-Renmazuo, El-Stier, Edin.
 
 
-## Version 0.3.5:
+## Version 0.3.5
 
 11/22/2023
 
@@ -472,7 +489,7 @@ This page contains notes for the previous builds before the current minor releas
 - Elly's agility has been increased to 9.
 - Xenogears' attacks cost no fuel.
 
-## Version 0.3.4:
+## Version 0.3.4
 
 10/29/2023
 
@@ -485,7 +502,7 @@ This page contains notes for the previous builds before the current minor releas
 - Boss Neo Etones are now known as Arch Etones.
 - Wyrm move error that occurs when the arena has been patched with the script and/or item patches has been fixed.
 
-## Version 0.3.3:
+## Version 0.3.3
 
 09/03/2023
 
@@ -501,7 +518,7 @@ This page contains notes for the previous builds before the current minor releas
 - Updates to Billy and Rico's gears in the battle arena.
 - Fixed game freeze when Solaris emerges which occurs when played on consoles with both script and portrait patches applied.
 
-## Version 0.3.2:
+## Version 0.3.2
 
 08/16/2023
 
@@ -518,7 +535,7 @@ This page contains notes for the previous builds before the current minor releas
 - Gear and enemy name corrections now apply for the script patch rather than the arena patch.
 - Fast text is less rough and glitches with it have been resolved.
 
-## Version 0.3.1:
+## Version 0.3.1
 
 07/21/2023
 
@@ -527,7 +544,7 @@ This page contains notes for the previous builds before the current minor releas
 - Full jukebox titles have been added.
 - Various grammar fixes.
 
-## Version 0.3.0:
+## Version 0.3.0
 
 07/19/2023
 
@@ -572,7 +589,7 @@ This page contains notes for the previous builds before the current minor releas
 
 # Version 0.2
 
-## Version 0.2.0:
+## Version 0.2.0
 
 04/09/2023
 
@@ -598,7 +615,7 @@ This page contains notes for the previous builds before the current minor releas
 
 # Version 0.1
 
-## Version 0.1.7:
+## Version 0.1.7
 
 03/24/2023
 
@@ -608,7 +625,7 @@ This page contains notes for the previous builds before the current minor releas
 - Throne and Seraphita dialogue during battle has been fixed.
 - Myyah's Gear and Cherubina will use their new names when exp_gold, script and items patches are used together.
 
-## Version 0.1.6:
+## Version 0.1.6
 
 02/26/2023
 
@@ -623,7 +640,7 @@ This page contains notes for the previous builds before the current minor releas
 - Cherubina, Myyah, Carlin and Karellen keep their changed names if the encounters patch is used with the script patch.
 
 
-## Version 0.1.5:
+## Version 0.1.5
 
 01/02/2023
 
@@ -636,13 +653,13 @@ This page contains notes for the previous builds before the current minor releas
 - Fixes to script files from Lahan to Kislev.
 - Psycho Rod description now indicates silence effect.
 
-## Version 0.1.4:
+## Version 0.1.4
 
 12/10/2022
 
 - Fixes to script files from Lahan to Kislev.
 
-## Version 0.1.3:
+## Version 0.1.3
 
 12/06/2022
 
@@ -661,7 +678,7 @@ This page contains notes for the previous builds before the current minor releas
 - Fixed a glitch with the patcher which caused unpredictable battle effects when the items/spells patch was combined with the monsters and exp/gold patches. 
 
 
-## Version 0.1.2:
+## Version 0.1.2
 
 10/02/2022
 
@@ -677,7 +694,7 @@ This page contains notes for the previous builds before the current minor releas
 - Grandgrowl's HP has been lowered from 20000 to 18000. Its Attack is back to 500 and its Ether is back to 60.
 - Tutorial for Hyper Mode has been added. Jessie will explain it before Babel Tower in the Gun Room.
 
-## Version 0.1.1:
+## Version 0.1.1
 
 09/07/2022
 
@@ -685,7 +702,7 @@ This page contains notes for the previous builds before the current minor releas
 - Fixes fatal glitch where encounters patch won't work with the items and script patches together.
 - Fixes minor typos and text wrapping up to the Av Desert.
 
-## Version 0.1.0:
+## Version 0.1.0
 
 09/04/2022
 
