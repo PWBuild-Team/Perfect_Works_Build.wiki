@@ -15,3 +15,7 @@ This page highlights changes the patcher makes to the ROM regardless of what pat
 * The overlap of dialogue windows when Rico jumps the three guards in Noatun A Block has been minimised. A bug that made Rico vanish for ten frames in this scene has also been fixed.
 * Some dialogues during sequences in Fei's mind have been repositioned to make it clearer who's speaking.
 * In the command ring during battle, Defense has been renamed to Defend.
+* A rogue pixel in the gear battle interface has been removed.
+* Citan's sword animations are faster.
+* "Defense" is now called "Defend" on the command ring.
+* MP has been corrected to EP in the character selection screen.
