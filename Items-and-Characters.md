@@ -13,8 +13,8 @@ To work around limited text space and a lack of descriptions for Deathblows, ico
 - Inflict weakness to each element without blocking the opposite element. (Bart only)
 - Resist Up.
 - Resist Down.
-- Wither: 10% loss of both defences.
-- Weaken: 10% loss of both offenses.
+- Wither: 10% loss of both defenses. This effect has been removed until it has received bug fixes.
+- Weaken: 10% loss of both offenses. This effect has been removed until it has received bug fixes.
 - Eth Def Down.
 - Def down.
 - Pierce: Allows an attack to ignore enemy defense completely.
@@ -660,7 +660,7 @@ The power modifiers of Gear Deathblows have been increased to encourage usage of
 
 ## Fei:
 - Raijin: 100% ACC Up.
-- Senretsu: 90% Weaken.
+- Senretsu: 90% Weaken (pending).
 - Hagan: 80% Confuse.
 - Hoten: 80% Slow.
 - Tenbu: 100% Add Wind.
@@ -692,7 +692,11 @@ Xenogears has no fuel costs attached to any of its attacks and deathblows.
 - Sting Kick: 90% Poison.
 - All elemental deathblows use the Ether stat.
 
-- Tier 3 spells: Level 55 to 45.
+- Tier 1 spells: 2 EP to 1 EP.
+- Tier 2 spells: 6 EP to 4 EP.
+- Tier 3 spells: Power: 20 to 24. 10 EP to 6 EP. Level 55 to 45.
+
+Changes apply to both Elly and Vierge.
 
 The mechanics behind Elly's Ether spells have been changed so that the damage reduction chance is replaced with a chance that their damage will be doubled. Her spells have been modified in order to accommodate for the change from a reduction chance to boost chance. This applies to both Elly and Vierge.
 - Tier 1 spells: 100% to 40%
@@ -731,8 +735,8 @@ All of Citan's deathblow effects are guaranteed to work.
 Citan was interesting to make DB effects for. With everything else he already has, it was decided that his Deathblows would solely benefit himself. A peculiar note is that his sword elementals had 4 less power than the unarmed versions. It was likely done to offset the extra power from his sword. We chose to nerf the rest of his DBs in a similar manner for the same reason.
 
 ## Heimdall/Fenrir:
-- Kentsui: 80% Wither
-- Ryuei: 85% Wither
+- Kentsui: 80% Wither (pending)
+- Ryuei: 85% Wither (pending)
 - Shinrai: 90% Resist down
 - Ryuga: 90% Resist down
 - Hakai/Tensho: 100% Camera damage
@@ -751,7 +755,7 @@ Heimdall and Fenrir both gain the ability to heal in place of Renki, given the m
 ## Bart:
 - Head Hunter: Wind elemental.
 - Twin Sonic: ACC Down.
-- Rhythm Shock: Wither.
+- Rhythm Shock: Wither (pending).
 - Dynamic: Elemental resistance down.
 - Astral: Uses Ether.
 - Bracer: DEF Up.
@@ -777,9 +781,9 @@ Allows Bart to have useful party-wide buffs in exchange for no healing.
 
 ## Brigandier/Andvari:
 - Chain Whip/Spark Wave: Uses the Ether stat
-- Blood Snake: 90% Wither
-- Dead Cannon: 95% Wither
-- Dance Wave/Sky Drive: 100% Weaken
+- Blood Snake: 90% Wither (pending)
+- Dead Cannon: 95% Wither (pending)
+- Dance Wave/Sky Drive: 100% Weaken (pending)
 - Dead Dance: 100% Resist down
 - Soul End: 100% Ether power halved 
 
@@ -815,7 +819,7 @@ Goddess Eyes now raises Ether as part of the theme of reworking defensive buffs.
 - Hard Gun: 85% Ether Machine Shutdown
 - Gun Blaze/Holy Fist: Uses the Ether stat
 - Blaze Shot/Sky Gatling: 100% Stop
-- Thousand: 100% Wither
+- Thousand: 100% Wither (pending)
 - Holy Climb: Uses the Ether stat
 - Holy Soul: 100% Armor loss
 
@@ -829,8 +833,8 @@ Fuel for El Renmazuo's attacks and deathblows have been reduced by 50%.
 - Death Drive: Power 30 to 34.
 - Banderas: Pierce. Power 34 to 20.
 - Dragon Fist: 100% A++/D--. Uses Ether. Power 38 to 40.
-- Fire Bomb: 90% Weaken. Power 42 to 44.
-- Pile Crasher: 90% Wither. Power 46 to 48.
+- Fire Bomb: 90% Weaken (pending). Power 42 to 44.
+- Pile Crasher: 90% Wither (pending). Power 46 to 48.
 - Spin Strike: 80% Confuse. Power 50 to 52.
 - Death Roll: Pierce. Power 54 to 40.
 
@@ -869,7 +873,7 @@ Fuel for El Stier's attacks and deathblows have been reduced by 50%.
 - Devil Hand: 90% Camera damage
 - Devil Bird: 95% Camera damage
 - Dead Spin/Dead Melody: 100% Resist down
-- Dark Wave: 100% Wither. No longer Dark elemental
+- Dark Wave: 100% Wither (pending). No longer Dark elemental
 - Dark Force: 100% Armor loss. No longer Dark elemental
 
 ## Chu-Chu:
@@ -900,14 +904,12 @@ But Graviton Gun is way too costly in spite of this. By end-game you’ll only b
 - Gravity Fist: 85% Camera damage
 - Dyna Rush/GravityPress: Use the Ether stat
 - Meteor Press/Iron Storm: 100% Slow
-- Maria Beat: 100% Weaken
+- Maria Beat: 100% Weaken (pending)
 
 - Grav. Cannon: Power 40 to 80
 
 # Mechanical changes:
 - Defend now boosts AP.
-- Wither effect has been added which lowers defence by 10.
-- Weaken effect has been added which lowers attack by 10.
 
 # Stat changes:
 
