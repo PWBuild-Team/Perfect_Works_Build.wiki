@@ -25,11 +25,9 @@ To check the aspect ratio of the game, trigger a battle while in the Gears. When
 
 The portraits patch exists to complement this aspect ratio, which is approximately 3:2. ePSXe will show the game with these proportions by default when you use its "ePSXe core GPU". Other emulators will vary.
 
-# Graphical fixes
+# Portrait fixes
 
-This option fixes graphical bugs that occur with the game's default portraits, interfaces and more.
-
-Rogue pixels in some of the default character portraits have been fixed. The edited portraits are listed below. __NOTE:__ If you select this option and are also using texture replacement with RetroArch (Beetle PSX HW core), you'll need to rename the replacement images as indicated.
+This option fixes rogue pixels in some of the default character portraits. It is available for players who do not wish to use the resized portraits, meaning the two features are mutually exclusive. The edited portraits are listed below. __NOTE:__ If you select this option and are also using texture replacement with RetroArch (Beetle PSX HW core), you'll need to rename the replacement images as indicated.
 
 Fei's Sad Portrait - it was missing black pixels on the back of his neck where his hair is. From c44361bb-b2e81840 to f7511ac9-339f07ab.png
 
