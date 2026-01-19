@@ -2,10 +2,16 @@ This page covers differences made to the battle executable (0038) between the or
 
 |Offset|Information|Version modified|
 |------|-----------|----------------|
+|0x0000635C-0x0000639E|Auto Booster equipment|0.4.0|
 |0x0000AD64|Add Def Up effect|0.4.0|
 |0x00011A48|Add Def Up effect/Billy Ether ammo bug fix|0.4.0/0.4.5|
+|0x0001360C|Auto Booster equipment|0.4.0|
+|0x00013618|Auto Booster equipment|0.4.0|
+|0x00013620-0x00013663|Auto Booster equipment|0.4.0|
 |0x00013664-0x0001367B|Add Def Up effect|0.4.0|
+|0x0001367C|Auto Booster equipment|0.4.0|
 |0x00013680-0x00013687|Add Def Up effect|0.4.0|
+|0x00013688-0x000136D3|Auto Booster equipment|0.4.0|
 |0x00025564|Add Def Up effect|0.4.0|
 |0x000255C0-0x000255D7|Add Def Up effect|0.4.0|
 |0x000255DC-0x00025617|Add Def Up effect|0.4.0|
@@ -32,17 +38,27 @@ This page covers differences made to the battle executable (0038) between the or
 |0x00028534-0x0002853B|Apply new Drives to battle stats|0.4.0|
 |0x00028540-0x0002854F|Apply new Drives to battle stats|0.4.0|
 |0x00028F98|Weltall's attack is no longer halved|0.5.2|
+|0x0002AB04|Auto Booster equipment|0.4.0|
+|0x0002AB0C|Auto Booster equipment|0.4.0|
+|0x0002AB18-0x0002AB1F|Auto Booster equipment|0.4.0|
+|0x0002AB24-0x0002AB47|Auto Booster equipment|0.4.0|
 |0x0002B0C0|Add Def Up effect|0.4.0|
 |0x0002B0C8-0x0002B0D2|Add Def Up effect|0.4.0|
 |0x0002B0D9-0x0002B112|Add Def Up effect|0.4.0|
 |0x0002B1F8-0x0002B24B|Add Def Up effect|0.4.0|
 |0x0002B250-0x0002B25B|Add Def Up effect|0.4.0|
+|0x0002B3C4|Auto Booster equipment|0.4.0|
 |0x0002BAC0|Increase Chu-Chu's crit rate to 25%|0.5.1|
 |0x0002BB14|Bart Jr Doll sets Chu-Chu's crit rate to 100%|0.5.1|
 |0x0002CB20|Increase Deathblow Hyper Mode points|0.8.2|
 |0x0002CB28|Increase Deathblow Hyper Mode points|0.8.2|
 |0x0002CB40|Increase Deathblow Hyper Mode points|0.8.2|
 |0x0002CB44|Increase Deathblow Hyper Mode points|0.8.2|
+|0x0002D118|Auto Booster equipment|0.4.0|
+|0x0002D120-0x0002D127|Auto Booster equipment|0.4.0|
+|0x0002D144-0x0002D5F6|Auto Booster equipment|0.4.0|
 |0x0002D7FC|Overhaul Elly's Ether mechanics|0.5.0|
 |0x0002D800|Overhaul Elly's Ether mechanics|0.5.0|
 |0x0002D80C|Overhaul Elly's Ether mechanics|0.5.0|
+|0x000539EC|Auto Booster equipment|0.4.0|
+|0x00053A60|Auto Booster equipment|0.4.0|
