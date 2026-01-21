@@ -70,6 +70,8 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Alkanshel > Arc-en-Ciel - French for 'rainbow'. Corrected the misspelling of the original name.
 - Alpha Weltall/True Weltall > OR Weltall - Grahf's gear. Changed to use the Japanese name. The term is used in both fights.
 - Amphysvena > Amphisbaena - Serpent with a head at each end. Corrected the misspelling of the original name.
+- Aegisknight > Shield Knight - Reference to one of the four minor arcana. Changed to convey the original meaning.
+- Clawknight > Cup Knight - Reference to one of the four minor arcana. Changed to convey the original meaning.
 - Eagle Armor > Egil Armor - Reference to an Icelandic saga. Corrected the misspelling of the original name.
 - Eagle Blade > Egil Blade - See above.
 - Eagle Gunner > Egil Gunner - See above.
@@ -140,6 +142,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - All references to Chu-Chu are now pointers, which means that anything in the script with the name "Chu-Chu" will now load the nickname the player gave her.
 - The deaths of Bart's parents and Margie's parents has been changed from execution to suicide akin to Perfect Works.
 - In Merkabah, Karellen makes an additional comment on Ramsus' origins.
+- A previously inaccessible exchange between Fei and Citan about aptitude in Dazil has been restored.
 ***
 # Chapter names
 
