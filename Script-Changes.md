@@ -50,9 +50,9 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Martle > Myrtle - The dog from the Yggdrasil's engine room. Corrected the transliteration.
 - Miang > Myyah - Romanization of the name used in Perfect Works. Changed to use the Perfect Works name, preserving the intended effect when read backwards.
 - Moulten > Morten - A Lahan resident who Fei meets in Breidablik. Changed to a more likely transliteration.
-- Mugwort > Tenpou - Reference to Zhu Bajie's original title in Journey to the West. Corrected the mistranslation of the original name.
+- Mugwort > Tenpou - Reference to Zhu Bajie's original title in Journey to the West. Changed from a translation of one of the two kanji in the original name to a direct Japanese transliteration into Roman characters.
 - Nikolai > Nikola - Possibly derived from Nikola Tesla, who created the radio remote control. Corrected the misspelling of the original name.
-- Rattan > Kenren - Reference to Sha Wujing's original title in Journey to the West. Corrected the mistranslation of the original name.
+- Rattan > Kenren - Reference to Sha Wujing's original title in Journey to the West. Changed from a translation of one of the two kanji in the original name to a direct Japanese transliteration into Roman characters.
 - Renk > Rank - Possibly referring to Otto Rank. Corrected the misspelling of the original name.
 - Ricdeau > Rikudou - Japanese term, possibly referring to the Buddhist idea of Six Paths. Corrected the misspelling of the original name.
 - Stratski > Strachey - Possible reference to James Strachey. Although the transliteration is off, it fits with the psychoanalysts naming convention among Geburah members.
