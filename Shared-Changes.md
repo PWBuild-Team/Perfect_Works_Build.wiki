@@ -18,3 +18,7 @@ This page highlights changes the patcher makes to the ROM regardless of what pat
 * Citan's sword animations are faster.
 * Defense in the command ring during battle has been renamed to Defend.
 * MP has been corrected to EP in the character selection screen.
+* A graphical glitch during the first scene in Fei's mind has been fixed.
+* The party now automatically follow Billy through the first door in Church HQ when he shows them around.
+* An optional line of dialogue from Elly in the Church infirmary has been made easier to trigger.
+* A camera glitch at the start of the scene showing Fei in the carbonite prison has been fixed.
