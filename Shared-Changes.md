@@ -21,4 +21,5 @@ This page highlights changes the patcher makes to the ROM regardless of what pat
 * A graphical glitch during the first scene in Fei's mind has been fixed.
 * The party now automatically follow Billy through the first door in Church HQ when he shows them around.
 * An optional line of dialogue from Elly in the Church infirmary has been made easier to trigger.
-* A camera glitch at the start of the scene showing Fei in the carbonite prison has been fixed.
+* A camera glitch at the start of the scene showing Fei alone in the carbonite prison has been fixed.
+* In the portrait room scene, Rene now calls to the others _before_ they turn to the door.
