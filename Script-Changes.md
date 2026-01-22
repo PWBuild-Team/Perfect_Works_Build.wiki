@@ -2,11 +2,11 @@
 
 While not a complete retranslation, the aim of the script patch is a story that's as faithful as possible to the Japanese version of the game, and to raise the dialogue's presentation to a more modern standard of consistency by sticking to a [[style guide|Game-Script-Style-Guide]].
 
-It uses the original English localisation by Richard Honeywood as its basis, and so the overall tone and classic scenes will remain familiar to long-time players, but many names, key terms, mistranslations, and countless instances of incorrect grammar and punctuation have been corrected. Most importantly, we have attempted to restore the various philosophical, mythological, and religious references that were originally intended by the creators.
+It uses the original English localisation by Richard Honeywood as its basis, and so the overall tone and classic scenes will remain familiar to long-time players, but many names, key terms, mistranslations, and countless instances of incorrect grammar and punctuation have been corrected. Most importantly, we have attempted to restore the various philosophical, mythological, and religious references that were originally intended by the creators - this is done through careful research and not personal taste or guesswork.
 
 Some official details from Perfect Works have been added to deepen the in-game lore. Where the original game script (even in Japanese) is contradicted by information in Perfect Works, dialogue has been changed to reflect Perfect Works.
 
-Terms which went on to appear in later Xeno games with an updated 'official' localisation have been changed to match (Vessels of Anima being one example).
+Terms which went on to appear in later Xeno games with an updated 'official' localisation have been changed to match, __if__ research confirms that they are an improvement (Vessels of Anima being one example).
 
 There were also a handful of bugs where characters' lines were missing or cut short due to quirks in the code - these have also been fixed.
 
@@ -142,7 +142,6 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - All references to Chu-Chu are now pointers, which means that anything in the script with the name "Chu-Chu" will now load the nickname the player gave her.
 - The deaths of Bart's parents and Margie's parents has been changed from execution to suicide akin to Perfect Works.
 - In Merkabah, Karellen makes an additional comment on Ramsus' origins.
-- A previously inaccessible exchange between Fei and Citan about aptitude in Dazil has been restored.
 ***
 # Chapter names
 
@@ -175,3 +174,4 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - An additional line from Fei has been restored when Elly is waking up by the campfire in Blackmoon Forest.
 - Additional lines from Elly's Jugend flashback have been restored.
 - Additional lines from the slum kids of Noatun D Block have been restored.
+- A previously inaccessible exchange between Fei and Citan in Dazil about Gear-piloting aptitude has been restored.
