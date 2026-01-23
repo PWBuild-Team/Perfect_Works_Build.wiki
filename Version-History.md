@@ -1,5 +1,22 @@
 This page contains notes for the previous builds before the current minor release.
 
+# Version 0.9
+
+## Version 0.9.0
+
+01/14/2026
+
+- Script has been updated up to the arrival at point Bethlehem.
+- All graphical bug fixes have been added to the other patches. The "graphical fixes" option has been replaced with a "portrait fixes" one, which is mutually exclusive to the "resized portraits" option.
+- Karellen's dialogue to Ramsus in Merkabah provides more insight into his backstory.
+- Elly's spells have been buffed. Details are in the wiki.
+- Script and spriting issues in Merkabah have been fixed.
+- Merged story mode and script version of the G Elements fight has been fixed.
+- Wither and Weaken are temporarily unavailable until bugs surrounding them have been fixed.
+- A camera bug in the second Roni campfire scene has been fixed.
+- EP is now used in the character selection screen over MP.
+- Defense has been changed to Defend on the command ring during battle.
+
 # Version 0.8
 
 ## Version 0.8.2
