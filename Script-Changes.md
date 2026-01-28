@@ -115,7 +115,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
     - Holy Mother - Title used for the latter-day leaders of Nisan.
     - (Founding) Divine Mother - Title used in the present day to refer to Sophia.
     - Sacred Mother - Title used to refer to Sophia back in her day.
-    - Great Mother - A subtle reference not to Nisan or Sophia specifically, but rather to the Gnostic concept of the Great Mother. Completely missing in the original localisation.
+    - Great Mother - A subtle reference not to Nisan or Sophia specifically, but rather to the Gnostic concept of the Great Mother. Conflated with Holy Mother and sometimes completely missing in the original localisation.
 - Razael > Raziel - Angel in Jewish mysticism, who gave Adam secrets about the universe. Corrected the misspelling of the original name.
 - Reapers/Wels > Verus - Possible reference to the Latin term for 'truth'. Corrected the mistranslation of the original name, as per official localisation of the same term in Xenoblade Chronicles X.
 - Urobolus > Ouroboros - Greek term for tail-eating snake, a symbol of infinity. Corrected the misspelling of the original name.
