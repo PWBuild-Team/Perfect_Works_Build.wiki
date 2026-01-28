@@ -67,10 +67,10 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Seibzehn > Siebzehn - German for 'seventeen'. Corrected the misspelling of the original name.
 
 ## Enemies
+- Aegisknight > Shield Knight - Reference to one of the four minor arcana. Changed to convey the original meaning.
 - Alkanshel > Arc-en-Ciel - French for 'rainbow'. Corrected the misspelling of the original name.
 - Alpha Weltall/True Weltall > OR Weltall - Grahf's gear. Changed to use the Japanese name. The term is used in both fights.
 - Amphysvena > Amphisbaena - Serpent with a head at each end. Corrected the misspelling of the original name.
-- Aegisknight > Shield Knight - Reference to one of the four minor arcana. Changed to convey the original meaning.
 - Clawknight > Cup Knight - Reference to one of the four minor arcana. Changed to convey the original meaning.
 - Eagle Armor > Egil Armor - Reference to an Icelandic saga. Corrected the misspelling of the original name.
 - Eagle Blade > Egil Blade - See above.
@@ -111,6 +111,11 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Kadomony > Kadmoni - 'People of Kadmon'. Reference to Adam Kadmon, the first human. Corrected the misspelling of the original name.
 - Kahal > Qahal - Reference to a theocratic organization in ancient Israel. Changed to the more common transliteration.
 - M Plan > M Project - Updated to be consistent across the script.
+- Mother (various) > Usage has been been corrected and made consistent:
+    - Holy Mother - Title used for the latter-day leaders of Nisan.
+    - (Founding) Divine Mother - Title used in the present day to refer to Sophia.
+    - Sacred Mother - Title used to refer to Sophia back in her day.
+    - Great Mother - A subtle reference not to Nisan or Sophia specifically, but rather to the Gnostic concept of the Great Mother. Completely missing in the original localisation.
 - Razael > Raziel - Angel in Jewish mysticism, who gave Adam secrets about the universe. Corrected the misspelling of the original name.
 - Reapers/Wels > Verus - Possible reference to the Latin term for 'truth'. Corrected the mistranslation of the original name, as per official localisation of the same term in Xenoblade Chronicles X.
 - Urobolus > Ouroboros - Greek term for tail-eating snake, a symbol of infinity. Corrected the misspelling of the original name.
@@ -139,7 +144,6 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 
 - Liquid Sky is referred to by Jessie and Sigurd in the gunroom and by Maison after Shakhan.
 - The names of the Gazel Ministry are referenced by Karellen in their final scene.
-- All references to Chu-Chu are now pointers, which means that anything in the script with the name "Chu-Chu" will now load the nickname the player gave her.
 - The deaths of Bart's parents and Margie's parents has been changed from execution to suicide akin to Perfect Works.
 - In Merkabah, Karellen makes an additional comment on Ramsus' origins.
 ***
@@ -164,6 +168,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 # Other
 - Voice samples from battles, the card game etc are also replaced with the Japanese versions (note that the cost, as with most undubs, is that these are unsubtitled). This is a separate option from the script edits and you can choose to opt out of it.
 - The various jukeboxes in the game now show the official English track titles when playing.
+- All references to Chu-Chu are now pointers, which means that anything in the script with the name "Chu-Chu" will now load the nickname the player gave her.
 - All characters with portraits are named when speaking, except the Gazel Ministry.
 - El prefix in Hebrew has been added to the names of the Omnigears.
 - On the rename screen, Accept/Cancel have been changed to Enter/Delete.
