@@ -39,6 +39,7 @@ For all spelling, the target is US English.
     - No question mark after an interruption, only when it was obviously going to be a question (eg. Why did—)
     - Exclamations (and therefore interrobangs) after a heated interruption are ok (eg. That's not—! Why the hell—!?)
 - \- Dashes with spaces around headings for some computer readouts etc -
+- Tildes for elongating vowels only when the character is si~ngi~ng.
 - Acronyms never have full stops, so DNA not D.N.A.
 - Always okay, never OK or O.K.
 - Alright rather than all right.
