@@ -69,7 +69,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 ## Enemies
 - Aegisknight > Shield Knight - Reference to one of the four minor arcana. Changed to convey the original meaning.
 - Alkanshel > Arc-en-Ciel - French for 'rainbow'. Corrected the misspelling of the original name.
-- Alpha Weltall/True Weltall > OR Weltall - Grahf's gear. Changed to use the Japanese name. The term is used in both fights.
+- Alpha Weltall/True Weltall > OR Weltall - Grahf's gear. Changed to use the Japanese name. Unlike in either version of the game, the term is used in both fights to keep accurate to Perfect Works.
 - Amphysvena > Amphisbaena - Serpent with a head at each end. Corrected the misspelling of the original name.
 - Clawknight > Cup Knight - Reference to one of the four minor arcana. Changed to convey the original meaning.
 - Eagle Armor > Egil Armor - Reference to an Icelandic saga. Corrected the misspelling of the original name.
