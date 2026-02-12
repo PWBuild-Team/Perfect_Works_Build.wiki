@@ -48,15 +48,23 @@ This page covers differences made to the battle executable (0038) between the or
 |0x0002B1F8-0x0002B24B|Add Def Up effect|0.4.0|
 |0x0002B250-0x0002B25B|Add Def Up effect|0.4.0|
 |0x0002B3C4|Auto Booster equipment|0.4.0|
+|0x0002B3F8-0x0002B3FF|Fuel saver code|0.4.0|
 |0x0002BAC0|Increase Chu-Chu's crit rate to 25%|0.5.1|
 |0x0002BB14|Bart Jr Doll sets Chu-Chu's crit rate to 100%|0.5.1|
 |0x0002CB20|Increase Deathblow Hyper Mode points|0.8.2|
 |0x0002CB28|Increase Deathblow Hyper Mode points|0.8.2|
 |0x0002CB40|Increase Deathblow Hyper Mode points|0.8.2|
 |0x0002CB44|Increase Deathblow Hyper Mode points|0.8.2|
+|0x0002D0D4|Fuel saver code|0.4.0|
+|0x0002D0DC-0x0002D0E3|Fuel saver code|0.4.0|
+|0x0002D0E8-0x0002D117|Fuel saver code|0.4.0|
 |0x0002D118|Auto Booster equipment|0.4.0|
 |0x0002D120-0x0002D127|Auto Booster equipment|0.4.0|
-|0x0002D144-0x0002D5F6|Auto Booster equipment|0.4.0|
+|0x0002D144-0x0002D157|Auto Booster equipment|0.4.0|
+|0x0002D158-0x0002D19F|Fuel saver code|0.4.0|
+|0x0002D1A0-0x0002D1A7|Auto Booster equipment|0.4.0|
+|0x0002D1A8-0x0002D5F3|Fuel saver code|0.4.0|
+|0x0002D5F4|Auto Booster equipment|0.4.0|
 |0x0002D7FC|Overhaul Elly's Ether mechanics|0.5.0|
 |0x0002D800|Overhaul Elly's Ether mechanics|0.5.0|
 |0x0002D80C|Overhaul Elly's Ether mechanics|0.5.0|
