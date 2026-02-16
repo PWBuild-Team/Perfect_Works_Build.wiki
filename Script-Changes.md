@@ -40,6 +40,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 ## Characters
 - Broyer > Breuer - Possibly named after Josef Breuer. Corrected the misspelling of the original name.
 - Elhaym > Elehayym - Heroine of Xenogears. Changed to use the Japanese name, preserving the intended effect when read backwards.
+- Ellen > Elaine - Patron of the bar in Lahan. Corrected the transliteration.
 - Franz > Vance - Reversed the name swap done with Vance and Franz.
 - Helmholz > Helmholtz - Named after Hermann von Helmholtz. Corrected the misspelling of the original name.
 - Jessie > Jesse - Likely reference to Jesse James. Written as 'Jesse' in Perfect Works. 
@@ -127,7 +128,9 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Water Mode > Torrent Mode - Chosen to give Bart's ability names a more dramatic flair.
 - Wind Mode > Zephyr Mode - Chosen to give Bart's ability names a more dramatic flair.
 
-## Weapons
+## Equipment
+- Chu-Chu Idol > Mambo Idol - Since the item name cannot make use of the tribe-name pointer, it was changed to bear the name of the Chu-Chu god instead.
+- Deathblower1/2/3 > Atk Lv1/2/3 Max - Changed to better hint at the connection with Gear Attack Level.
 - Yamoto Sword > Yamato Sword - Japanese term for "great" and "harmony". Corrected the misspelling of the original name.
 
 ## Misc
@@ -142,10 +145,15 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 ***
 # Story changes
 
-- Liquid Sky is referred to by Jessie and Sigurd in the gunroom and by Maison after Shakhan.
-- The names of the Gazel Ministry are referenced by Karellen in their final scene.
+This list refers to completely new additions such as info drawn from Perfect Works, not bugged/scrapped content that was already present in the game files.
+- Bart now gives a tutorial on getting on/off Gears when starting to explore the stalactite cave.
+- Ol' Man Bal's Gear tutorial has been expanded to cover the basics of Attack Levels.
 - The deaths of Bart's parents and Margie's parents has been changed from execution to suicide akin to Perfect Works.
+- Jesse now gives a tutorial on Hyper Mode when talking to him in Shevat.
+- Liquid Sky is referred to by Jessie and Sigurd in the gunroom and by Maison after Shakhan.
+- After the Solaris section, Karellen talks to the Ministry about the toll his experiments have taken on Cain's body.
 - In Merkabah, Karellen makes an additional comment on Ramsus' origins.
+- The names of the Gazel Ministry are referenced by Karellen in their final scene.
 ***
 # Chapter names
 
@@ -166,6 +174,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Merkava Calls > Merkabah Calls
 ***
 # Other
+
 - Voice samples from battles, the card game etc are also replaced with the Japanese versions (note that the cost, as with most undubs, is that these are unsubtitled). This is a separate option from the script edits and you can choose to opt out of it.
 - The various jukeboxes in the game now show the official English track titles when playing.
 - All references to Chu-Chu are now pointers, which means that anything in the script with the name "Chu-Chu" will now load the nickname the player gave her.
