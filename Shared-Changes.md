@@ -23,3 +23,7 @@ This page highlights changes the patcher makes to the ROM regardless of what pat
 * An optional line of dialogue from Elly in the Church infirmary has been made easier to trigger.
 * A camera glitch at the start of the scene showing Fei alone in the carbonite prison has been fixed.
 * In the portrait room scene, Rene now calls to the others _before_ they turn to the door.
+* Rico and Fei now have their portraits when Weltall intercepts the Rankar in Noatun.
+* Hammer and Rico now have their portraits when Citan wakes them up on the Yggdrasil.
+* A minor camera glitch has been fixed where the dormitory is loading after the Baptismal Ceremony.
+* The music when Fei rests after the Baptismal Ceremony no longer cuts off.
