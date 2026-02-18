@@ -12,8 +12,17 @@ This page covers differences made to the battle executable (0038) between the or
 |0x0001367C|Auto Booster equipment|0.4.0|
 |0x00013680-0x00013687|Add Def Up effect|0.4.0|
 |0x00013688-0x000136D3|Auto Booster equipment|0.4.0|
+|0x000254A8-0x000254AF|Gear effects and A+/A-/D+/D-|0.4.0|
+|0x000254DC-0x000254E3|Gear effects and A+/A-/D+/D-|0.4.0|
+|0x000254E8-0x000254EE|Gear effects and A+/A-/D+/D-|0.4.0|
+|0x00025518-0x0002551F|Gear effects and A+/A-/D+/D-|0.4.0|
+|0x00025524-0x0002552A|Gear effects and A+/A-/D+/D-|0.4.0|
+|0x00025554-0x0002555B|Gear effects and A+/A-/D+/D-|0.4.0|
+|0x00025560|Gear effects and A+/A-/D+/D-|0.4.0|
 |0x00025564|Add Def Up effect|0.4.0|
+|0x000255A8-0x000255AE|Gear effects and A+/A-/D+/D-|0.4.0|
 |0x000255C0-0x000255D7|Add Def Up effect|0.4.0|
+|0x000255D8|Gear effects and A+/A-/D+/D-|0.4.0|
 |0x000255DC-0x00025617|Add Def Up effect|0.4.0|
 |0x0002561C-0x0002568F|Add Def Up effect|0.4.0|
 |0x00025694|Add Def Up effect|0.4.0|
@@ -21,7 +30,7 @@ This page covers differences made to the battle executable (0038) between the or
 |0x000256CC-0x000256D3|Add Def Up effect|0.4.0|
 |0x000256D8-0x00025746|Add Def Up effect|0.4.0|
 |0x0002574C-0x00025752|Add Def Up effect|0.4.0|
-|0x00025759-0x000257C7|Add Def Up effect|0.4.0|
+|0x00025758-0x000257C7|Add Def Up effect|0.4.0|
 |0x000257CC-0x0002582D|Add Def Up effect|0.4.0|
 |0x00025834-0x0002583F|Add Def Up effect|0.4.0|
 |0x000258AC|Gear damage calculation fix with X attacks|0.4.5|
@@ -29,6 +38,10 @@ This page covers differences made to the battle executable (0038) between the or
 |0x00025B38|Overhaul Elly's Ether mechanics|0.5.0|
 |0x00025B3C|Overhaul Elly's Ether mechanics|0.5.0|
 |0x00025B48|Overhaul Elly's Ether mechanics|0.5.0|
+|0x00026224-0x00026233|Gear effects and A+/A-/D+/D-|0.4.0|
+|0x00026238-0x0002624B|Gear effects and A+/A-/D+/D-|0.4.0|
+|0x00026250-0x00026257|Gear effects and A+/A-/D+/D-|0.4.0|
+|0x00026B30-0x00026B37|Gear effects and A+/A-/D+/D-|0.4.0|
 |0x00027B70|Add Def Up effect|0.4.0|
 |0x0002846C|Apply new Drives to battle stats|0.4.0|
 |0x0002847C|Apply new Drives to battle stats|0.4.0|
@@ -60,6 +73,7 @@ This page covers differences made to the battle executable (0038) between the or
 |0x0002D0E8-0x0002D117|Fuel saver code|0.4.0|
 |0x0002D118|Auto Booster equipment|0.4.0|
 |0x0002D120-0x0002D127|Auto Booster equipment|0.4.0|
+|0x0002D134-0x0002D13A|Gear effects and A+/A-/D+/D-|0.4.0|
 |0x0002D144-0x0002D157|Auto Booster equipment|0.4.0|
 |0x0002D158-0x0002D19F|Fuel saver code|0.4.0|
 |0x0002D1A0-0x0002D1A7|Auto Booster equipment|0.4.0|
@@ -68,5 +82,6 @@ This page covers differences made to the battle executable (0038) between the or
 |0x0002D7FC|Overhaul Elly's Ether mechanics|0.5.0|
 |0x0002D800|Overhaul Elly's Ether mechanics|0.5.0|
 |0x0002D80C|Overhaul Elly's Ether mechanics|0.5.0|
+|0x0002DFF0|Gear effects and A+/A-/D+/D-|0.4.0|
 |0x000539EC|Auto Booster equipment|0.4.0|
 |0x00053A60|Auto Booster equipment|0.4.0|
