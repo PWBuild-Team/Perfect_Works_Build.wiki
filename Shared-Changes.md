@@ -27,3 +27,5 @@ This page highlights changes the patcher makes to the ROM regardless of what pat
 * Hammer and Rico now have their portraits when Citan wakes them up on the Yggdrasil.
 * A minor camera glitch has been fixed where the dormitory is loading after the Baptismal Ceremony.
 * The music when Fei rests after the Baptismal Ceremony no longer cuts off.
+* The orientation of the party when entering the orphanage from the world map has been corrected.
+* A fix has been applied to prevent triggering two of Billy's dialogues at once in his room at the orphanage. 
