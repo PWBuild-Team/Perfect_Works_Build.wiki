@@ -67,6 +67,8 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Bart Jr Doll: Sets crit rate to 100% rather than 60%.
 - Elemental Rings: Cost 2000 over 2500.
 - Holy Pendant: Cost 5000 over 8000.
+- Ether Stone: Cost 1000 over 500.
+- EtherStoneLg: Cost 3000 over 1000.
 
 # Gear equipment changes:
 
@@ -212,6 +214,9 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Added Tragedine
 - Added Comedine
 
+### Armour
+- Added Ether Stone
+
 ### Gear
 - Removed C Circuit
 - Added A/C
@@ -221,6 +226,9 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 ### Items
 - Added Tragedine
 - Added Comedine
+
+### Armour
+- Added Ether Stone
 
 ### Gear
 - Added Magic Guard
@@ -234,6 +242,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 ### Armour
 - Added Stamina Ring
 - Added Guardian Ring
+- Added Ether Stone
 
 ### Gear
 - Added Magic Guard
@@ -289,7 +298,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Added Water Stone
 
 
-## Tamuz
+## Tammuz
 ### Items
 - Added Tragedine
 - Added Comedine
@@ -309,6 +318,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Added Holy Pendant
 - Added Life Stone
 - Added Ether Doubler
+- Added Ether Stone
 
 ### Gear
 - Removed A Circuit
@@ -780,10 +790,10 @@ Allows Bart to have useful party-wide buffs in exchange for no healing.
 - Tornado: STTX to TTSX.
 
 ## Brigandier/Andvari:
-- Chain Whip/Spark Wave: Uses the Ether stat
-- Blood Snake: 90% Wither (pending)
-- Dead Cannon: 95% Wither (pending)
-- Dance Wave/Sky Drive: 100% Weaken (pending)
+- Chain Whip: 90% Weaken (pending)
+- Spark Wave: 95% Weaken (pending)
+- Blood Snake/Dead Cannon: Uses the Ether stat
+- Dance Wave/Sky Drive: 100% Wither (pending)
 - Dead Dance: 100% Resist down
 - Soul End: 100% Ether power halved 
 
