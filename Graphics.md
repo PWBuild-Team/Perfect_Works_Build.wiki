@@ -25,7 +25,7 @@ To check the aspect ratio of the game, trigger a battle while in the Gears. When
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/battle_43.jpg" align="centre" height="197" width="263"></a>
 <a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/battle_SAR.jpg" align="centre" height="197" width="290"></a>
 
-The resized-portraits patch exists to complement this aspect ratio, which is approximately 3:2. ePSXe will show the game with these proportions by default when you use its "ePSXe core GPU". Other emulators will vary.
+The resized-portraits patch exists to complement this aspect ratio, which is approximately 3:2 (letterboxed within a 10:7 display aspect ratio). ePSXe will show the game with these proportions by default when you use its "ePSXe core GPU". Other emulators will vary.
 
 # Portrait fixes
 
