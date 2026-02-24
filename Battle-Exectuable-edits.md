@@ -64,6 +64,9 @@ This page covers differences made to the battle executable (0038) between the or
 |0x0002B3F8-0x0002B3FF|Fuel saver code|0.4.0|
 |0x0002BAC0|Increase Chu-Chu's crit rate to 25%|0.5.1|
 |0x0002BB14|Bart Jr Doll sets Chu-Chu's crit rate to 100%|0.5.1|
+|0x0002C908|Gear Ether amp cap adjustment for ETH Down|0.4.0|
+|0x0002C910-0x0002C915|Gear Ether amp cap adjustment for ETH Down|0.4.0|
+|0x0002C91C|Gear Ether amp cap adjustment for ETH Down|0.4.0|
 |0x0002CB20|Increase Deathblow Hyper Mode points|0.8.2|
 |0x0002CB28|Increase Deathblow Hyper Mode points|0.8.2|
 |0x0002CB40|Increase Deathblow Hyper Mode points|0.8.2|
@@ -82,6 +85,9 @@ This page covers differences made to the battle executable (0038) between the or
 |0x0002D7FC|Overhaul Elly's Ether mechanics|0.5.0|
 |0x0002D800|Overhaul Elly's Ether mechanics|0.5.0|
 |0x0002D80C|Overhaul Elly's Ether mechanics|0.5.0|
+|0x0002DE8A-0x0002DE8F|Gear Ether amp cap adjustment for ETH Down|0.4.0|
+|0x0002DE94-0x0002DE9B|Gear Ether amp cap adjustment for ETH Down|0.4.0|
+|0x0002DEA0-0x0002DEDF|Gear Ether amp cap adjustment for ETH Down|0.4.0|
 |0x0002DFF0|Gear effects and A+/A-/D+/D-|0.4.0|
 |0x000539EC|Auto Booster equipment|0.4.0|
 |0x00053A60|Auto Booster equipment|0.4.0|
