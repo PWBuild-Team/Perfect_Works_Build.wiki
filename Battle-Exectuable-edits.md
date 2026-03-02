@@ -25,15 +25,26 @@ This page covers differences made to the battle executable (0038) between the or
 |0x000255D8|Gear effects and A+/A-/D+/D-|0.4.0|
 |0x000255DC-0x00025617|Add Def Up effect|0.4.0|
 |0x0002561C-0x0002568F|Add Def Up effect|0.4.0|
-|0x00025694|Add Def Up effect|0.4.0|
-|0x0002569C-0x000256C7|Add Def Up effect|0.4.0|
-|0x000256CC-0x000256D3|Add Def Up effect|0.4.0|
-|0x000256D8-0x00025746|Add Def Up effect|0.4.0|
-|0x0002574C-0x00025752|Add Def Up effect|0.4.0|
-|0x00025758-0x000257C7|Add Def Up effect|0.4.0|
-|0x000257CC-0x0002582D|Add Def Up effect|0.4.0|
-|0x00025834-0x0002583F|Add Def Up effect|0.4.0|
-|0x000258AC|Gear damage calculation fix with X attacks|0.4.5|
+|0x00025694|Add Def Up effect, enemy resistance to Pierce, and Wither/Weaken|0.4.0|
+|0x0002569C-0x000256A0|Add Def Up effect, enemy resistance to Pierce, and Wither/Weaken|0.4.0|
+|0x000256A4-0x000256AB|Add Def Up effect|0.4.0|
+|0x000256AC|Add Def Up effect, enemy resistance to Pierce, and Wither/Weaken|0.4.0|
+|0x000256B0|Add Def Up effect|0.4.0|
+|0x000256B4-0x000256C7|Add Def Up effect, enemy resistance to Pierce, and Wither/Weaken|0.4.0|
+|0x000256C8|Enemy resistance to Pierce and Wither/Weaken|0.4.0|
+|0x000256CC-0x000256D3|Add Def Up effect, enemy resistance to Pierce, and Wither/Weaken|0.4.0|
+|0x000256D8-0x00025747|Add Def Up effect, enemy resistance to Pierce, and Wither/Weaken|0.4.0|
+|0x00025748|Enemy resistance to Pierce and Wither/Weaken|0.4.0|
+|0x0002574C-0x00025753|Add Def Up effect, enemy resistance to Pierce, and Wither/Weaken|0.4.0|
+|0x00025758-0x000257C7|Add Def Up effect, enemy resistance to Pierce, and Wither/Weaken|0.4.0|
+|0x000257C8|Enemy resistance to Pierce and Wither/Weaken|0.4.0|
+|0x000257CC-0x0002582F|Add Def Up effect, enemy resistance to Pierce, and Wither/Weaken|0.4.0|
+|0x00025830|Enemy resistance to Pierce and Wither/Weaken|0.4.0|
+|0x00025834-0x0002583F|Add Def Up effect, enemy resistance to Pierce, and Wither/Weaken|0.4.0|
+|0x00025840-0x000258AB|Enemy resistance to Pierce and Wither/Weaken|0.4.0|
+|0x000258AC|Gear damage calculation fix with X attacks, add Def Up effect, enemy resistance to Pierce, and Wither/Weaken|0.4.5|
+|0x000258B0|Enemy resistance to Pierce and Wither/Weaken|0.4.0|
+|0x000258B8-0x000258CB|Enemy resistance to Pierce and Wither/Weaken|0.4.0|
 |0x00025920|Gear damage calculation fix with X attacks|0.4.5|
 |0x00025B38|Overhaul Elly's Ether mechanics|0.5.0|
 |0x00025B3C|Overhaul Elly's Ether mechanics|0.5.0|
