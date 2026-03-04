@@ -62,6 +62,19 @@ This page covers differences made to the battle executable (0038) between the or
 |0x00028534-0x0002853B|Apply new Drives to battle stats|0.4.0|
 |0x00028540-0x0002854F|Apply new Drives to battle stats|0.4.0|
 |0x00028F98|Weltall's attack is no longer halved|0.5.2|
+|0x00029B3C|Def Up lasts for 255 turns|0.4.0|
+|0x00029B44-0x00029B4B|Def Up lasts for 255 turns|0.4.0|
+|0x00029B68|Def Up lasts for 255 turns|0.4.0|
+|0x00029B6C-0x00029B70|Def Up lasts for 255 turns|0.4.0|
+|0x00029B78-0x00029B7F|Def Up lasts for 255 turns|0.4.0|
+|0x00029B90-0x00029BB3|Def Up lasts for 255 turns|0.4.0|
+|0x00029BEC-0x00029BF4|Def Up lasts for 255 turns|0.4.0|
+|0x00029BFC|Def Up lasts for 255 turns|0.4.0|
+|0x00029C04-0x00029C0B|Def Up lasts for 255 turns|0.4.0|
+|0x00029C19-0x00029C47|Def Up lasts for 255 turns|0.4.0|
+|0x00029C4C-0x00029C5B|Def Up lasts for 255 turns|0.4.0|
+|0x00029C60-0x00029C7F|Def Up lasts for 255 turns|0.4.0|
+|0x00029C85-0x00029CA3|Def Up lasts for 255 turns|0.4.0|
 |0x0002AB04|Auto Booster equipment|0.4.0|
 |0x0002AB0C|Auto Booster equipment|0.4.0|
 |0x0002AB18-0x0002AB1F|Auto Booster equipment|0.4.0|
