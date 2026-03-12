@@ -49,6 +49,7 @@ This page covers differences made to the battle executable (0038) between the or
 |0x00025B38|Overhaul Elly's Ether mechanics|0.5.0|
 |0x00025B3C|Overhaul Elly's Ether mechanics|0.5.0|
 |0x00025B48|Overhaul Elly's Ether mechanics|0.5.0|
+|0x00025EFC|Every effect lasts for five turns|0.4.0|
 |0x00026224-0x00026233|Gear effects and A+/A-/D+/D-|0.4.0|
 |0x00026238-0x0002624B|Gear effects and A+/A-/D+/D-|0.4.0|
 |0x00026250-0x00026257|Gear effects and A+/A-/D+/D-|0.4.0|
