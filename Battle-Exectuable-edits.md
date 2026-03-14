@@ -41,11 +41,13 @@ This page covers differences made to the battle executable (0038) between the or
 |0x000257CC-0x0002582F|Add Def Up effect, enemy resistance to Pierce, and Wither/Weaken|0.4.0|
 |0x00025830|Enemy resistance to Pierce and Wither/Weaken|0.4.0|
 |0x00025834-0x0002583F|Add Def Up effect, enemy resistance to Pierce, and Wither/Weaken|0.4.0|
-|0x00025840-0x000258AB|Enemy resistance to Pierce and Wither/Weaken|0.4.0|
+|0x00025840-0x0002589F|Enemy resistance to Pierce and Wither/Weaken|0.4.0|
+|0x000258A0-0x000258AB|Pierce zeroes out both defense stats|0.4.0|
 |0x000258AC|Gear damage calculation fix with X attacks, add Def Up effect, enemy resistance to Pierce, and Wither/Weaken|0.4.0|
 |0x000258B0|Enemy resistance to Pierce and Wither/Weaken|0.4.0|
 |0x000258B8-0x000258CB|Enemy resistance to Pierce and Wither/Weaken|0.4.0|
 |0x00025920|Gear damage calculation fix with X attacks|0.4.5|
+|0x00025924-0x00025933|Pierce zeroes out both defense stats|0.4.0|
 |0x00025B38|Overhaul Elly's Ether mechanics|0.5.0|
 |0x00025B3C|Overhaul Elly's Ether mechanics|0.5.0|
 |0x00025B48|Overhaul Elly's Ether mechanics|0.5.0|
