@@ -28,4 +28,6 @@ This page highlights changes the patcher makes to the ROM regardless of what pat
 * A minor camera glitch has been fixed where the dormitory is loading after the Baptismal Ceremony.
 * The music when Fei rests after the Baptismal Ceremony no longer cuts off.
 * The orientation of the party when entering the orphanage from the world map has been corrected.
-* A fix has been applied to prevent triggering two of Billy's dialogues at once in his room at the orphanage. 
+* A fix has been applied to prevent triggering two of Billy's dialogues at once in his room at the orphanage.
+* Fei's sad portrait is used instead of his regular one in the disc 2 scene where he is despondent and talks to Wiseman.
+* The timing of Grahf's dialogue when he appears in Bethlehem has been adjusted to give it the focus for longer.
