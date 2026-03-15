@@ -78,6 +78,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Eagle Gunner > Egil Gunner - See above.
 - Edin > Edain - Reference to an Irish myth. Corrected the misspelling of the original name.
 - Harlute > Harut - Angel paired with Marut in the Quran. Corrected the misspelling of the original name.
+- Lil'Allemange > Li'l Ahriman - An evil spirit in Zoroastrianism. Corrected the misspelling of the original name.
 - Marlute > Marut - Angel paired with Harut in the Quran. Corrected the misspelling of the original name.
 - Miang's Gear > C1 Vierge - Changed to use the Perfect Works name.
 - Opiomorph > Ophiomorphous - Serpent in Gnostic lore according to a A Dictionary of Angels. Corrected the misspelling of the original name.
@@ -151,7 +152,7 @@ This list refers to completely new additions such as info drawn from Perfect Wor
 - Ol' Man Bal's Gear tutorial has been expanded to cover the basics of Attack Levels.
 - The deaths of Bart's parents and Margie's parents has been changed from execution to suicide akin to Perfect Works.
 - Jesse now gives a tutorial on Hyper Mode when talking to him in Shevat.
-- Liquid Sky is referred to by Jessie and Sigurd in the gunroom and by Maison after Shakhan.
+- Liquid Sky is referred to by Jesse and Sigurd in the gunroom and by Maison after Shakhan.
 - After the Solaris section, Karellen talks to the Ministry about the toll his experiments have taken on Cain's body.
 - In Merkabah, Karellen makes an additional comment on Ramsus' origins.
 - The names of the Gazel Ministry are referenced by Karellen in their final scene.
@@ -167,7 +168,7 @@ This list refers to completely new additions such as info drawn from Perfect Wor
 - Friends Again > Reunion
 - Reapers' Ship > Verus' Ship
 - Ocean Floor > Seafloor Ruins
-- Gate 1 Margie > Gate 1 Nisan
+- Gate 1- Margie > Gate 1 - Nisan
 - Escape Solaris > On the Run
 - Krelian's Lab > Karellen's Lab
 - Above Mahanon > Machanon Rises!
