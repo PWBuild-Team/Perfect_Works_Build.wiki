@@ -52,10 +52,18 @@ This page covers differences made to the battle executable (0038) between the or
 |0x00025B3C|Overhaul Elly's Ether mechanics|0.5.0|
 |0x00025B48|Overhaul Elly's Ether mechanics|0.5.0|
 |0x00025EFC|Every effect lasts for five turns|0.4.0|
+|0x000261EC-0x0002621F|Resist Element and Weak to effects|0.4.0|
 |0x00026224-0x00026233|Gear effects and A+/A-/D+/D-|0.4.0|
 |0x00026238-0x0002624B|Gear effects and A+/A-/D+/D-|0.4.0|
 |0x00026250-0x00026257|Gear effects and A+/A-/D+/D-|0.4.0|
+|0x00026AFC-0x00026B03|Resist Element and Weak to effects|0.4.0|
+|0x00026B18|Resist Element and Weak to effects|0.4.0|
 |0x00026B30-0x00026B37|Gear effects and A+/A-/D+/D-|0.4.0|
+|0x00026B4C|Resist Element and Weak to effects|0.4.0|
+|0x00026BF0|Resist Element and Weak to effects|0.4.0|
+|0x00026C14|Resist Element and Weak to effects|0.4.0|
+|0x00026C1C|Resist Element and Weak to effects|0.4.0|
+|0x00026C20|Resist Element and Weak to effects|0.4.0|
 |0x00027B70|Add Def Up effect|0.4.0|
 |0x0002846C|Apply new Drives to battle stats|0.4.0|
 |0x0002847C|Apply new Drives to battle stats|0.4.0|
