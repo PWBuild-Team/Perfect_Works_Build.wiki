@@ -52,6 +52,12 @@ This page covers differences made to the battle executable (0038) between the or
 |0x00025B3C|Overhaul Elly's Ether mechanics|0.5.0|
 |0x00025B48|Overhaul Elly's Ether mechanics|0.5.0|
 |0x00025EFC|Every effect lasts for five turns|0.4.0|
+|0x0002612C|Deathblow effects can be applied to a character|0.4.0|
+|0x00026154|Deathblow effects can be applied to a character|0.4.0|
+|0x0002616C|Deathblow effects can be applied to a character|0.4.0|
+|0x0002619C|Deathblow effects can be applied to a character|0.4.0|
+|0x000261A4-0x000261B3|Deathblow effects can be applied to a character|0.4.0|
+|0x000261B8-0x000261EB|Deathblow effects can be applied to a character|0.4.0|
 |0x000261EC-0x0002621F|Resist Element and Weak to effects|0.4.0|
 |0x00026224-0x00026233|Gear effects and A+/A-/D+/D-|0.4.0|
 |0x00026238-0x0002624B|Gear effects and A+/A-/D+/D-|0.4.0|
@@ -65,6 +71,7 @@ This page covers differences made to the battle executable (0038) between the or
 |0x00026C1C|Resist Element and Weak to effects|0.4.0|
 |0x00026C20|Resist Element and Weak to effects|0.4.0|
 |0x00027B70|Add Def Up effect|0.4.0|
+|0x00027BC4-0x00027BD7|Deathblow effects can be applied to a character|0.4.0|
 |0x0002846C|Apply new Drives to battle stats|0.4.0|
 |0x0002847C|Apply new Drives to battle stats|0.4.0|
 |0x00028484-0x000284DF|Apply new Drives to battle stats|0.4.0|
@@ -99,6 +106,9 @@ This page covers differences made to the battle executable (0038) between the or
 |0x0002B3F8-0x0002B3FF|Fuel saver code|0.4.0|
 |0x0002BAC0|Increase Chu-Chu's crit rate to 25%|0.5.1|
 |0x0002BB14|Bart Jr Doll sets Chu-Chu's crit rate to 100%|0.5.1|
+|0x0002BC98|Deathblow effects can be applied to a character|0.4.0|
+|0x0002BE48|Deathblow effects can be applied to a character|0.4.0|
+|0x0002BE5C|Deathblow effects can be applied to a character|0.4.0|
 |0x0002C908|Gear Ether amp cap adjustment for ETH Down|0.4.0|
 |0x0002C910-0x0002C915|Gear Ether amp cap adjustment for ETH Down|0.4.0|
 |0x0002C91C|Gear Ether amp cap adjustment for ETH Down|0.4.0|
