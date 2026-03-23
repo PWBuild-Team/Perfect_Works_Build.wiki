@@ -56,7 +56,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Rattan > Kenren - Reference to Sha Wujing's original title in Journey to the West. Changed from a translation of one of the two kanji in the original name to a direct Japanese transliteration into Roman characters.
 - Renk > Rank - Possibly referring to Otto Rank. Corrected the misspelling of the original name.
 - Ricdeau > Rikudou - Japanese term, possibly referring to the Buddhist idea of Six Paths. Corrected the misspelling of the original name.
-- Stratski > Strachey - Possible reference to James Strachey. Although the transliteration is off, it fits with the psychoanalysts naming convention among Geburah members.
+- Stratski > Strachey - Possible reference to James Strachey. Although the transliteration of the name is incorrect, it fits with the Freud-related psychoanalysts naming convention among Geburah members.
 - Suzarn > Suzanne - Corrected the misspelling of the original name.
 - Taura > Torah - First five books of the Hebrew bible. Corrected the misspelling of the original name.
 - Tolone > Throne - Derived from Thrones, the third highest angelic order to Seraphim and Cherubim in Christianity. Corrected the misspelling of the original name.
@@ -92,7 +92,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 ## Places
 - Aquvy > Aqvi - Written as 'Acvi' in Perfect Works. Spelt as 'Aqvi' as an identical term is used officially in Final Fantasy Type-0.
 - Arbot/Arebato > Araboth - The seventh heaven, housing the throne. Restored reference and made consistent.
-- Aveh > Av - Fifth month of the Hebrew calendar. Corrected the misspelling of the original name (still has a slight 'e' sound at the end when spoken).
+- Aveh > Av - Fifth month of the Hebrew calendar. Corrected the misspelling of the original name.
 - Bledavik > Breidablik - Home of Baldr in Norse mythology. Corrected the misspelling of the original name.
 - Elru > Elul - Sixth month of the Hebrew calendar. Corrected the misspelling of the original name.
 - Etrenank > Etemenanki - Ziggurat dedicated to Marduk. Corrected the misspelling of the original name.
@@ -121,6 +121,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Ravine > Lawine - The German word for 'avalanche', used as the name for a terrorist group in the Zeboim era. Corrected the original misspelling, restoring the reference to a terrorist group in another well-known Squaresoft game. 
 - Razael > Raziel - Angel in Jewish mysticism, who gave Adam secrets about the universe. Corrected the misspelling of the original name.
 - Reapers/Wels > Verus - Possible reference to the Latin term for 'truth'. Corrected the mistranslation of the original name, as per official localisation of the same term in Xenoblade Chronicles X.
+- Transfer (of ships) > Gate-jump - Changed to make the connection to Gate technology clearer and allude to the similar (but not identical) concept in Xenosaga.
 - Urobolus > Ouroboros - Greek term for tail-eating snake, a symbol of infinity. Corrected the misspelling of the original name.
 - Yabeh > Deus - Reference to the name considered for Deus early in development. Changed to Deus for consistency.
 
@@ -151,6 +152,7 @@ This list refers to completely new additions such as info drawn from Perfect Wor
 - Bart now gives a tutorial on getting on/off Gears when starting to explore the stalactite cave.
 - Ol' Man Bal's Gear tutorial has been expanded to cover the basics of Attack Levels.
 - The deaths of Bart's parents and Margie's parents has been changed from execution to suicide akin to Perfect Works.
+- Billy introduces himself to Fei just before the Arc-en-Ciel battle.
 - Jesse now gives a tutorial on Hyper Mode when talking to him in Shevat.
 - Liquid Sky is referred to by Jesse and Sigurd in the gunroom and by Maison after Shakhan.
 - After the Solaris section, Karellen talks to the Ministry about the toll his experiments have taken on Cain's body.
@@ -181,7 +183,7 @@ This list refers to completely new additions such as info drawn from Perfect Wor
 - The various jukeboxes in the game now show the official English track titles when playing.
 - All references to Chu-Chu are now pointers, which means that anything in the script with the name "Chu-Chu" will now load the nickname the player gave her.
 - All characters with portraits are named when speaking, except the Gazel Ministry.
-- El prefix in Hebrew has been added to the names of the Omnigears.
+- El prefix in Hebrew has been added to the names of the Omnigears (menus only).
 - On the rename screen, Accept/Cancel have been changed to Enter/Delete.
 - DeathBlow has been changed to Deathblow.
 - Enemy names are consistent between the main game, arena selection screen and arena portraits.
