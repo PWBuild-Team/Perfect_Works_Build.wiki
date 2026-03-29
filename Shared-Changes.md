@@ -31,3 +31,4 @@ This page highlights changes the patcher makes to the ROM regardless of what pat
 * A fix has been applied to prevent triggering two of Billy's dialogues at once in his room at the orphanage.
 * Fei's sad portrait is used instead of his regular one in the disc 2 scene where he is despondent and talks to Wiseman.
 * The timing of Grahf's dialogue when he appears in Bethlehem has been adjusted to give it the focus for longer.
+* Fei and Bart advance sprites in better sync with their dialogue during the Merkabah-mission briefing on the Excalibur.
