@@ -5,7 +5,7 @@ For anyone implementing changes to the game's script, to keep things consistent 
 For all spelling, the target is US English.
 
 ### Numbers
-- Amounts of things, measurements of time: 1-100 spelled out, 101+ as numerals (eg. three gates, twelve years, 500 years)
+- Amounts of things, measurements of time: 1-100 spelled out, decimals and 101+ as numerals (eg. three gates, twelve years, 0.67 seconds, 500 years)
 - Abbreviated, unabbreviated, or implicit measurements: always numerals (5 kph, 10 repsol per hour, 1000 sharls, incoming speed 120)
 - Ages: always numerals (eg. aged 3, 7 years old, my son is 16)
 - Money: always numerals (eg. 3000G)
@@ -39,7 +39,7 @@ For all spelling, the target is US English.
     - No question mark after an interruption, only when it was obviously going to be a question (eg. Why did—)
     - Exclamations (and therefore interrobangs) after a heated interruption are ok (eg. That's not—! Why the hell—!?)
 - \- Dashes with spaces around headings for some computer readouts etc -
-- Tildes for elongating vowels only when the character is si~ngi~ng.
+- Tildes for elongating vowels only when the character is si\~ngi\~ng.
 - Acronyms never have full stops, so DNA not D.N.A.
 - Always okay, never OK or O.K.
 - Alright rather than all right.
