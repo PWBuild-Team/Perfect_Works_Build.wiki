@@ -2,7 +2,7 @@
 
 While not a complete retranslation, the aim of the script patch is a story that's as faithful as possible to the Japanese version of the game, and to raise the dialogue's presentation to a more modern standard of consistency by sticking to a [[style guide|Game-Script-Style-Guide]].
 
-It uses the original English localisation by Richard Honeywood as its basis, and so the overall tone and classic scenes will remain familiar to long-time players, but many names, key terms, mistranslations, and countless instances of incorrect grammar and punctuation have been corrected. Most importantly, we have attempted to restore the various philosophical, mythological, and religious references that were originally intended by the creators - this is done through careful research and not personal taste or guesswork.
+It uses the original English localisation by Richard Honeywood as its basis, and so the overall tone and classic scenes will remain familiar to long-time players, but many names, key terms, mistranslations, and countless instances of incorrect grammar and punctuation have been corrected. Most importantly, we have attempted to restore the various philosophical, mythological, and religious references that were originally intended by the creators - this is done through careful research, not personal taste, and only in rare cases is there any guesswork.
 
 Some official details from Perfect Works have been added to deepen the in-game lore. Where the original game script (even in Japanese) is contradicted by information in Perfect Works, dialogue has been changed to reflect Perfect Works.
 
@@ -104,6 +104,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Thames > Tamuz - Fourth month of the Hebrew calendar. Corrected the misspelling of the original name.
 
 ## Terms
+- Abel (Solarians) > Abal - Corrected the misspelling of the original name. Not to be confused with the character Abel, although possibly derived from the same biblical reference.
 - Anima Relics > Vessels of Anima - Artifacts that align with gears. Changed to use more accurate translation, as per Xenosaga.
 - Anonelbe > Ahnenerbe - German for 'Ancestral Heritage'. Corrected the misspelling of the original name.
 - Day of Destruction > Day of Collapse - Event where Grahf destroyed most of the population. Changed to use the same name more consistently.
@@ -121,7 +122,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Ravine > Lawine - The German word for 'avalanche', used as the name for a terrorist group in the Zeboim era. Corrected the original misspelling, restoring the reference to a terrorist group in another well-known Squaresoft game. 
 - Razael > Raziel - Angel in Jewish mysticism, who gave Adam secrets about the universe. Corrected the misspelling of the original name.
 - Reapers/Wels > Verus - Possible reference to the Latin term for 'truth'. Corrected the mistranslation of the original name, as per official localisation of the same term in Xenoblade Chronicles X.
-- Transfer (of ships) > Gate-jump - Changed to make the connection to Gate technology clearer and allude to the similar (but not identical) concept in Xenosaga.
+- Transfer (of ships) > Gate-jump - Changed to make the idea of teleporting via Gate technology clearer and allude to the similar (but not identical) concept in Xenosaga.
 - Urobolus > Ouroboros - Greek term for tail-eating snake, a symbol of infinity. Corrected the misspelling of the original name.
 - Yabeh > Deus - Reference to the name considered for Deus early in development. Changed to Deus for consistency.
 
