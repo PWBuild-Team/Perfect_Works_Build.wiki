@@ -2,6 +2,13 @@ This page contains notes for the previous builds before the current minor releas
 
 # Version 0.9
 
+## Version 0.9.3
+
+02/28/2026
+
+- Failure to boot when fast text is used with disc 2 has been fixed.
+- Siebzhen's frames have had their HP increased by 5000.
+
 ## Version 0.9.2
 
 02/22/2026
