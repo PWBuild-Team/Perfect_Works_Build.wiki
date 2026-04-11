@@ -12,6 +12,10 @@ This page covers differences made to the battle executable (0038) between the or
 |0x0001367C|Auto Booster equipment|0.4.0|
 |0x00013680-0x00013687|Add Def Up effect|0.4.0|
 |0x00013688-0x000136D3|Auto Booster equipment|0.4.0|
+|0x00024A70-0x00024A77|Deathblow effects cannot be used in Combo|0.4.0|
+|0x00024A7C-0x00024A83|Deathblow effects cannot be used in Combo|0.4.0|
+|0x00024A88-0x00024A8F|Deathblow effects cannot be used in Combo|0.4.0|
+|0x00024A94-0x00024A9B|Deathblow effects cannot be used in Combo|0.4.0|
 |0x000254A8-0x000254AF|Gear effects and A+/A-/D+/D-|0.4.0|
 |0x000254DC-0x000254E3|Gear effects and A+/A-/D+/D-|0.4.0|
 |0x000254E8-0x000254EE|Gear effects and A+/A-/D+/D-|0.4.0|
