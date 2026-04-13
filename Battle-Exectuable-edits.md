@@ -12,9 +12,12 @@ This page covers differences made to the battle executable (0038) between the or
 |0x0001367C|Auto Booster equipment|0.4.0|
 |0x00013680-0x00013687|Add Def Up effect|0.4.0|
 |0x00013688-0x000136D3|Auto Booster equipment|0.4.0|
+|0x00024A60-0x00024A68|Effects code separation and increased power flexibility|0.4.0|
 |0x00024A70-0x00024A77|Deathblow effects cannot be used in Combo|0.4.0|
+|0x00024A78|Effects code separation and increased power flexibility|0.4.0|
 |0x00024A7C-0x00024A83|Deathblow effects cannot be used in Combo|0.4.0|
 |0x00024A88-0x00024A8F|Deathblow effects cannot be used in Combo|0.4.0|
+|0x00024A90|Effects code separation and increased power flexibility|0.4.0|
 |0x00024A94-0x00024A9B|Deathblow effects cannot be used in Combo|0.4.0|
 |0x000254A8-0x000254AF|Gear effects and A+/A-/D+/D-|0.4.0|
 |0x000254DC-0x000254E3|Gear effects and A+/A-/D+/D-|0.4.0|
@@ -55,16 +58,34 @@ This page covers differences made to the battle executable (0038) between the or
 |0x00025B38|Overhaul Elly's Ether mechanics|0.5.0|
 |0x00025B3C|Overhaul Elly's Ether mechanics|0.5.0|
 |0x00025B48|Overhaul Elly's Ether mechanics|0.5.0|
+|0x00025E3C-0x00025EFB|Effects code separation and increased power flexibility|0.4.0|
 |0x00025EFC|Every effect lasts for five turns|0.4.0|
+|0x00025EF0-0x00025F3F|Effects code separation and increased power flexibility|0.4.0|
+|0x00025F44-0x00025F52|Effects code separation and increased power flexibility|0.4.0|
+|0x00025F5C-0x00025FA4|Effects code separation and increased power flexibility|0.4.0|
+|0x00025FB0-0x00025FBF|Effects code separation and increased power flexibility|0.4.0|
+|0x00025FC4-0x0002604F|Effects code separation and increased power flexibility|0.4.0|
+|0x00026058-0x00026117|Effects code separation and increased power flexibility|0.4.0|
+|0x0002611C-0x0002612B|Effects code separation and increased power flexibility|0.4.0|
 |0x0002612C|Deathblow effects can be applied to a character|0.4.0|
+|0x00026130-0x00026147|Effects code separation and increased power flexibility|0.4.0|
+|0x0002614C|Effects code separation and increased power flexibility|0.4.0|
 |0x00026154|Deathblow effects can be applied to a character|0.4.0|
+|0x0002615A|Effects code separation and increased power flexibility|0.4.0|
+|0x00026160-0x00026167|Effects code separation and increased power flexibility|0.4.0|
 |0x0002616C|Deathblow effects can be applied to a character|0.4.0|
+|0x00026175-0x00026183|Effects code separation and increased power flexibility|0.4.0|
+|0x00026188|Effects code separation and increased power flexibility|0.4.0|
+|0x00026190-0x00026197|Effects code separation and increased power flexibility|0.4.0|
 |0x0002619C|Deathblow effects can be applied to a character|0.4.0|
+|0x000261A0|Effects code separation and increased power flexibility|0.4.0|
 |0x000261A4-0x000261B3|Deathblow effects can be applied to a character|0.4.0|
+|0x000261B4|Effects code separation and increased power flexibility|0.4.0|
 |0x000261B8-0x000261EB|Deathblow effects can be applied to a character|0.4.0|
 |0x000261EC-0x0002621F|Resist Element and Weak to effects|0.4.0|
 |0x00026224-0x00026233|Gear effects and A+/A-/D+/D-|0.4.0|
 |0x00026238-0x0002624B|Gear effects and A+/A-/D+/D-|0.4.0|
+|0x0002624C|Effects code separation and increased power flexibility|0.4.0|
 |0x00026250-0x00026257|Gear effects and A+/A-/D+/D-|0.4.0|
 |0x00026AFC-0x00026B03|Resist Element and Weak to effects|0.4.0|
 |0x00026B18|Resist Element and Weak to effects|0.4.0|
@@ -138,5 +159,8 @@ This page covers differences made to the battle executable (0038) between the or
 |0x0002DE94-0x0002DE9B|Gear Ether amp cap adjustment for ETH Down|0.4.0|
 |0x0002DEA0-0x0002DEDF|Gear Ether amp cap adjustment for ETH Down|0.4.0|
 |0x0002DFF0|Gear effects and A+/A-/D+/D-|0.4.0|
+|0x000539A4|Effects code separation and increased power flexibility|0.4.0|
+|0x000539B0|Effects code separation and increased power flexibility|0.4.0|
+|0x000539BD|Effects code separation and increased power flexibility|0.4.0|
 |0x000539EC|Auto Booster equipment|0.4.0|
 |0x00053A60|Auto Booster equipment|0.4.0|
