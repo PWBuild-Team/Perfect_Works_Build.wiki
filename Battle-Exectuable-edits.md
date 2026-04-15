@@ -53,8 +53,13 @@ This page covers differences made to the battle executable (0038) between the or
 |0x000258AC|Gear damage calculation fix with X attacks, add Def Up effect, enemy resistance to Pierce, and Wither/Weaken|0.4.0|
 |0x000258B0|Enemy resistance to Pierce and Wither/Weaken|0.4.0|
 |0x000258B8-0x000258CB|Enemy resistance to Pierce and Wither/Weaken|0.4.0|
+|0x000258FC-0x00025907|Divvy Up|0.4.0|
+|0x00025908-0x00025913|Deathblow code cleanup|0.4.0|
+|0x00025916-0x0002591F|Divvy Up|0.4.0|
 |0x00025920|Gear damage calculation fix with X attacks|0.4.5|
 |0x00025924-0x00025933|Pierce zeroes out both defense stats|0.4.0|
+|0x00025934-0x00025937|Divvy Up|0.4.0|
+|0x0002593C-0x00025941|Divvy Up|0.4.0|
 |0x00025B38|Overhaul Elly's Ether mechanics|0.5.0|
 |0x00025B3C|Overhaul Elly's Ether mechanics|0.5.0|
 |0x00025B48|Overhaul Elly's Ether mechanics|0.5.0|
@@ -95,6 +100,7 @@ This page covers differences made to the battle executable (0038) between the or
 |0x00026C14|Resist Element and Weak to effects|0.4.0|
 |0x00026C1C|Resist Element and Weak to effects|0.4.0|
 |0x00026C20|Resist Element and Weak to effects|0.4.0|
+|0x000278C8-0x000278CD|Deathblow code cleanup|0.4.0|
 |0x00027B70|Add Def Up effect|0.4.0|
 |0x00027BC4-0x00027BD7|Deathblow effects can be applied to a character|0.4.0|
 |0x0002846C|Apply new Drives to battle stats|0.4.0|
