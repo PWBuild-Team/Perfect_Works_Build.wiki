@@ -150,7 +150,15 @@ This page covers differences made to the battle executable (0038) between the or
 |0x0002D144-0x0002D157|Auto Booster equipment|0.4.0|
 |0x0002D158-0x0002D19F|Fuel saver code|0.4.0|
 |0x0002D1A0-0x0002D1A7|Auto Booster equipment|0.4.0|
-|0x0002D1A8-0x0002D5F3|Fuel saver code|0.4.0|
+|0x0002D1A8-0x0002D53F|Fuel saver code|0.4.0|
+|0x0002D542|Deathblow calculation edits|0.4.0|
+|0x0002D544-0x0002D56B|Fuel saver code|0.4.0|
+|0x0002D56C-0x0002D58E|Deathblow calculation edits|0.4.0|
+|0x0002D590|Fuel saver code|0.4.0|
+|0x0002D594-0x0002D5A7|Deathblow calculation edits|0.4.0|
+|0x0002D5A8|Fuel saver code|0.4.0|
+|0x0002D5AC-0x0002D5B1|Deathblow calculation edits|0.4.0|
+|0x0002D5B4-0x0002D5F3|Fuel saver code|0.4.0|
 |0x0002D5F4|Auto Booster equipment|0.4.0|
 |0x0002D7FC|Overhaul Elly's Ether mechanics|0.5.0|
 |0x0002D800|Overhaul Elly's Ether mechanics|0.5.0|
