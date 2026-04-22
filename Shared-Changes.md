@@ -32,3 +32,6 @@ This page highlights changes the patcher makes to the ROM regardless of what pat
 * Fei's sad portrait is used instead of his regular one in the disc 2 scene where he is despondent and talks to Wiseman.
 * The timing of Grahf's dialogue when he appears in Bethlehem has been adjusted to give it the focus for longer.
 * Fei and Bart advance sprites in better sync with their dialogue during the Merkabah-mission briefing on the Excalibur.
+* Rico's portrait is now used for his dialogue in the Yggdrasil dorm.
+* HP/EP is automatically restored before the Verus ship mission, meaning Billy now joins the party with full health.
+* A bug which prevented Emeralda's theme from playing during her first scene on the Yggdrasil has been fixed.
