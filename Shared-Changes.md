@@ -2,13 +2,10 @@ This page highlights changes the patcher makes to the ROM regardless of what pat
 
 * A bug with Deus' first fight which can freeze the game if he tries to use his HP halve move from a side angle has been fixed.
 * A bug which prevents Billy's Ether elemental ammo from being changed has been fixed.
-* Dan's portrait is no longer missing in a text box during his final scene.
 * Text boxes in the Ethos data bank sequence no longer overlap.
-* Myyah-Elly now has her portrait when explaining the Deus system, as was the case in the Japanese version.
 * Rue Cohen and her grunts now have regular dialogue windows at the end of Fei's battling sign-up scene.
 * New Game is no longer one word in the title screen.
 * Skills are now referred to as Deathblows in the menu.
-* Maria's portrait now appears when talking to her outside Zephyr's throne room.
 * Camera glitches during the fade-in of two Roni/Lacan/Karellen campfire scenes have been fixed.
 * When encountering Amphisbaena in Merkabah, the sound effect when it beats its fists now stays in sync (precision depends on the emulator).
 * Several minor changes have been made to the Merkabah section to improve camera transitions, character sprites/animations, and continuity.
@@ -23,8 +20,6 @@ This page highlights changes the patcher makes to the ROM regardless of what pat
 * An optional line of dialogue from Elly in the Church infirmary has been made easier to trigger.
 * A camera glitch at the start of the scene showing Fei alone in the carbonite prison has been fixed.
 * In the portrait room scene, Rene now calls to the others _before_ they turn to the door.
-* Rico and Fei now have their portraits when Weltall intercepts the Rankar in Noatun.
-* Hammer and Rico now have their portraits when Citan wakes them up on the Yggdrasil.
 * A minor camera glitch has been fixed where the dormitory is loading after the Baptismal Ceremony.
 * The music when Fei rests after the Baptismal Ceremony no longer cuts off.
 * The orientation of the party when entering the orphanage from the world map has been corrected.
@@ -32,6 +27,13 @@ This page highlights changes the patcher makes to the ROM regardless of what pat
 * Fei's sad portrait is used instead of his regular one in the disc 2 scene where he is despondent and talks to Wiseman.
 * The timing of Grahf's dialogue when he appears in Bethlehem has been adjusted to give it the focus for longer.
 * Fei and Bart advance sprites in better sync with their dialogue during the Merkabah-mission briefing on the Excalibur.
-* Rico's portrait is now used for his dialogue in the Yggdrasil dorm.
 * HP/EP is automatically restored before the Verus ship mission, meaning Billy now joins the party with full health.
 * A bug which prevented Emeralda's theme from playing during her first scene on the Yggdrasil has been fixed.
+* Background music now restarts after staying at the inn in Nisan.
+* Background music now plays seamlessly between rooms when exploring Nisan during the Fort Jasper event.
+* The faster version of Elly's theme now persists when loading a save in the Nisan shop before Solaris.
+* In Blackmoon Forest, Fei and Elly's dialogues are now allowed to finish before Elly's Lahan flashback loads.
+* When Fei hears Elly being attacked by the Rankar, a fade-in has been used to mask his sprite loading.
+* In the Yggdrasil engine room scene, control is not returned to the player until after Citan's dialogue finishes.
+* In battle, 'total damage' text has been changed to just 'total', since some attacks can heal.
+* Various character portraits have been added to their dialogues in scenes where they were missing.
