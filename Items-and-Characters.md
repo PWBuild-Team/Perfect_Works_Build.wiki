@@ -13,8 +13,8 @@ To work around limited text space and a lack of descriptions for Deathblows, ico
 - Inflict weakness to each element without blocking the opposite element. (Bart only)
 - Resist Up.
 - Resist Down.
-- Wither: 10% loss of both defenses. This effect has been removed until it has received bug fixes.
-- Weaken: 10% loss of both offenses. This effect has been removed until it has received bug fixes.
+- Wither: 10% loss of both defenses. This effect is unavailable in a Gear.
+- Weaken: 10% loss of both offenses. This effect is unavailable in a Gear.
 - Eth Def Down.
 - Def down.
 - Pierce: Allows an attack to ignore enemy defense completely.
@@ -78,7 +78,6 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Thor GWhip: +100 to +150, effect moved to CCracka GWhip
 - Magnetic Coat: Can be purchased at all gear shops outside of Hammer.
 - Power Magic: Now called E-Generator. Ether Amp +10 to +7. Can be purchased at the Anima Dungeons and Merkabah.
-- Elemental Stones can now be purchased and have Bart's elemental mode effects. Cost 500 over 6000.
 - Ar Guard is now called Body Guard. Can be purchased at Tamuz. Tank Guard and Ar Repairer's effects have been implemented into it. Costs 6000. Weighs 360.
 - Frame HP10 now weighs 175.
 - Frame HP30 now weighs 200.
@@ -136,6 +135,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - E Circuits are now called Eth Circuits.
 - Beam Jammer are now dropped by Swordsmen.
 - B Circuit is now called GHeater, which replaces the unused Ballast. Costs 250.
+- CRES-24800 is now available in the Lighthouse.
 
 # New items:
 
@@ -292,10 +292,6 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Added SubGenerator
 - Added Magnetic Coat
 - Added Ar Repairer
-- Added Wind Stone
-- Added Earth Stone
-- Added Fire Stone
-- Added Water Stone
 
 
 ## Tammuz
@@ -329,10 +325,6 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Added A Charger
 - Added SubGenerator
 - Added Magnetic Coat
-- Added Wind Stone
-- Added Earth Stone
-- Added Fire Stone
-- Added Water Stone
 
 ## Yggdrasil 2/Maison
 ### Items
@@ -401,10 +393,6 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Added Extra Ar +5
 - Added Ether Shield
 - Added A Charger
-- Added- Added Wind Stone
-- Added Earth Stone
-- Added Fire Stone
-- Added Water Stone
 
 
 ## Yggdrasil 3/Maison
@@ -613,6 +601,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Added Deathblower3
 - Added Dreathblower X
 - Added Angel Ar+1
+- Added CRES-24800
 
 ## Deus
 ### Items
@@ -670,7 +659,7 @@ The power modifiers of Gear Deathblows have been increased to encourage usage of
 
 ## Fei:
 - Raijin: 100% ACC Up.
-- Senretsu: 90% Weaken (pending).
+- Senretsu: 90% Weaken.
 - Hagan: 80% Confuse.
 - Hoten: 80% Slow.
 - Tenbu: 100% Add Wind.
@@ -765,7 +754,7 @@ Heimdall and Fenrir both gain the ability to heal in place of Renki, given the m
 ## Bart:
 - Head Hunter: Wind elemental.
 - Twin Sonic: ACC Down.
-- Rhythm Shock: Wither (pending).
+- Rhythm Shock: Wither.
 - Dynamic: Elemental resistance down.
 - Astral: Uses Ether.
 - Bracer: DEF Up.
@@ -843,8 +832,8 @@ Fuel for El Renmazuo's attacks and deathblows have been reduced by 50%.
 - Death Drive: Power 30 to 34.
 - Banderas: Pierce. Power 34 to 20.
 - Dragon Fist: 100% A++/D--. Uses Ether. Power 38 to 40.
-- Fire Bomb: 90% Weaken (pending). Power 42 to 44.
-- Pile Crasher: 90% Wither (pending). Power 46 to 48.
+- Fire Bomb: 90% Weaken. Power 42 to 44.
+- Pile Crasher: 90% Wither. Power 46 to 48.
 - Spin Strike: 80% Confuse. Power 50 to 52.
 - Death Roll: Pierce. Power 54 to 40.
 
@@ -892,7 +881,7 @@ Fuel for El Stier's attacks and deathblows have been reduced by 50%.
 - Forest Dance (foot): Heals all allies
 - Forest Dance (giant): Power: 50 to 70. Heals all allies.
 - Culen Prayer and Myrm Prayer have been combined into Easing Prayer.
-- Nature Rhumba: New spell. Inflicts slow.
+- Nature Rhumba: New spell. Inflicts slow. Targets a single opponent.
 - Maiden Kiss: 8 EP to 5 EP
 
 Chu-Chu’s healing is the selling point of the character outside abusing Drives, but in reality its output is pitiful. Especially considering how you don’t want to drag out gear fights, and you’re sacrificing damage for survivability. Healing is now adjusted to better support your attackers and make her a real viable pick.
