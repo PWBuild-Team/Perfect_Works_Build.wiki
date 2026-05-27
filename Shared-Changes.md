@@ -38,3 +38,4 @@ This page highlights changes the patcher makes to the ROM regardless of what pat
 * In battle, 'total damage' text has been changed to just 'total', since some attacks can heal.
 * Various character portraits have been added to their dialogues in scenes where they were missing.
 * The glitch that allows post-Shakhan access to the earlier Nisan shop menu by loading a save there has been fixed (you can use the rebalanced-items patch to get the rare accessories instead).
+* Defense Up spells now function as intended.
