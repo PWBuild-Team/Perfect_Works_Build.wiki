@@ -46,7 +46,7 @@ A) Make sure the patcher is in the same directory as gamefiles, patches, xdelta 
 
 Q) Is the Perfect Works Build compatible with the No Battle Flashes patch?
 
-A) Unfortunately, it is not, though there are plans to add a battle flashes option.
+A) Unfortunately, it is not, though there is a battle flashes option available on the patcher.
 
 Q) Can the patch be played on real PlayStation hardware?
 
