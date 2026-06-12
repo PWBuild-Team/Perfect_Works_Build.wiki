@@ -46,7 +46,7 @@ This page covers differences made to the battle executable (0038) between the or
 |0x00025758-0x000257C7|Add Def Up effect, enemy resistance to Pierce, and Wither/Weaken|0.4.0|
 |0x000257C8|Enemy resistance to Pierce and Wither/Weaken|0.4.0|
 |0x000257CC-0x00025817|Add Def Up effect, enemy resistance to Pierce, and Wither/Weaken|0.4.0|
-|0x80025818-0x00025832|Wither|0.4.0|
+|0x80025818-0x00025832|Wither|0.10.2|
 |0x00025830|Enemy resistance to Pierce and Wither/Weaken|0.4.0|
 |0x00025834-0x0002583F|Add Def Up effect, enemy resistance to Pierce, and Wither/Weaken|0.4.0|
 |0x00025840-0x0002589F|Enemy resistance to Pierce and Wither/Weaken|0.4.0|
