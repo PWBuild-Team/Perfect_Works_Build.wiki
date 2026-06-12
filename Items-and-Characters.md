@@ -3,6 +3,8 @@ Xenogears is, frankly, terribly balanced. Not exactly its fault in particular, s
 # General:
 - The damage formula has been reworked slightly. On-foot multipliers is lowered from 5/4x to 4/3.5x and Gear went to 4/3.75x, it adds the attack's power to the offensive stat before that multiplier, and deathblows calculations were adjusted differently for both types, although they are meant to be around the same otherwise with the new changes in place.
 - This rebalance patch contains some of its own item names and descriptions, which will take precedence even if the retranslation patch is also in effect.
+- Defense Up spells now function as intended.
+- A bug which prevents Billy's Ether elemental ammo from being changed has been fixed.
 
 # Icons:
 To work around limited text space and a lack of descriptions for Deathblows, icons have been added to the game's font which indicate effects for abilities. An explanation for what each icon means is available here:
