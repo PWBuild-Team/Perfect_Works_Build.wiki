@@ -1,7 +1,6 @@
 This page highlights changes the patcher makes to the ROM regardless of what patches are selected by the user. These changes are primarily bugs or oddities with the original North American release which have been fixed.
 
 * A bug with Deus' first fight which can freeze the game if he tries to use his HP halve move from a side angle has been fixed.
-* A bug which prevents Billy's Ether elemental ammo from being changed has been fixed.
 * Text boxes in the Ethos data bank sequence no longer overlap.
 * Rue Cohen and her grunts now have regular dialogue windows at the end of Fei's battling sign-up scene.
 * New Game is no longer one word in the title screen.
@@ -38,4 +37,3 @@ This page highlights changes the patcher makes to the ROM regardless of what pat
 * In battle, 'total damage' text has been changed to just 'total', since some attacks can heal.
 * Various character portraits have been added to their dialogues in scenes where they were missing.
 * The glitch that allows post-Shakhan access to the earlier Nisan shop menu by loading a save there has been fixed (you can use the rebalanced-items patch to get the rare accessories instead).
-* Defense Up spells now function as intended.
