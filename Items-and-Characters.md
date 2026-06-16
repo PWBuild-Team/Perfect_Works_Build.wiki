@@ -819,7 +819,7 @@ Goddess Eyes now raises Ether as part of the theme of reworking defensive buffs.
 - Double Snap: 80% Ether Machine Shutdown
 - Hard Gun: 85% Ether Machine Shutdown
 - Gun Blaze/Holy Fist: Uses the Ether stat
-- Blaze Shot/Sky Gatling: 1200% Stop
+- Blaze Shot/Sky Gatling: 100% Stop
 - Thousand: 100% Wither (pending)
 - Holy Climb: Uses the Ether stat
 - Holy Soul: 100% Armor loss
