@@ -49,6 +49,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Krelian > Karellen - Reference to Karellen from Childhood's End, whose methods and goals align with his Xenogears counterpart. Corrected the misspelling of the original name.
 - Maison > Mason - Written as 'Mason' in Perfect Works. Changed to be a more common transliteration of the Japanese.
 - Martle > Myrtle - The dog from the Yggdrasil's engine room. Corrected the transliteration.
+- Medena > Medina - Elly's mother. Changed to be a more common transliteration of the Japanese.
 - Miang > Myyah - Romanization of the name used in Perfect Works. Changed to use the Perfect Works name, preserving the intended effect when read backwards.
 - Moulten > Morten - A Lahan resident who Fei meets in Breidablik. Changed to a more likely transliteration.
 - Mugwort > Tenpou - Reference to Zhu Bajie's original title in Journey to the West. Changed from a translation of one of the two kanji in the original name to a direct Japanese transliteration into Roman characters.
@@ -153,6 +154,7 @@ This list refers to completely new additions such as info drawn from Perfect Wor
 - Bart now gives a tutorial on getting on/off Gears when starting to explore the stalactite cave.
 - Ol' Man Bal's Gear tutorial has been expanded to cover the basics of Attack Levels.
 - The deaths of Bart's parents and Margie's parents has been changed from execution to suicide akin to Perfect Works.
+- Billy's gun tutorial now covers which buttons do what.
 - Billy introduces himself to Fei just before the Arc-en-Ciel battle.
 - Jesse now gives a tutorial on Hyper Mode when talking to him in Shevat.
 - Liquid Sky is referred to by Jesse and Sigurd in the gunroom and by Maison after Shakhan.
