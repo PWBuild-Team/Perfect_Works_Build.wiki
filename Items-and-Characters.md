@@ -699,7 +699,7 @@ Xenogears has no fuel costs attached to any of its attacks and deathblows.
 
 Changes apply to both Elly and Vierge.
 
-The mechanics behind Elly's Ether spells have been changed so that the damage reduction chance is replaced with a chance that their damage will be doubled. Her spells have been modified in order to accommodate for the change from a reduction chance to boost chance. This applies to both Elly and Vierge.
+The mechanics behind Elly's Ether spells have been changed so that the damage reduction chance is replaced with a chance that their damage will be doubled. To accomodate for this, the algorithm has been reversed so that the chance of her damage being affected increases with level rather than decreases. Her spells have been modified in order to accommodate for the change from a reduction chance to boost chance. This applies to both Elly and Vierge.
 - Tier 1 spells: 100% to 40%
 - Tier 2 spells: 30% to 10%
 
@@ -736,8 +736,8 @@ All of Citan's deathblow effects are guaranteed to work.
 Citan was interesting to make DB effects for. With everything else he already has, it was decided that his Deathblows would solely benefit himself. A peculiar note is that his sword elementals had 4 less power than the unarmed versions. It was likely done to offset the extra power from his sword. We chose to nerf the rest of his DBs in a similar manner for the same reason.
 
 ## Heimdall/Fenrir:
-- Kentsui: 80% Wither (pending)
-- Ryuei: 85% Wither (pending)
+- Kentsui: 100% Wither 
+- Ryuei: 100% Wither 
 - Shinrai: 90% Resist down
 - Ryuga: 90% Resist down
 - Hakai/Tensho: 100% Camera damage
@@ -781,10 +781,10 @@ Allows Bart to have useful party-wide buffs in exchange for no healing.
 - Tornado: STTX to TTSX.
 
 ## Brigandier/Andvari:
-- Chain Whip: 90% Weaken (pending)
-- Spark Wave: 95% Weaken (pending)
+- Chain Whip: 100% Weaken 
+- Spark Wave: 100% Weaken 
 - Blood Snake/Dead Cannon: Uses the Ether stat
-- Dance Wave/Sky Drive: 100% Wither (pending)
+- Dance Wave/Sky Drive: 100% Wither 
 - Dead Dance: 100% Resist down
 - Soul End: 100% Ether power halved 
 
@@ -820,11 +820,13 @@ Goddess Eyes now raises Ether as part of the theme of reworking defensive buffs.
 - Hard Gun: 85% Ether Machine Shutdown
 - Gun Blaze/Holy Fist: Uses the Ether stat
 - Blaze Shot/Sky Gatling: 100% Stop
-- Thousand: 100% Wither (pending)
+- Thousand: 100% Wither
 - Holy Climb: Uses the Ether stat
 - Holy Soul: 100% Armor loss
 
 - Eth Circuit is now his initial equipment over B Circuit.
+- Purity Light: Grants Def Up to a single target.
+- Holy Light: Grants Def Up to all targets.
 - Jessie Cannon: Fuel cost: 500 to 400 (El Renmazuo)
 
 Fuel for El Renmazuo's attacks and deathblows have been reduced by 50%.
@@ -874,7 +876,7 @@ Fuel for El Stier's attacks and deathblows have been reduced by 50%.
 - Devil Hand: 90% Camera damage
 - Devil Bird: 95% Camera damage
 - Dead Spin/Dead Melody: 100% Resist down
-- Dark Wave: 100% Wither (pending). No longer Dark elemental
+- Dark Wave: 100% Wither. No longer Dark elemental
 - Dark Force: 100% Armor loss. No longer Dark elemental
 
 ## Chu-Chu:
@@ -905,7 +907,7 @@ But Graviton Gun is way too costly in spite of this. By end-game you’ll only b
 - Gravity Fist: 85% Camera damage
 - Dyna Rush/GravityPress: Use the Ether stat
 - Meteor Press/Iron Storm: 100% Slow
-- Maria Beat: 100% Weaken (pending)
+- Maria Beat: 100% Weaken
 
 - Grav. Cannon: Power 40 to 80
 

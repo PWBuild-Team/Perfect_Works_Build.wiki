@@ -61,9 +61,9 @@ This page covers differences made to the battle executable (0038) between the or
 |0x00025924-0x00025933|Pierce zeroes out both defense stats|0.4.0|
 |0x00025934-0x00025937|Divvy Up|0.4.0|
 |0x0002593C-0x00025941|Divvy Up|0.4.0|
-|0x00025B38|Overhaul Elly's Ether mechanics|0.5.0|
-|0x00025B3C|Overhaul Elly's Ether mechanics|0.5.0|
-|0x00025B48|Overhaul Elly's Ether mechanics|0.5.0|
+|0x00025B38|Overhaul Elly's Ether mechanics|0.11.0|
+|0x00025B3C|Overhaul Elly's Ether mechanics|0.11.0|
+|0x00025B48|Overhaul Elly's Ether mechanics|0.11.0|
 |0x00025E3C-0x00025EFB|Effects code separation and increased power flexibility|0.4.0|
 |0x00025EFC|Every effect lasts for five turns|0.4.0|
 |0x00025EF0-0x00025F3F|Effects code separation and increased power flexibility|0.4.0|
@@ -111,7 +111,7 @@ This page covers differences made to the battle executable (0038) between the or
 |0x00028520-0x0002852F|Apply new Drives to battle stats|0.4.0|
 |0x00028534-0x0002853B|Apply new Drives to battle stats|0.4.0|
 |0x00028540-0x0002854F|Apply new Drives to battle stats|0.4.0|
-|0x00028F98|Weltall's attack is no longer halved|0.5.2|
+|0x00028F98|Weltall's attack is no longer halved|0.11.0|
 |0x00029B3C|Def Up lasts for 255 turns|0.4.0|
 |0x00029B44-0x00029B4B|Def Up lasts for 255 turns|0.4.0|
 |0x00029B68|Def Up lasts for 255 turns|0.4.0|
@@ -167,9 +167,9 @@ This page covers differences made to the battle executable (0038) between the or
 |0x0002D5AC-0x0002D5B1|Deathblow calculation edits|0.4.0|
 |0x0002D5B4-0x0002D5F3|Fuel saver code|0.4.0|
 |0x0002D5F4|Auto Booster equipment|0.4.0|
-|0x0002D7FC|Overhaul Elly's Ether mechanics|0.5.0|
-|0x0002D800|Overhaul Elly's Ether mechanics|0.5.0|
-|0x0002D80C|Overhaul Elly's Ether mechanics|0.5.0|
+|0x0002D7FC|Overhaul Elly's Ether mechanics|0.11.0|
+|0x0002D800|Overhaul Elly's Ether mechanics|0.11.0|
+|0x0002D80C|Overhaul Elly's Ether mechanics|0.11.0|
 |0x0002DE8A-0x0002DE8F|Gear Ether amp cap adjustment for ETH Down|0.4.0|
 |0x0002DE94-0x0002DE9B|Gear Ether amp cap adjustment for ETH Down|0.4.0|
 |0x0002DEA0-0x0002DEDF|Gear Ether amp cap adjustment for ETH Down|0.4.0|
