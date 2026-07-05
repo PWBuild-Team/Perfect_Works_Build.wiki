@@ -109,7 +109,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Anima Relics > Vessels of Anima - Artifacts that align with gears. Changed to use more accurate translation, as per Xenosaga.
 - Anonelbe > Ahnenerbe - German for 'Ancestral Heritage'. Corrected the misspelling of the original name.
 - Day of Destruction > Day of Collapse - Event where Grahf destroyed most of the population. Changed to use the same name more consistently.
-- Ethos > The Church/Church of the Ethos - In the Japanese script, the Ethos was simply referred to as 'the Church'. A combination of the two has been used to respect the original term whilst using a name that is appropriate for an organisation.
+- The Ethos > The Church - Changed to use the correct translation.
 - Gaetia Key > Key of Goetia - Reference to The Goetia, a book of The Lesser Key of Solomon. Corrected the misspelling of the original name.
 - Gebler > Geburah - The fifth Sephirot of the kabbalistic Tree of Life. Corrected the misspelling of the original name.
 - Kadomony > Kadmoni - 'People of Kadmon'. Reference to Adam Kadmon, the first human. Corrected the misspelling of the original name.
