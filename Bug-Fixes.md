@@ -29,6 +29,7 @@ This page highlights changes that are always applied to the ROM, either with the
 * The Av soldier Fei steals a motorcycle from no longer disappears before the scene has fully faded out.
 * A graphical glitch during the first scene in Fei's mind has been fixed.
 * A minor camera glitch has been fixed where the dormitory is loading after the Baptismal Ceremony.
+* In Geburah's discussion scene after the Hecht mission briefing, camera angles are now changed automatically. 
 * In the Yggdrasil engine room scene, control is not returned to the player until after Citan's dialogue finishes.
 * The party now automatically follow Billy through the first door in Church HQ when he shows them around.
 * The orientation of the party when entering the orphanage from the world map has been corrected.
