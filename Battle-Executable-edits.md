@@ -2,7 +2,7 @@ This page covers differences made to the battle executable (0038) between the or
 
 |Offset|Information|Version modified|
 |------|-----------|----------------|
-|0x0000635C-0x0000639E|Auto Booster equipment|0.4.0|
+|0x0000635C-0x0000639E|Def Up|0.4.0|
 |0x0000AD64|Add Def Up effect|0.4.0|
 |0x00011A48|Add Def Up effect/Billy Ether ammo bug fix|0.4.0/0.4.5|
 |0x0001360C|Auto Booster equipment|0.4.0|
