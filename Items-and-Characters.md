@@ -1,10 +1,16 @@
 Xenogears is, frankly, terribly balanced. Not exactly its fault in particular, since Squaresoft games were all infamous for this. Even their well-balanced games like Chrono Trigger had hiccups. Most of the cast has been rebalanced primarily around Billy and Emeralda as they’re generally the most balanced party members in the game both on Gear and foot. Buffs are the priority! There are some nerfs done out of necessity, but we truly wanted to focus on buffing the roster. The primary goal for the rebalance is to help improve characters and options that were seen as useless.
 ***
 # General:
-- The damage formula has been reworked slightly. On-foot multipliers is lowered from 5/4x to 4/3.5x and Gear went to 4/3.75x, it adds the attack's power to the offensive stat before that multiplier, and deathblows calculations were adjusted differently for both types, although they are meant to be around the same otherwise with the new changes in place.
 - This rebalance patch contains some of its own item names and descriptions, which will take precedence even if the retranslation patch is also in effect.
 - Defense Up spells now function as intended.
 - A bug which prevents Billy's Ether elemental ammo from being changed has been fixed.
+
+# Formulas:
+The damage formula has been reworked slightly. On-foot multipliers is lowered from 5/4x to 4/3.5x.
+
+The Gear formula changes depend on the attack type:
+- Normal attacks: ((((4 x AttackerAttack) - (AttackerAttack >> 3)) + Power) - (3 x TargetDef)) * (Power ÷ 20)
+- Deathblows: ((4 x (AttackerAttack x (Power ÷ 20))) - ((AttackerAttack x (Power ÷ 20)) >> 3)) + Power) - (3 x TargetDef)
 
 # Icons:
 To work around limited text space and a lack of descriptions for Deathblows, icons have been added to the game's font which indicate effects for abilities. An explanation for what each icon means is available here:
