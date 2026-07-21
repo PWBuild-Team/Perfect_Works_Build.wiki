@@ -115,10 +115,10 @@ Timothy - missing 1 black pixel on left eye.
 
 Selecting this option will replace Roni Fatima's "recoloured Sigurd" portrait with his more unique design from Perfect Works. The portrait will be sized according to whether the "Resized portraits" option is also selected or not.
 
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshot17.png" align="centre"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot17.png" align="centre"></a>
 
 # Emeralda cafe fix
 
 When visiting the Breidablik cafe with Emeralda in the party, the original game uses her nanoreactor sprite when ordering food, ostensibly as a deliberate easter egg. This additional option will display her normal sitting sprite in this scenario instead.
 
-<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshot18.png" align="centre"></a>
+<a><img src="https://raw.githubusercontent.com/NoharOSP/Perfect_Works_Build/main/images/screenshots/screenshot18.png" align="centre"></a>
