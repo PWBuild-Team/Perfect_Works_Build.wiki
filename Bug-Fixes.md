@@ -34,7 +34,9 @@ This page highlights changes that are always applied to the ROM, either with the
 * The party now automatically follow Billy through the first door in Church HQ when he shows them around.
 * The orientation of the party when entering the orphanage from the world map has been corrected.
 * HP/EP is automatically restored before the Verus ship mission, meaning Billy now joins the party with full health.
+* Scenes that take place on the Babel mirror platform now have improved visual and audio continuity.
 * The glitch that allows post-Shakhan access to the earlier Nisan shop menu by loading a save there has been fixed (you can use the rebalanced-items patch to get the rare accessories instead).
+* The party's sprites have been repositioned for better visibility during the final scene in Solaris, and will now load correctly during Id's subsequent appearance.
 * Several minor changes have been made to the Merkabah section to improve camera transitions, character sprites/animations, and continuity.
 * A camera glitch at the start of the scene showing Fei alone in the carbonite prison has been fixed.
 * Camera glitches during the fade-in of two Roni/Lacan/Karellen campfire scenes have been fixed.
@@ -44,6 +46,7 @@ This page highlights changes that are always applied to the ROM, either with the
 # Audio
 * The music when Fei rests after the Baptismal Ceremony no longer cuts off.
 * A bug which muted one of the music channels when entering Shevat palace has been fixed.
+* _Lost... Screeching Shards_ now plays correctly on Shevat's Deep-Sea Bros jukebox.
 * Background music now plays seamlessly between rooms when exploring Nisan during the Fort Jasper event.
 * Background music now restarts after staying at the inn in Nisan.
 * A bug which prevented Emeralda's theme from playing during her first scene on the Yggdrasil has been fixed.
