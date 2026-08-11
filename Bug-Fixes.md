@@ -12,6 +12,10 @@ This page highlights changes that are always applied to the ROM, either with the
 * Defense in the command ring during battle has been renamed to Defend.
 * A rogue pixel in the Gear battle interface has been removed.
 * MP has been corrected to EP in the character-selection screen.
+* The Power Shut Down alert has been changed to Stall.
+* The Eth Eng Out of Control alert has been changed to Ether-machine Fault.
+* The Eth Eng Shutdown alert has been changed to Ether Amp Down.
+* The Out of Fuel alert has been changed to Low On Fuel.
 
 # Dialogue/portraits
 * Various character portraits have been added to their dialogues in scenes where they were missing.
