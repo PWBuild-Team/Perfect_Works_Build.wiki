@@ -19,5 +19,4 @@ Contains edits to the music placement in specific scenes when the music change p
 * Blue Traveller is used in post-Elements info dump over Soaring.
 * Torn is used on Xenogears Id over Crimson Knights.
 * Blue Traveller keeps playing after the battle plan against Merkabah. 
-* Our Wounded Bodies Shall Advance Towards the Light is used when Regulus arrives at Golgotha over Foreboding as in the Japanese version.
 * Blue Traveller plays in Big Joe's shop over Soaring. 
