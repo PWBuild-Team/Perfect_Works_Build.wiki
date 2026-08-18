@@ -19,7 +19,7 @@ This page highlights changes that are always applied to the ROM, either with the
 
 # Dialogue/portraits
 * Various character portraits have been added to their dialogues in scenes where they were missing.
-* In Blackmoon Forest, Fei and Elly's dialogues are now allowed to finish before Elly's Lahan flashback loads.
+* Several dialogues are now allowed to finish and be cleared from the screen before transitions into other scenes.
 * Rue Cohen and her grunts now have regular dialogue windows at the end of Fei's battling sign-up scene.
 * The overlap of dialogue windows when Rico jumps the three guards in Noatun A Block has been minimised. A bug that made Rico vanish for ten frames in this scene has also been fixed.
 * An optional line of dialogue from Elly in the Church infirmary has been made easier to trigger.
@@ -40,6 +40,7 @@ This page highlights changes that are always applied to the ROM, either with the
 * The orientation of the party when entering the orphanage from the world map has been corrected.
 * HP/EP is automatically restored before the Verus ship mission, meaning Billy now joins the party with full health.
 * Scenes that take place on the Babel mirror platform now have improved visual and audio continuity.
+* Various minor camera and sprite glitches during the Jasper cannon mission have been fixed.
 * The glitch that allows post-Shakhan access to the earlier Nisan shop menu by loading a save there has been fixed (you can use the rebalanced-items patch to get the rare accessories instead).
 * The party's sprites have been repositioned for better visibility during the final scene in Solaris, and will now load correctly during Id's subsequent appearance.
 * Several minor changes have been made to the Merkabah section to improve camera transitions, character sprites/animations, and continuity.
@@ -56,4 +57,5 @@ This page highlights changes that are always applied to the ROM, either with the
 * Background music now restarts after staying at the inn in Nisan.
 * A bug which prevented Emeralda's theme from playing during her first scene on the Yggdrasil has been fixed.
 * The faster version of Elly's theme now persists when loading a save in the Nisan shop before Solaris.
+* Our Wounded Bodies Shall Advance Towards the Light plays when Regulus arrives at Golgotha as in the Japanese version, instead of Foreboding.
 * When encountering Amphisbaena in Merkabah, the sound effect when it beats its fists now stays in sync (precision depends on the emulator).
