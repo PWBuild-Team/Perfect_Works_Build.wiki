@@ -12,6 +12,7 @@ This page covers differences made to the battle executable (0038) between the or
 |0x0001367C|Auto Booster equipment|0.4.0|
 |0x00013680-0x00013687|Gear Wither|0.11.0|
 |0x00013688-0x000136D3|Auto Booster equipment|0.4.0|
+|0x000248A0-0x000248B7|Billy Ether ammo|0.4.0|
 |0x00024A60-0x00024A68|Effects code separation and increased power flexibility|0.4.0|
 |0x00024A70-0x00024A77|Deathblow effects cannot be used in Combo|0.4.0|
 |0x00024A78|Effects code separation and increased power flexibility|0.4.0|
@@ -136,6 +137,7 @@ This page covers differences made to the battle executable (0038) between the or
 |0x0002B250-0x0002B25B|Add Def Up effect|0.4.0|
 |0x0002B3C4|Auto Booster equipment|0.4.0|
 |0x0002B3F8-0x0002B3FF|Fuel saver code|0.4.0|
+|0x0002B878-0x0002B8F3|Billy Ether ammo|0.4.0|
 |0x0002BAC0|Increase Chu-Chu's crit rate to 25%|0.5.1|
 |0x0002BB14|Bart Jr Doll sets Chu-Chu's crit rate to 100%|0.5.1|
 |0x0002BC98|Deathblow effects can be applied to a character|0.4.0|
