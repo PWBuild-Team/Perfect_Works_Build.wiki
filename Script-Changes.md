@@ -190,7 +190,7 @@ This list refers to completely new additions such as info drawn from Perfect Wor
 
 - Voice samples from battles, the card game etc are also replaced with the Japanese versions (note that the cost, as with most undubs, is that these are unsubtitled). This is a separate option from the script edits and you can choose to opt out of it.
 - The various jukeboxes in the game now show the official English track titles when playing.
-- All references to Chu-Chu are now pointers, which means that anything in the script with the name "Chu-Chu" will now load the nickname the player gave her.
+- All references to Chu-Chu are now pointers, which means that anything in the script with the name 'Chu-Chu' will now load the nickname the player gave her.
 - All characters with portraits are named when speaking, except the Gazel Ministry.
 - El prefix in Hebrew has been added to the names of the Omnigears (menus only).
 - On the rename screen, Accept/Cancel have been changed to Enter/Delete.
@@ -203,4 +203,5 @@ This list refers to completely new additions such as info drawn from Perfect Wor
 - Additional lines from Elly's Jugend flashback have been restored.
 - Additional lines from the slum kids of Noatun D Block have been restored.
 - A previously inaccessible exchange between Fei and Citan in Dazil about Gear-piloting aptitude has been restored.
-- An additional line from the Breidblik fortune teller about the Gate locations has been restored.
+- Throne and Seraphita's manzai-esque exchange when they arrive at Fort Jasper is slightly extended using previously untriggered lines.
+- An additional line from the Breidablik fortune teller about the Gate locations has been restored.
