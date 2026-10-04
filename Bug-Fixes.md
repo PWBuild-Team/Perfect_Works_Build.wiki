@@ -16,10 +16,13 @@ This page highlights changes that are always applied to the ROM, either with the
 * The Eth Eng Out of Control alert has been changed to Ether-machine Fault.
 * The Eth Eng Shutdown alert has been changed to Ether Amp Down.
 * The Out of Fuel alert has been changed to Low On Fuel.
+* The selection arrow no longer overlaps the text on the shops' Buy/Sell/Exit screen.
+* A bug which prevented inclusion of a final 's' when naming a character or Gear has been fixed.
 
 # Dialogue/portraits
 * Various character portraits have been added to their dialogues in scenes where they were missing.
 * Several dialogues are now allowed to finish and be cleared from the screen before transitions into other scenes.
+* Dialogue windows from the Raider Boys in Breidablik no longer overlap.
 * Rue Cohen and her grunts now have regular dialogue windows at the end of Fei's battling sign-up scene.
 * The overlap of dialogue windows when Rico jumps the three guards in Noatun A Block has been minimised. A bug that made Rico vanish for ten frames in this scene has also been fixed.
 * An optional line of dialogue from Elly in the Church infirmary has been made easier to trigger.
@@ -47,9 +50,11 @@ This page highlights changes that are always applied to the ROM, either with the
 * A camera glitch at the start of the scene showing Fei alone in the carbonite prison has been fixed.
 * Camera glitches during the fade-in of two Roni/Lacan/Karellen campfire scenes have been fixed.
 * In the portrait room scene, Rene now calls to the others _before_ they turn to the door.
+* In the scene where Lacan drops his paintbrush his sprite no longer glitches out.
 * Fei and Bart advance sprites in better sync with their dialogue during the Merkabah-mission briefing on the Excalibur.
 
 # Audio
+* A bug which cancelled the crowd noise in Breidablik market after entering the menu has been fixed.
 * The music when Fei rests after the Baptismal Ceremony no longer cuts off.
 * A bug which muted one of the music channels when entering Shevat palace has been fixed.
 * _Lost... Screeching Shards_ now plays correctly on Shevat's Deep-Sea Bros jukebox.
