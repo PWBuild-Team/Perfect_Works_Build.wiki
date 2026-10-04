@@ -135,7 +135,8 @@ This page covers differences made to the battle executable (0038) between the or
 |0x0002B0D9-0x0002B112|Add Def Up effect|0.4.0|
 |0x0002B1F8-0x0002B24B|Add Def Up effect|0.4.0|
 |0x0002B250-0x0002B25B|Add Def Up effect|0.4.0|
-|0x0002B3C4|Auto Booster equipment|0.4.0|
+|0x0002B3C4-0x002B3C7|Auto Booster equipment|0.4.0|
+|0x0002B3C8-0x002B3D8|Auto Booster checks for Gear battles|0.11.4|
 |0x0002B3F8-0x0002B3FF|Fuel saver code|0.4.0|
 |0x0002B878-0x0002B8F3|Billy Ether ammo|0.4.0|
 |0x0002BAC0|Increase Chu-Chu's crit rate to 25%|0.5.1|
