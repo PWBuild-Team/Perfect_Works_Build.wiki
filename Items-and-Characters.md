@@ -164,8 +164,8 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - The unused B Circuit+1 has been replaced with ShockSprings, which performs EV Up in a gear. Costs 3000. Weighs 240.
 - AutoAim Cam: ACC Up in a gear. Costs 500. Weighs 240.
 - The unused G Circuit+1 has been replaced with Overclocker, which performs PWR Up in a gear. Costs 3000. Weighs 240.
-- A Circuit has been replaced with AutoBooster, an automatic booster. Reduces fuel on the ground as well. Weighs 360. Costs 15000G. Temporarily unavailable until the fuel bug has been resolved.
-- B Circuit has been replaced with TurboEngine, an automatic booster which uses 25% less fuel. Reduces fuel on the ground as well. Weighs 420. Costs 25000G. Temporarily unavailable until the fuel bug has been resolved.
+- A Circuit has been replaced with AutoBooster, an automatic booster. Reduces fuel on the ground as well. Weighs 360. Costs 15000G. 
+- B Circuit has been replaced with TurboEngine, an automatic booster which uses 25% less fuel. Reduces fuel on the ground as well. Weighs 420. Costs 25000G.
 - C Circuit +1 has been replaced by SubGenerator, which reduces booster consumption by 25% less fuel. Weighs 40. Costs 5000G. 
 - The unused F Circuit has been replaced by SuperGenerator, which reduces booster consumption by 50% less fuel. Weighs 60. Costs 10000G. 
 - The unused E Circuit+1 has been replaced by HyperGenerator, which reduces booster consumption lowered by 100% less fuel. Weighs 120. Costs 15000G. 
@@ -334,6 +334,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Added A Charger
 - Added SubGenerator
 - Added Magnetic Coat
+- Added AutoBooster
 
 ## Yggdrasil 2/Maison
 ### Items
@@ -360,7 +361,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Added Extra Ar +4
 - Added Lite Ar +1
 - Added SubGenerator
-
+- Added AutoBooster
 
 ## Shevat/Chu-chu, Nisan 2
 ### Items
@@ -523,8 +524,7 @@ The Yamoto Sword is the entire reason and main reward for going to the Duneman I
 - Added Overclocker
 - Added Element Coat
 - Added Veil Doubler
-- Added Gold Plate
-
+- Added TurboEngine
 
 ## Merkabah
 ### Items
