@@ -66,8 +66,8 @@ This page covers differences made to the battle executable (0038) between the or
 |0x00025B3C|Overhaul Elly's Ether mechanics|0.11.0|
 |0x00025B48|Overhaul Elly's Ether mechanics|0.11.0|
 |0x00025E3C-0x00025EFB|Effects code separation and increased power flexibility|0.4.0|
-|0x00025EFC|Every effect lasts for five turns|0.4.0|
-|0x00025EF0-0x00025F3F|Effects code separation and increased power flexibility|0.4.0|
+|0x00025EFC|Buff Deathblows can damage Gears|0.11.4|
+|0x00025F00-0x00025F3F|Effects code separation and increased power flexibility|0.4.0|
 |0x00025F44-0x00025F52|Effects code separation and increased power flexibility|0.4.0|
 |0x00025F5C-0x00025FA4|Effects code separation and increased power flexibility|0.4.0|
 |0x00025FB0-0x00025FBF|Effects code separation and increased power flexibility|0.4.0|
