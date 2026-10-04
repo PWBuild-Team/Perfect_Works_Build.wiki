@@ -4,6 +4,7 @@ This page highlights changes that are always applied to the ROM, either with the
 * Citan's sword animations are faster.
 * A bug with Deus' first fight which can freeze the game if he tries to use his HP halve move from a side angle has been fixed.
 * A bug has been fixed with the Gear shop where, if the Parts menu was opened, Ether amp boosts from a Gear's equipment were removed.  
+* Billy's Ether ammo will now change the element of the Ether gun when re-equipped. Offset changed: 2B888-2B8F3.
 
 # UI
 * New Game is no longer one word in the title screen.
