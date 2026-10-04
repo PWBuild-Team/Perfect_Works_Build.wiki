@@ -38,16 +38,20 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 # Name changes
 
 ## Characters
+- Alice > Arle - Changed to a transliteration of the Japanese name that has some precedence (cf. Arle Nadja of Madou Monogatari, and the French city Arles).
 - Broyer > Breuer - Possibly named after Josef Breuer. Corrected the misspelling of the original name.
 - Elhaym > Elehayym - Heroine of Xenogears. Changed to use the Japanese name, preserving the intended effect when read backwards.
 - Ellen > Elaine - Patron of the bar in Lahan. Corrected the transliteration.
 - Franz > Vance - Reversed the name swap done with Vance and Franz.
+- Gunner > Latrine - Yggdrasil gunnery officer. Named after a character from the film Top Secret! (confirmed by an original developer).
 - Helmholz > Helmholtz - Named after Hermann von Helmholtz. Corrected the misspelling of the original name.
+- Jerico > Jellicoe - Yggrasil helmsman. Named after British admiral John Jellicoe (confirmed by an original developer).
 - Jessie > Jesse - Likely reference to Jesse James. Written as 'Jesse' in Perfect Works. 
 - Kahran > Carlin (and Kahr to Carl) - Possibly named after Carl Jung. Corrected the misspelling of the original name.
 - Kelvena > Cherubina - Derived from Cherubim, the second highest angelic order to Seraphim in Christianity. Corrected the misspelling of the original name.
 - Krelian > Karellen - Reference to Karellen from Childhood's End, whose methods and goals align with his Xenogears counterpart. Corrected the misspelling of the original name.
 - Maison > Mason - Written as 'Mason' in Perfect Works. Changed to be a more common transliteration of the Japanese.
+- Marseilles > Marseille - Yggdrasil comms officer. Named after German ace pilot Hans-Joachim Marseille (confirmed by an original developer).
 - Martle > Myrtle - The dog from the Yggdrasil's engine room. Corrected the transliteration.
 - Medena > Medina - Elly's mother. Changed to be a more common transliteration of the Japanese.
 - Miang > Myyah - Romanization of the name used in Perfect Works. Changed to use the Perfect Works name, preserving the intended effect when read backwards.
@@ -63,6 +67,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Tolone > Throne - Derived from Thrones, the third highest angelic order to Seraphim and Cherubim in Christianity. Corrected the misspelling of the original name.
 - Vance > Franz - Reversed the name swap done with Vance and Franz.
 - Vanderkaum > Vanderkam - Corrected the misspelling of the original name.
+- N/A > Banana Boat - Chief Navigator on the Yggdrasil. Unnamed in the original localisation, the intended name was confirmed by an original developer.
 
 ## Player Gears
 - Heimdal > Heimdall - Son of Odin who watches for invaders. Corrected the misspelling of the original name.
@@ -109,6 +114,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Anima Relics > Vessels of Anima - Artifacts that align with gears. Changed to use more accurate translation, as per Xenosaga.
 - Anonelbe > Ahnenerbe - German for 'Ancestral Heritage'. Corrected the misspelling of the original name.
 - Day of Destruction > Day of Collapse - Event where Grahf destroyed most of the population. Changed to use the same name more consistently.
+- Earth/land/surface dwellers - Only one term was used for all of these in the Japanese version, so to match they have all been harmonised to 'surface dweller'.
 - The Ethos > The Church - Changed to use the correct translation.
 - Gaetia Key > Key of Goetia - Reference to The Goetia, a book of The Lesser Key of Solomon. Corrected the misspelling of the original name.
 - Gebler > Geburah - The fifth Sephirot of the kabbalistic Tree of Life. Corrected the misspelling of the original name.
@@ -193,6 +199,8 @@ This list refers to completely new additions such as info drawn from Perfect Wor
 - Elemental item names have been replaced with the continent names akin to the Japanese version.
 - All instances of the Neo prefix in a name are hyphenated.
 - An additional line from Fei has been restored when Elly is waking up by the campfire in Blackmoon Forest.
+- An additional line from the kid who helps you dine-and-dash in Breidablik has been restored.
 - Additional lines from Elly's Jugend flashback have been restored.
 - Additional lines from the slum kids of Noatun D Block have been restored.
 - A previously inaccessible exchange between Fei and Citan in Dazil about Gear-piloting aptitude has been restored.
+- An additional line from the Breidblik fortune teller about the Gate locations has been restored.
