@@ -42,6 +42,8 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Broyer > Breuer - Possibly named after Josef Breuer. Corrected the misspelling of the original name.
 - Elhaym > Elehayym - Heroine of Xenogears. Changed to use the Japanese name, preserving the intended effect when read backwards.
 - Ellen > Elaine - Patron of the bar in Lahan. Corrected the transliteration.
+- Falkon > Falke - One of Bart's soldiers. German word for hawk. Corrected the transliteration.
+- Farrant > Vorland - One of Bart's soldiers. German geographical term. Corrected the transliteration.
 - Franz > Vance - Reversed the name swap done with Vance and Franz.
 - Gunner > Latrine - Yggdrasil gunnery officer. Named after a character from the film Top Secret! (confirmed by an original developer).
 - Helmholz > Helmholtz - Named after Hermann von Helmholtz. Corrected the misspelling of the original name.
@@ -67,6 +69,7 @@ __Note:__ Player Gear names (and Chu-Chu) are loaded at New Game and stored in t
 - Tolone > Throne - Derived from Thrones, the third highest angelic order to Seraphim and Cherubim in Christianity. Corrected the misspelling of the original name.
 - Vance > Franz - Reversed the name swap done with Vance and Franz.
 - Vanderkaum > Vanderkam - Corrected the misspelling of the original name.
+- Vind > Wind - One of Bart's soldiers. Danish/German surname. Corrected the transliteration.
 - N/A > Banana Boat - Chief Navigator on the Yggdrasil. Unnamed in the original localisation, the intended name was confirmed by an original developer.
 
 ## Player Gears
@@ -188,7 +191,6 @@ This list refers to completely new additions such as info drawn from Perfect Wor
 ***
 # Other
 
-- Voice samples from battles, the card game etc are also replaced with the Japanese versions (note that the cost, as with most undubs, is that these are unsubtitled). This is a separate option from the script edits and you can choose to opt out of it.
 - The various jukeboxes in the game now show the official English track titles when playing.
 - All references to Chu-Chu are now pointers, which means that anything in the script with the name 'Chu-Chu' will now load the nickname the player gave her.
 - All characters with portraits are named when speaking, except the Gazel Ministry.
