@@ -30,6 +30,7 @@ This page highlights changes that are always applied to the ROM, either with the
 * An optional line of dialogue from Elly in the Church infirmary has been made easier to trigger.
 * A fix has been applied to prevent triggering two of Billy's dialogues at once in his room at the orphanage.
 * Text boxes in the Church HQ data-bank sequence no longer overlap.
+* A fix has been applied to prevent triggering multiple dialogues at once from the nuns in Margie's room in Fatima Castle.
 * Fei's sad portrait is used instead of his regular one in the disc 2 scene where he is despondent and talks to Wiseman.
 * Some dialogues during sequences in Fei's mind have been repositioned to make it clearer who's speaking.
 * The timing of Grahf's dialogue when he appears in Bethlehem has been adjusted to give it the focus for longer.
@@ -39,6 +40,7 @@ This page highlights changes that are always applied to the ROM, either with the
 * The Av soldier Fei steals a motorcycle from no longer disappears before the scene has fully faded out.
 * A graphical glitch during the first scene in Fei's mind has been fixed.
 * A minor camera glitch has been fixed where the dormitory is loading after the Baptismal Ceremony.
+* When meeting up with Rico again after the sewer section, Citan no longer despawns before the scene has fully faded out.
 * In Geburah's discussion scene after the Hecht mission briefing, camera angles are now changed automatically. 
 * In the Yggdrasil engine room scene, control is not returned to the player until after Citan's dialogue finishes.
 * The party now automatically follow Billy through the first door in Church HQ when he shows them around.
@@ -47,6 +49,7 @@ This page highlights changes that are always applied to the ROM, either with the
 * Scenes that take place on the Babel mirror platform now have improved visual and audio continuity.
 * Various minor camera and sprite glitches during the Jasper cannon mission have been fixed.
 * The glitch that allows post-Shakhan access to the earlier Nisan shop menu by loading a save there has been fixed (you can use the rebalanced-items patch to get the rare accessories instead).
+* An additional event with the broken fan in the Fatima Castle mess hall has been reinstated.
 * The party's sprites have been repositioned for better visibility during the final scene in Solaris, and will now load correctly during Id's subsequent appearance.
 * Several minor changes have been made to the Merkabah section to improve camera transitions, character sprites/animations, and continuity.
 * A camera glitch at the start of the scene showing Fei alone in the carbonite prison has been fixed.
@@ -54,6 +57,8 @@ This page highlights changes that are always applied to the ROM, either with the
 * In the portrait room scene, Rene now calls to the others _before_ they turn to the door.
 * In the scene where Lacan drops his paintbrush his sprite no longer glitches out.
 * Fei and Bart advance sprites in better sync with their dialogue during the Merkabah-mission briefing on the Excalibur.
+* The Yggrasil vs Merkabah FMV sequences now have seamless white fades between them.
+* A bug where Midori's Ring could be picked up multiple times has been fixed.
 
 # Audio
 * A bug which cancelled the crowd noise in Breidablik market after entering the menu has been fixed.
