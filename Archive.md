@@ -2,6 +2,29 @@ This page contains an archive of links for previous builds and patchers for the 
 
 # Builds
 
+## Version 0.11
+
+### Version 0.11.4
+
+- https://github.com/PWBuild-Team/Perfect_Works_Build/releases/tag/0.11.4
+
+### Version 0.11.3
+
+- https://github.com/PWBuild-Team/Perfect_Works_Build/releases/tag/0.11.3
+
+### Version 0.11.2
+
+- https://github.com/PWBuild-Team/Perfect_Works_Build/releases/tag/0.11.2
+
+### Version 0.11.1
+
+- https://github.com/PWBuild-Team/Perfect_Works_Build/releases/tag/0.11.1
+
+### Version 0.11.0
+
+- https://github.com/PWBuild-Team/Perfect_Works_Build/releases/tag/0.11.0
+
+
 ## Version 0.10
 
 ### Version 0.10.2

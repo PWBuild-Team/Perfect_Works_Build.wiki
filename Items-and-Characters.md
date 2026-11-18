@@ -700,9 +700,9 @@ Xenogears has no fuel costs attached to any of its attacks and deathblows.
 - Sting Kick: 90% Poison.
 - All elemental deathblows use the Ether stat.
 
-- Tier 1 spells: 2 EP to 1 EP.
-- Tier 2 spells: 6 EP to 4 EP.
-- Tier 3 spells: Power: 20 to 24. 10 EP to 6 EP. Level 55 to 45.
+- Tier 1 spells: Power: 20 to 23. 2 EP to 1 EP.
+- Tier 2 spells: Power: 22 to 26. 6 EP to 4 EP.
+- Tier 3 spells: Power: 20 to 28. 10 EP to 6 EP. Level 55 to 45.
 
 Changes apply to both Elly and Vierge.
 
@@ -1008,58 +1008,56 @@ Love her, hate her, she still deserves some attention. This helps the effectiven
 Gears have had their attack stats doubled to accommodate for the modified damage formula.
 
 ### Weltall/Weltall-2/Xenogears:
-- Attack modifier: 10 to 21 (Weltall/Weltall-2)
-- Attack modifier: 12 to 25 (Xenogears)
+- Attack modifier: 10 to 16 (Weltall/Weltall-2)
+- Attack modifier: 12 to 20 (Xenogears)
 - Ether amp 10 to 15
 
 ### Vierge:
-- Attack modifier: 7 to 14
+- Attack modifier: 7 to 12
 
 ### Heimdall:
-- Attack modifier: 10 to 18
+- Attack modifier: 10 to 15
 
 ### Brigandier:
-- Attack modifier: 8 to 15
+- Attack modifier: 8 to 13
 
 ### Renmazuo:
-- Attack modifier: 8 to 14
+- Attack modifier: 8 to 13
 
 ### Stier:
-- Attack modifier: 12 to 27
+- Attack modifier: 12 to 21
 - Agility 7 to 8
 
 Stier was given a point of agility to help differentiate it from Siebzehn. They start off with very similar builds, but Stier gets outclassed once Power Magics came into play.
 
 ### Chu-Chu:
-- Attack modifier: 8 to 16
+- Attack modifier: 8 to 13
 
 ### Siebzehn:
-- Attack modifier: 12 to 24
+- Attack modifier: 12 to 19
 - Agility 8 to 6
 
 Siebzehn more than makes up for Maria being pitifully weak on her own. The speed nerf helps balance it without getting too invasive on its damage. In return, Maria has one of her spells buffed.
 
 ### Crescens:
-- Attack modifier: 10 to 19
+- Attack modifier: 10 to 15
 
 ### El-Fenrir:
-- Attack modifier: 9 to 16
+- Attack modifier: 9 to 14
 
 ### El-Andvari:
-- Attack modifier: 9 to 17
+- Attack modifier: 9 to 15
 
 ### El-Renmazuo:
-- Attack modifier: 8 to 15
 - RENM-24800 24800 to 28000
 
 
 ### El-Stier:
-- Attack modifier: 12 to 27
 - Agility 7 to 9
 
 
 ### Yggdrasil IV:
-- Attack modifier: 10 to 19
+- Attack modifier: 10 to 20
 - Agility 8 to 10
 ***
 # Deathblow learning rates:
@@ -1107,3 +1105,117 @@ To make Hyper Mode easier to achieve, the points given by each Deathblow upon us
 - XT: 3 to 18
 - XS: 3 to 20
 - XX: 6 to 25
+
+# Monster stats:
+
+Unless stated otherwise, the stat changed is HP.
+
+- Earth Seraph: 5000 to 18000
+- Fire Seraph: 3400 to 18000
+- Fire Seraph 2: 15800 to 20000
+- Heal Seraph: 2000 to 18000
+- Sword Seraph: 2500 to 18000
+- Sword Seraph 2: 3500 to 18000 
+- Water Seraph: 1800 to 18000
+- Water Seraph 2: 3400 to 18000			
+- Wind Seraph: 3500 to 18000
+- Power Seraph: 15800 to 20000
+- Assassin 1: HP 290 to 450 EthDef 10 to 60 
+- Assassin 2: HP 260 to 400 EthDef 20 to 70 
+- Geburah Guard: 160 to 350
+- Solaris Guard: 200 to 530 
+- Gimmick: 6 to 12 
+- Wels: HP 200 to 300 EthDef 15 to 30. Now weak to Light rather than very weak.
+- Neo Wels: 200 to 400. Now weak to Light rather than very weak.
+- Dorothy: 300 to 400 
+- Tin Robo: 138 to 250 
+- Medusoid: 65 to 130
+- Medusoid 2: 400 to 800 
+- HarquebusMk10: EthDef 30 to 60
+- NeoMushaMk100: EthDef 40 to 80 
+- Hatamoto Mk3: EthDef 40 to 80 
+- Shinobi Mk0: EthDef 40 to 80 
+- Traffic Jam: 345 to 600 
+- Gun Drone: 400 to 600 
+- Dune Man: HP 200 to 1000 Atk 100 to 150 Agility 11 to 13 Hit 40 to 100 
+- Hobgob (Sewers): 90 to 200 
+- Armour Grub: 7 to 15
+- Armour Wasp: 77 to 150 
+- Abandon: 150 to 300 
+- Shellbelle: 680 to 800 					
+- Dive Bomber: 30 to 60 
+- Lucre Bug: 77 to 150 
+- Neo Gimmick: 7 to 14 
+- Bloody Bros: HP 8888 Atk 75 to 125
+- Security Cubes: Def 255 to 200
+- Sufal Gear (variant 1): 1800 to 18000
+- Forbidden (both variants): Def 70 to 80
+***
+# Monster weaknesses:
+
+- Abandon is now weak to Poison 
+- Wels are now weak to Confuse. Now weak to Light rather than very weak.
+- Neo Wels are now weak to Light rather than very weak.
+***
+# Boss stats:
+
+- Wyrm: Def 55 to 100
+- Calamity: HP 2500 to 3500
+- Swordknight: Atk 90 to 100
+- Aegisknight: Atk 80 to 95
+- Wandknight: Atk 90 to 100
+- Clawknight: Atk 80 to 85
+- Schpariel: Atk 90 to 100. Def 40 to 30. Hit 20 to 80
+- Ramsus: Def 35 to 38
+- Wiseman: XP 1 to 4000
+- Wandknight R: HP 1800 to 2700. EthDef 20 to 30
+- Aegisknight R: HP 1600 to 2500. EthDef 20 to 30
+- Clawknight R: HP 1500 to 2400. EthDef 20 to 30
+- Wandknight R: EthDef 20 to 30
+- Vierge: HP 2400 to 3400
+- Dora: HP 3000 to 4200
+- Rico: Atk 100 to 120
+- Redrum: Ether 22 to 33
+- Hecht: HP 7500 to 8500 Atk 200 to 225 Def 70 to 85 Ether 25 to 35
+- Fis.6 HP 6800 to 24000 Atk 204 to 250 Def 80 to 100 EthDef 80 to 90
+- Haishao (Dominia): HP 2800 to 8000. Def 100 to 105. EthDef 40 to 70
+- Bladegash: HP 3000 to 8400. EthDef 30 to 60. Hit 30 to 80
+- Haishao (Ramsus): HP 5000 to 10000. Def 100 to 150. EthDef 50 to 75
+- Bloody (Ethos Transport): HP 8888 Atk 75 to 125
+- Giant Wels: HP 7000 to 10000 Atk 300 to 320 EthDef 0 to 100 Hit 30 to 50
+- Throne: HP 2500 to 3000 Atk 80 to 120
+- Seraphita: HP 2000 to 2500 
+- Id: 3000 to 6666
+- Alkanshel: Hit 10 to 90
+- Wyvern: HP 5000 to 15000 Atk 330 to 400. Def 190 to 380. EthDef 120 to 150 Agility 5 to 9 Hit 40 to 60
+- Siebzehn: HP 5500 to 18000 Atk 380 to 500 Def 300 to 250 EthDef 40 to 150 Hit 30 to 70
+- White Knights: HP 290 to 600 
+- Achtzehn: HP 12000 to 19000 Atk 600 to 800 Def 300 to 400 Ether 20 to 35 EthDef 0 to 200 
+- Shakhan: HP 18000 to 28000 Def 450 to 900 Ether 120 to 200 EthDef 100 to 280
+- Bladegash 2: HP 4000 to 10000 Atk 500 to 400 Hit 30 to 80
+- Marinebasher: HP 5000 to 12000 Def 300 to 200 EthDef 100 to 300
+- Skyghene: HP 5000 to 14000 Evade 35 to 45 Hit 30 to 60 
+- Grandgrowl: HP 6000 to 15000 Def 350 to 100 EthDef 50 to 200
+- Crescens: Def 400 to 450 Agility 11 to 13 EthDef 100 to 1000 Hit 50 to 70
+- Grahf (Solaris): Atk 180 to 190 Ether 60 to 105
+- Executioner: EthDef 30 to 60
+- Vendetta: HP 12000 to 22000 EthDef 50 to 200 Hit 50 to 60
+- Ft Hurricane HP 13000 to 40000 Agility 14 to 7
+- Sufal Mass: HP 4800 to 12000 EthDef 50 to 80
+- Sufal: Agility 7 to 10 Ether 20 to 50 
+- Dominia: 4000 to 12000
+- Cherubina: 2500 to 8500
+- Throne: HP 2500 to 10000 Ether 40 to 80
+- Seraphita: 2500 to 9700
+- G-Elements: HP 45000 to 50000 Def 600 to 300 EthDef 0 to 400 Hit 60 to 100
+- Hammer: Hit 40 to 80
+- Original Weltall: HP 99984 to 150000 EthDef 100 to 700 Hit 50 to 70
+- Ophiomorphous: HP 25000 to 30000 EthDef 50 to 500
+- Id Xenogears: HP 30400 to 50000 Atk 825 to 1000 Ether 90 to 150 EthDef 100 to 200
+- Original Weltall (Bethlehem): HP 15000 to 18000 Atk 650 to 700 Ether 100 to 125 EthDef 100 to 400 Hit 50 to 75
+- Harlute: EthDef 0 to 255
+- Metatron: EthDef 0 to 200
+- Sundel: EthDef 0 to 800
+- Marlute: EthDef 0 to 300
+- Deus: HP 75000 to 100000 EthDef 0 to 700
+- Ouroboros: HP 50000 to 60000

@@ -128,7 +128,8 @@ This page covers differences made to the battle executable (0038) between the or
 |0x00029C85-0x00029CA3|Def Up lasts for 255 turns|0.4.0|
 |0x0002AB04|Auto Booster equipment|0.4.0|
 |0x0002AB0C|Auto Booster equipment|0.4.0|
-|0x0002AB18-0x0002AB1F|Auto Booster equipment|0.4.0|
+|0x0002AB18|Auto Booster equipment|0.4.0|
+|0x0002AB1C|Booster turns on in the Gear UI|0.12.0|
 |0x0002AB24-0x0002AB47|Auto Booster equipment|0.4.0|
 |0x0002B0C0|Add Def Up effect|0.4.0|
 |0x0002B0C8-0x0002B0D2|Add Def Up effect|0.4.0|
