@@ -20,6 +20,7 @@ This page highlights changes that are always applied to the ROM, either with the
 * The Out of Fuel alert has been changed to Low On Fuel.
 * The selection arrow no longer overlaps the text on the shops' Buy/Sell/Exit screen.
 * A bug which prevented inclusion of a final 's' when naming a character or Gear has been fixed.
+* The confirmation arrow in battle dialogues is no longer stretched and now matches that of non-battle dialogues.
 
 # Dialogue/portraits
 * Various character portraits have been added to their dialogues in scenes where they were missing.
@@ -38,6 +39,7 @@ This page highlights changes that are always applied to the ROM, either with the
 # Event scripting
 * When Fei hears Elly being attacked by the Rankar, a fade-in has been used to mask his sprite loading.
 * The Av soldier Fei steals a motorcycle from no longer disappears before the scene has fully faded out.
+* The orientation of the party when entering the Nisan cathedral main hall from the upper doors has been corrected.
 * A graphical glitch during the first scene in Fei's mind has been fixed.
 * A minor camera glitch has been fixed where the dormitory is loading after the Baptismal Ceremony.
 * When meeting up with Rico again after the sewer section, Citan no longer despawns before the scene has fully faded out.
@@ -48,7 +50,7 @@ This page highlights changes that are always applied to the ROM, either with the
 * HP/EP is automatically restored before the Verus ship mission, meaning Billy now joins the party with full health.
 * Scenes that take place on the Babel mirror platform now have improved visual and audio continuity.
 * Various minor camera and sprite glitches during the Jasper cannon mission have been fixed.
-* The glitch that allows post-Shakhan access to the earlier Nisan shop menu by loading a save there has been fixed (you can use the rebalanced-items patch to get the rare accessories instead).
+* The glitch that allows post-Shakhan access to the earlier Nisan shop menu by loading a save there has been fixed (you can use the rebalanced-gameplay patch to get the rare accessories instead).
 * An additional event with the broken fan in the Fatima Castle mess hall has been reinstated.
 * The party's sprites have been repositioned for better visibility during the final scene in Solaris, and will now load correctly during Id's subsequent appearance.
 * Several minor changes have been made to the Merkabah section to improve camera transitions, character sprites/animations, and continuity.
@@ -59,6 +61,9 @@ This page highlights changes that are always applied to the ROM, either with the
 * Fei and Bart advance sprites in better sync with their dialogue during the Merkabah-mission briefing on the Excalibur.
 * The Yggrasil vs Merkabah FMV sequences now have seamless white fades between them.
 * A bug where Midori's Ring could be picked up multiple times has been fixed.
+
+# Graphics
+* The signpost outside Citan's house now reflects his localised name.
 
 # Audio
 * A bug which cancelled the crowd noise in Breidablik market after entering the menu has been fixed.
