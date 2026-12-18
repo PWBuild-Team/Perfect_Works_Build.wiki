@@ -59,3 +59,7 @@ A) This is most likely a result of using the patcher inside OneDrive. Two ways t
 Q) When I press patch, the patcher crashes entirely.
 
 A) This is most likely a result of using the patcher inside the Public directory. Move the patcher and any Xenogears ROMs to another location.
+
+Q) When trying to use the patcher, I am given an error saying I am missing mfc140u.dll.
+
+A) It has been reported that the best solution to the issue is to install Microsoft Visual C++ Redistributables.
